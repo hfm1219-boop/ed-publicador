@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Serif;src:url(fonts/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:Mono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Mono;src:url(fonts/ibm-plex-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Sans;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Sans;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2);font-weight:600}
+:root{--papel:#F4F1EA;--tinta:#0F1E3A;--oro:#F2B33D;--gris:#55607A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--papel)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--tinta);font-family:Sans}
+#bg{position:absolute;inset:0}
+/* cabecera de periódico */
+.mast{position:absolute;top:110px;left:80px;right:80px;text-align:left;padding-left:108px}
+.mast .badge{position:absolute;left:0;top:6px;width:84px;height:84px;background:var(--tinta);color:var(--papel);font-family:Serif;font-size:46px;line-height:84px;text-align:center}
+.mast .badge:after{content:'';position:absolute;left:18px;right:18px;bottom:16px;height:3px;background:var(--papel)}
+.mast .name{font-family:Serif;font-size:66px;padding-top:12px;letter-spacing:1px;line-height:1}
+.mast .date{font-family:Mono;font-weight:500;font-size:26px;letter-spacing:3px;margin-top:14px;color:var(--gris)}
+.rule{position:absolute;left:80px;right:80px;height:3px;background:var(--tinta);transform-origin:left}
+.rule.r1{top:236px}.rule.r2{top:246px;height:1px}
+#progress{position:absolute;top:262px;left:80px;height:8px;background:var(--oro)}
+.handle{position:absolute;bottom:150px;left:80px;font-family:Mono;font-weight:700;font-size:30px}
+.scene{position:absolute;left:80px;right:80px;top:380px;height:760px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.kicker{font-family:Mono;font-weight:700;font-size:34px;letter-spacing:3px;color:var(--tinta);display:inline-block;align-self:flex-start;background:var(--oro);padding:4px 14px;margin-bottom:22px;text-transform:uppercase}
+.big{font-family:Serif;font-size:128px;line-height:1.02;letter-spacing:-1px}
+.big .hl{position:relative;color:var(--tinta);white-space:nowrap;z-index:0}
+.big .hl i{position:absolute;left:-6px;right:-6px;bottom:8px;height:46%;background:var(--oro);transform-origin:left;transform:scaleX(0);font-style:normal;z-index:-1}
+.num{font-family:Mono;font-weight:700;font-size:250px;line-height:.95;color:var(--tinta);border-bottom:14px solid var(--oro);display:inline-block;align-self:flex-start;letter-spacing:-8px;white-space:nowrap}
+.num .n{display:inline-block}
+.label{font-family:Serif;font-size:68px;line-height:1.05;margin-top:26px}
+.sub{font-family:Sans;font-size:40px;color:var(--gris);margin-top:18px}
+.cols{columns:2;column-gap:40px;column-rule:1px solid var(--tinta)}
+.strike .old{font-family:Serif;font-size:130px;line-height:1;position:relative;display:inline-block}
+.strike .old i{position:absolute;left:-10px;right:-10px;top:50%;height:16px;background:var(--oro);transform-origin:left;transform:scaleX(0) rotate(-4deg)}
+.strike .new{font-family:Mono;font-weight:700;font-size:130px;color:var(--tinta);margin-top:18px;letter-spacing:-5px;white-space:nowrap}
+.strike .new small{font-size:90px}
+.cta-k{display:inline-block;background:var(--oro);color:var(--tinta);border:6px solid var(--tinta);font-family:Mono;font-weight:700;font-size:150px;padding:10px 36px;margin-top:24px;letter-spacing:4px;transform-origin:left center}
+.stamp{display:inline-block;background:var(--oro);color:var(--tinta);font-family:Mono;font-weight:700;font-size:40px;padding:6px 18px;margin-top:22px;transform:rotate(-3deg)}
+#subs{position:absolute;left:80px;right:80px;top:1190px;text-align:left;font-family:Sans;font-weight:600;font-size:62px;line-height:1.2;border-top:2px solid var(--tinta);padding-top:22px}
+#subs span{white-space:nowrap}
+#subs .cur{color:var(--tinta);background:var(--oro);padding:0 8px;margin:0 -8px}
+#source{position:absolute;left:80px;right:80px;top:1430px;font-family:Mono;font-weight:500;font-size:24px;color:var(--gris);line-height:1.35}
+#sweep{position:absolute;left:0;width:1080px;height:16px;background:var(--oro);top:-40px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <div class="mast"><div class="badge">ED</div><div class="name">Economía &amp; Democracia</div><div class="date" id="date"></div></div>
+  <div class="rule r1"></div><div class="rule r2"></div>
+  <div id="progress"></div>
+  <div id="scenes"></div>
+  <div id="subs"></div>
+  <div id="source"></div>
+  <div class="handle">@economia_democracia</div>
+  <div id="sweep"></div>
+</div>
+<script>
+// SPEC = {duration, scenes:[{type,start,end,...}], words:[{w,s,e}], source, edicion}
+const fmt = (v, dec) => { const neg = v < 0; v = Math.abs(v); let [i, d] = v.toFixed(dec).split('.');
+  i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return (neg ? '−' : '') + i + (d ? ',' + d : ''); };
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeIO = x => { x = clamp(x); return x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x+2,3)/2; };
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function withHl(text, hl) {
+  if (!hl) return esc(text);
+  const i = text.toUpperCase().indexOf(hl.toUpperCase());
+  if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + `<span class="hl">${esc(text.slice(i, i + hl.length))}<i></i></span>` + esc(text.slice(i + hl.length));
+}
+const S = window.SPEC;
+const dt=document.getElementById('date'); if (S.edicion) dt.textContent = S.edicion; else dt.remove();
+const root = document.getElementById('scenes'); const fitters = []; let fitted = false;
+S.scenes.forEach((sc, i) => {
+  const el = document.createElement('div'); el.className = 'scene' + (sc.type === 'strike' ? ' strike' : ''); el.id = 'sc' + i;
+  let h = sc.kicker ? `<div class="kicker">${esc(sc.kicker)}</div>` : '';
+  if (sc.type === 'hook' || sc.type === 'statement') h += `<div class="big">${withHl(sc.text, sc.highlight)}</div>`;
+  else if (sc.type === 'stat') { h += `<div class="num"><span class="n"></span></div><div class="label">${esc(sc.label)}</div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`;
+    fitters.push(() => { const n = el.querySelector('.num'), sp = n.querySelector('.n'); sp.textContent = (sc.prefix||'') + fmt(sc.value, sc.dec ?? 0) + (sc.suffix||'');
+      let fs = 250; n.style.fontSize = fs + 'px'; while (sp.offsetWidth > 920 && fs > 110) { fs -= 8; n.style.fontSize = fs + 'px'; } }); }
+  else if (sc.type === 'strike') { h += `<div><span class="old">${esc(sc.from)}<i></i></span></div><div class="new">${esc(sc.to)}</div><div class="label">${esc(sc.label)}</div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  else if (sc.type === 'cta') { h += `<div class="big">${esc(sc.text || 'Comenta')}</div><div><span class="cta-k">${esc(sc.keyword)}</span></div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  if (sc.stamp) h += `<div><span class="stamp">${esc(sc.stamp)}</span></div>`;
+  el.innerHTML = h; root.appendChild(el);
+});
+const chunks = []; { let cur = [];
+  S.words.forEach((w, i) => { cur.push(i); if (cur.length >= 5 || /[.,;:?!]$/.test(w.w) || i === S.words.length - 1) { chunks.push(cur); cur = []; } }); }
+// papel: grano + medios tonos que respiran (determinista)
+const cv = document.getElementById('bg'), cx = cv.getContext('2d');
+const R = i => { const r = Math.sin(i * 12.9898) * 43758.5453; return r - Math.floor(r); };
+const grain = Array.from({length: 2200}, (_, i) => [R(i) * 1080, R(i + 9999) * 1920, R(i + 777)]);
+function drawBg(t) {
+  cx.fillStyle = '#F4F1EA'; cx.fillRect(0, 0, 1080, 1920);
+  grain.forEach(([x, y, a]) => { cx.fillStyle = `rgba(15,30,58,${.03 + a * .045})`; cx.fillRect(x, y, 2, 2); });
+  // trama de puntos en la esquina inferior derecha
+  for (let gx = 0; gx < 14; gx++) for (let gy = 0; gy < 22; gy++) {
+    const x = 700 + gx * 28, y = 1500 + gy * 28, d = Math.hypot(gx - 13, gy - 21) / 20;
+    const r = Math.max(0, (1 - d) * 9 * (0.75 + 0.25 * Math.sin(t * 1.4 - d * 4)));
+    cx.fillStyle = 'rgba(242,179,61,.45)'; cx.beginPath(); cx.arc(x, y, r, 0, 6.283); cx.fill(); }
+}
+window.renderAt = function (t) {
+  if (!fitted) { fitters.forEach(f => f()); fitted = true; }
+  drawBg(t);
+  document.getElementById('progress').style.width = (920 * clamp(t / S.duration)) + 'px';
+  document.querySelector('.r1').style.transform = `scaleX(${ease(t / .7)})`;
+  document.querySelector('.r2').style.transform = `scaleX(${ease((t - .15) / .7)})`;
+  let src = S.source || '';
+  S.scenes.forEach((sc, i) => {
+    const el = document.getElementById('sc' + i), lt = t - sc.start, d = sc.end - sc.start;
+    if (lt < 0 || lt >= d) { el.style.opacity = 0; return; }
+    if (sc.source) src = sc.source;
+    const inA = ease(lt / .45), outA = clamp((d - lt) / .18);
+    el.style.opacity = outA;
+    el.style.clipPath = `inset(0 ${100 - inA * 100}% 0 0)`;   // la tinta entra de izquierda a derecha
+    const u = el.querySelector('.hl i'); if (u) u.style.transform = `scaleX(${ease((lt - .45) / .4)})`;
+    if (sc.type === 'stat') { const p = ease(lt / 1.2); const v = sc.value * p;
+      el.querySelector('.n').textContent = (sc.prefix||'') + fmt(v, sc.dec ?? 0) + (sc.suffix||''); }
+    if (sc.type === 'strike') {
+      el.querySelector('.old i').style.transform = `scaleX(${ease((lt - .5) / .35)}) rotate(-4deg)`;
+      const nw = el.querySelector('.new'); const a = ease((lt - .9) / .4); nw.style.opacity = a; nw.style.transform = `translateY(${(1 - a) * 30}px)`; }
+    if (sc.type === 'cta') { const k = el.querySelector('.cta-k'); const a = ease((lt - .3) / .35); k.style.transform = `scale(${1.25 - .25 * a}) rotate(${(1 - a) * -6}deg)`; k.style.opacity = a; }
+    const st = el.querySelector('.stamp'); if (st) { const a = ease((lt - 1) / .3); st.style.opacity = a; st.style.transform = `rotate(-3deg) scale(${1.4 - .4 * a})`; }
+  });
+  document.getElementById('source').textContent = src ? 'Fuente: ' + src : '';
+  let html = '';
+  for (const c of chunks) { const s0 = S.words[c[0]].s, e1 = S.words[c[c.length - 1]].e;
+    if (t >= s0 - .05 && t < e1 + .25) { html = c.map(i => `<span class="${t >= S.words[i].s && t < S.words[i].e + .05 ? 'cur' : ''}">${esc(S.words[i].w)}</span>`).join(' '); break; } }
+  document.getElementById('subs').innerHTML = html;
+  let sy = -40; S.scenes.forEach((sc, i) => { if (!i) return; const u = (t - sc.start + .15) / .3; if (u > 0 && u < 1) sy = -40 + 2000 * easeIO(u); });
+  document.getElementById('sweep').style.top = sy + 'px';
+  return true;
+};
+</script>
+</body>
+</html>

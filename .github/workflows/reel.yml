@@ -1,0 +1,42 @@
+name: Producir reels
+
+# Al subir un guion a guiones/, genera la voz en ElevenLabs, arma el video
+# y lo deja en cola/ con su hora. El vigía lo publica a esa hora.
+on:
+  push:
+    branches: [main]
+    paths: ["guiones/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reel
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar herramientas
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q playwright
+          test -x /usr/bin/google-chrome || python3 -m playwright install --with-deps chromium
+
+      - name: Producir guiones pendientes
+        run: python3 generador/producir.py
+
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "ed-publicador"
+          git config user.email "ed-publicador@users.noreply.github.com"
+          git add -A cola guiones
+          git diff --cached --quiet || (git commit -q -m "Reel producido [skip ci]" && (git push -q || (git pull -q --rebase && git push -q)))

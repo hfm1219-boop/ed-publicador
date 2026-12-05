@@ -26,3 +26,9 @@ Publica en Instagram (@economia_democracia) lo que Claude deja en `cola/`.
 - El repositorio es público: una pieza en cola se puede ver aquí hasta que se publique. El token nunca aparece.
 - Los reels se suben directo a Meta (subida reanudable); las imágenes Instagram las descarga desde `raw.githubusercontent.com`.
 - Para reintentar una pieza con error, borra su `error.json`.
+
+## Reels automáticos (desde el 5 dic 2026)
+1. Claude sube `guiones/<id>.json` (texto hablado, escenas, tema, fuente, `caption`, `publicar_en`, `dm_fuente`).
+2. El flujo **Producir reels** pide la voz a ElevenLabs (secreto `ELEVENLABS_API_KEY`), arma el video con `generador/render_reel.py` y lo deja en `cola/` con su hora.
+3. El **Vigía** lo publica a esa hora y responde FUENTE.
+Cada guion gasta créditos de voz una sola vez: `guiones/<id>.hecho.json` evita repetirlo. Para rehacer la voz, borra `<id>.voz.json` y `<id>.hecho.json`.

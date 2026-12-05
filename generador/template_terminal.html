@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Mono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Mono;src:url(fonts/ibm-plex-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:B;src:url(fonts/barlow-latin-600-normal.woff2);font-weight:600}
+:root{--azul:#0F1E3A;--oro:#F2B33D;--papel:#F4F1EA;--fondo:#081226}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--fondo)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--papel);font-family:Mono}
+#bg{position:absolute;inset:0}
+.win{position:absolute;left:60px;right:60px;top:250px;height:960px;border:3px solid rgba(242,179,61,.55);border-radius:18px;background:rgba(15,30,58,.82)}
+.bar{height:70px;border-bottom:3px solid rgba(242,179,61,.55);display:flex;align-items:center;padding:0 26px;gap:16px}
+.bar .d{width:20px;height:20px;border-radius:50%;background:var(--oro);opacity:.85}.bar .d:nth-child(2){opacity:.5}.bar .d:nth-child(3){opacity:.25}
+.bar .t{margin-left:18px;font-weight:500;font-size:28px;color:rgba(244,241,234,.75);letter-spacing:1px}
+.top{position:absolute;top:120px;left:60px;right:60px;display:flex;align-items:center;gap:20px}
+.badge{width:72px;height:72px;background:var(--oro);color:var(--azul);font-family:BC;font-weight:800;font-size:42px;line-height:72px;text-align:center;position:relative}
+.badge:after{content:'';position:absolute;left:15px;right:15px;bottom:12px;height:4px;background:var(--azul)}
+.brand{font-weight:700;font-size:32px;letter-spacing:3px;color:var(--papel)}
+.scene{position:absolute;left:110px;right:110px;top:380px;height:780px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.prompt{font-weight:700;font-size:34px;color:var(--oro);margin-bottom:26px;letter-spacing:1px}
+.big{font-weight:700;font-size:92px;line-height:1.1;color:var(--papel);letter-spacing:-2px;white-space:pre-wrap}
+.big .hl,.quote .hl{color:var(--oro)}
+.caret{display:inline-block;width:.55em;height:.95em;background:var(--oro);vertical-align:-0.12em;margin-left:6px}
+.quote{font-weight:500;font-size:56px;line-height:1.25;color:var(--papel);border-left:10px solid var(--oro);padding-left:34px;white-space:pre-wrap}
+.who{font-weight:700;font-size:34px;color:var(--oro);margin-top:30px}
+.num{font-weight:700;font-size:240px;line-height:.95;color:var(--oro);letter-spacing:-10px}
+.label{font-weight:700;font-size:58px;line-height:1.1;margin-top:20px}
+.sub{font-weight:500;font-size:34px;opacity:.7;margin-top:18px}
+.cta-k{display:inline-block;background:var(--oro);color:var(--azul);font-weight:700;font-size:150px;padding:6px 34px;margin-top:20px;letter-spacing:4px}
+#subs{position:absolute;left:80px;right:80px;top:1260px;text-align:center;font-family:B;font-weight:600;font-size:58px;line-height:1.2}
+#subs .cur{color:var(--oro)}
+#source{position:absolute;left:80px;right:80px;top:1470px;font-weight:500;font-size:25px;opacity:.65;line-height:1.35}
+.ticker{position:absolute;left:0;right:0;top:1580px;height:64px;border-top:2px solid rgba(242,179,61,.5);border-bottom:2px solid rgba(242,179,61,.5);overflow:hidden;white-space:nowrap;font-weight:700;font-size:30px;line-height:60px;color:var(--oro)}
+.ticker span{display:inline-block;padding-left:20px}
+.handle{position:absolute;bottom:150px;left:80px;font-weight:700;font-size:32px;color:var(--papel)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <div class="top"><div class="badge">ED</div><div class="brand">ECONOMÍA &amp; DEMOCRACIA</div></div>
+  <div class="win"><div class="bar"><div class="d"></div><div class="d"></div><div class="d"></div><div class="t" id="wt">datos.ed</div></div></div>
+  <div id="scenes"></div>
+  <div id="subs"></div>
+  <div id="source"></div>
+  <div class="ticker"><span id="tk"></span></div>
+  <div class="handle">@economia_democracia</div>
+</div>
+<script>
+// SPEC = {duration, scenes:[{type,start,end,...}], words:[{w,s,e}], source, ticker}
+const fmt = (v, dec) => { const neg = v < 0; v = Math.abs(v); let [i, d] = v.toFixed(dec).split('.');
+  i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return (neg ? '−' : '') + i + (d ? ',' + d : ''); };
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const S = window.SPEC, root = document.getElementById('scenes');
+const CPS = 38; // caracteres por segundo al "escribir"
+S.scenes.forEach((sc, i) => {
+  const el = document.createElement('div'); el.className = 'scene'; el.id = 'sc' + i;
+  let h = `<div class="prompt">&gt; ${esc(sc.kicker || '')}</div>`;
+  if (sc.type === 'hook' || sc.type === 'statement') h += `<div class="big"></div>`;
+  else if (sc.type === 'quote') h += `<div class="quote"></div><div class="who">${esc(sc.who || '')}</div>`;
+  else if (sc.type === 'stat') h += `<div class="num"></div><div class="label">${esc(sc.label)}</div>${sc.sub ? `<div class="sub">${esc(sc.sub)}</div>` : ''}`;
+  else if (sc.type === 'cta') h += `<div class="big"></div><div><span class="cta-k">${esc(sc.keyword)}</span></div>${sc.sub ? `<div class="sub">${esc(sc.sub)}</div>` : ''}`;
+  el.innerHTML = h; root.appendChild(el);
+});
+function typed(text, hl, n, caretOn) {
+  const shown = text.slice(0, n); let out = esc(shown);
+  if (hl) { const i = text.toUpperCase().indexOf(hl.toUpperCase());
+    if (i >= 0 && n > i) { const a = shown.slice(0, i), b = shown.slice(i, Math.min(n, i + hl.length)), c = shown.slice(i + hl.length);
+      out = esc(a) + `<span class="hl">${esc(b)}</span>` + esc(c); } }
+  return out + (caretOn ? '<span class="caret"></span>' : '');
+}
+const chunks = []; { let cur = []; S.words.forEach((w, i) => { cur.push(i); if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === S.words.length - 1) { chunks.push(cur); cur = []; } }); }
+const tk = document.getElementById('tk'); tk.textContent = (S.ticker || '').repeat(8); let segW = 0;
+const cv = document.getElementById('bg'), cx = cv.getContext('2d');
+function drawBg(t) {
+  cx.fillStyle = '#081226'; cx.fillRect(0, 0, 1080, 1920);
+  cx.fillStyle = 'rgba(242,179,61,.07)';
+  for (let y = 0; y < 1920; y += 6) cx.fillRect(0, y, 1080, 1);           // líneas de pantalla
+  const g = cx.createRadialGradient(540, 700, 50, 540, 700, 900); g.addColorStop(0, 'rgba(242,179,61,.10)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  cx.fillStyle = g; cx.fillRect(0, 0, 1080, 1920);
+}
+window.renderAt = function (t) {
+  drawBg(t);
+  if (!segW) segW = tk.scrollWidth / 8; tk.style.transform = `translateX(${-((t * 90) % segW)}px)`;
+  const blink = Math.floor(t * 2.2) % 2 === 0;
+  let src = S.source || '';
+  S.scenes.forEach((sc, i) => {
+    const el = document.getElementById('sc' + i), lt = t - sc.start, d = sc.end - sc.start;
+    if (lt < 0 || lt >= d) { el.style.opacity = 0; return; }
+    if (sc.source) src = sc.source;
+    el.style.opacity = clamp((d - lt) / .15);
+    const n = Math.floor(clamp(lt - .15, 0, 99) * CPS);
+    if (sc.type === 'hook' || sc.type === 'statement' || sc.type === 'cta') { const txt = sc.text || 'Comenta';
+      el.querySelector('.big').innerHTML = typed(txt, sc.highlight, n, n < txt.length || blink); }
+    if (sc.type === 'quote') el.querySelector('.quote').innerHTML = typed(sc.text, sc.highlight, Math.floor(clamp(lt - .15, 0, 99) * CPS * 1.4), true);
+    if (sc.type === 'stat') el.querySelector('.num').textContent = (sc.prefix || '') + fmt(sc.value * ease((lt - .2) / 1), sc.dec ?? 0) + (sc.suffix || '');
+    if (sc.type === 'cta') { const k = el.querySelector('.cta-k'); const a = ease((lt - .45) / .3); k.style.opacity = a; }
+  });
+  document.getElementById('source').textContent = src ? 'Fuente: ' + src : '';
+  let html = '';
+  for (const c of chunks) { const s0 = S.words[c[0]].s, e1 = S.words[c[c.length - 1]].e;
+    if (t >= s0 - .05 && t < e1 + .25) { html = c.map(i => `<span class="${t >= S.words[i].s && t < S.words[i].e + .05 ? 'cur' : ''}">${esc(S.words[i].w)}</span>`).join(' '); break; } }
+  document.getElementById('subs').innerHTML = html;
+  return true;
+};
+</script>
+</body>
+</html>

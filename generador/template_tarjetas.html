@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:B;src:url(fonts/barlow-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:B;src:url(fonts/barlow-latin-600-normal.woff2);font-weight:600}
+:root{--azul:#0F1E3A;--oro:#F2B33D;--papel:#F4F1EA;--azul2:#1B2E55}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--azul)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:B;color:var(--papel)}
+#bg{position:absolute;inset:0}
+.top{position:absolute;top:118px;left:80px;display:flex;align-items:center;gap:22px}
+.badge{width:76px;height:76px;background:var(--papel);color:var(--azul);font-family:BC;font-weight:800;font-size:44px;line-height:76px;text-align:center;position:relative}
+.badge:after{content:'';position:absolute;left:16px;right:16px;bottom:13px;height:4px;background:var(--azul)}
+.brand{font-family:BC;font-weight:700;font-size:40px;letter-spacing:5px}
+#count{position:absolute;top:140px;right:80px;font-family:BC;font-weight:800;font-size:40px;color:var(--oro);letter-spacing:2px}
+.card{position:absolute;left:80px;top:300px;width:920px;height:860px;background:var(--papel);color:var(--azul);border-radius:30px;padding:80px 70px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 30px 60px rgba(0,0,0,.35);opacity:0;transform-origin:50% 100%}
+.card .tab{position:absolute;top:-26px;left:60px;background:var(--oro);color:var(--azul);font-family:BC;font-weight:800;font-size:38px;letter-spacing:2px;padding:8px 22px;border-radius:10px;text-transform:uppercase}
+.big{font-family:BC;font-weight:800;font-size:112px;line-height:.98;text-transform:uppercase}
+.hl{box-shadow:inset 0 -0.34em 0 var(--oro)}
+.num{font-family:BC;font-weight:800;font-size:260px;line-height:.9;white-space:nowrap}
+.label{font-family:BC;font-weight:700;font-size:64px;text-transform:uppercase;line-height:1.02;margin-top:18px}
+.sub{font-family:B;font-size:40px;margin-top:20px;color:#3A4A6B}
+.bars{display:flex;align-items:flex-end;gap:60px;height:430px;margin-top:10px;border-bottom:5px solid var(--azul)}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
+.bar .v{font-family:BC;font-weight:800;font-size:96px;line-height:1;margin-bottom:14px}
+.bar .col{background:var(--azul);border-radius:12px 12px 0 0}
+.bar.hot .col{background:var(--oro)}
+.bar .n{font-family:BC;font-weight:800;font-size:46px;text-transform:uppercase;position:absolute;left:0;bottom:-70px}
+.barwrap{position:relative;padding-bottom:80px}
+.ft{font-family:BC;font-weight:800;font-size:120px;line-height:1;display:flex;align-items:center;gap:30px}
+.ft .arrow{color:var(--oro);font-size:110px}
+.cta-k{display:inline-block;background:var(--azul);color:var(--oro);font-family:BC;font-weight:800;font-size:210px;line-height:1;padding:16px 44px 6px;border-radius:20px;margin-top:20px}
+#subs{position:absolute;left:80px;right:80px;top:1215px;font-family:B;font-weight:600;font-size:60px;line-height:1.2;text-align:center}
+#subs .cur{color:var(--oro)}
+#source{position:absolute;left:80px;right:80px;top:1440px;font-family:B;font-size:28px;opacity:.7;line-height:1.35}
+.handle{position:absolute;bottom:150px;left:80px;font-family:BC;font-weight:700;font-size:36px;letter-spacing:2px;color:var(--oro)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <div class="top"><div class="badge">ED</div><div class="brand">ECONOMÍA &amp; DEMOCRACIA</div></div>
+  <div id="count"></div>
+  <div id="cards"></div>
+  <div id="subs"></div>
+  <div id="source"></div>
+  <div class="handle">@economia_democracia</div>
+</div>
+<script>
+// SPEC = {duration, scenes:[{type,start,end,...}], words:[{w,s,e}], source}
+const fmt = (v, dec) => { const neg = v < 0; v = Math.abs(v); let [i, d] = v.toFixed(dec).split('.');
+  i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return (neg ? '−' : '') + i + (d ? ',' + d : ''); };
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const back = x => { x = clamp(x); const c = 1.5; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function withHl(text, hl) {
+  if (!hl) return esc(text); const i = text.toUpperCase().indexOf(hl.toUpperCase()); if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + `<span class="hl">${esc(text.slice(i, i + hl.length))}</span>` + esc(text.slice(i + hl.length)); }
+const S = window.SPEC, root = document.getElementById('cards');
+S.scenes.forEach((sc, i) => {
+  const el = document.createElement('div'); el.className = 'card'; el.id = 'c' + i;
+  let h = sc.kicker ? `<div class="tab">${esc(sc.kicker)}</div>` : '';
+  if (sc.type === 'hook' || sc.type === 'statement') h += `<div class="big">${withHl(sc.text, sc.highlight)}</div>`;
+  else if (sc.type === 'stat') { h += `<div class="num"><span class="n"></span></div><div class="label">${esc(sc.label)}</div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  else if (sc.type === 'bars') {
+    const mx = Math.max(...sc.items.map(x => x.value));
+    h += `<div class="barwrap"><div class="bars">` + sc.items.map((it, k) => `<div class="bar${it.hot ? ' hot' : ''}"><div class="v" data-v="${it.value}"></div><div class="col" data-h="${it.value / mx}"></div><div class="n">${esc(it.label)}</div></div>`).join('') + `</div></div>`;
+    if (sc.label) h += `<div class="label">${esc(sc.label)}</div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  else if (sc.type === 'compare') { const r = sc.rows[0];
+    h += `<div class="label" style="margin:0 0 20px">${esc(r.label)}</div><div class="ft"><span>${fmt(r.from, r.dec ?? 1)}${r.suffix ?? ''}</span><span class="arrow">→</span><span class="to"></span></div>`;
+    if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  else if (sc.type === 'cta') { h += `<div class="big">${esc(sc.text || 'Comenta')}</div><div><span class="cta-k">${esc(sc.keyword)}</span></div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  el.innerHTML = h; root.appendChild(el);
+});
+const chunks = []; { let cur = []; S.words.forEach((w, i) => { cur.push(i); if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === S.words.length - 1) { chunks.push(cur); cur = []; } }); }
+const cv = document.getElementById('bg'), cx = cv.getContext('2d');
+function drawBg(t) {
+  const g = cx.createLinearGradient(0, 0, 1080, 1920); g.addColorStop(0, '#13264A'); g.addColorStop(1, '#0A1530');
+  cx.fillStyle = g; cx.fillRect(0, 0, 1080, 1920);
+  cx.strokeStyle = 'rgba(242,179,61,.08)'; cx.lineWidth = 3;
+  const off = (t * 30) % 90;
+  for (let k = -30; k < 40; k++) { const x = k * 90 + off; cx.beginPath(); cx.moveTo(x, 0); cx.lineTo(x - 1100, 1920); cx.stroke(); }
+}
+window.renderAt = function (t) {
+  drawBg(t);
+  let cur = 0; S.scenes.forEach((sc, i) => { if (t >= sc.start) cur = i; });
+  document.getElementById('count').textContent = String(cur + 1).padStart(2, '0') + ' / ' + String(S.scenes.length).padStart(2, '0');
+  let src = S.source || '';
+  S.scenes.forEach((sc, i) => {
+    const el = document.getElementById('c' + i), lt = t - sc.start;
+    if (i === cur) {
+      if (sc.source) src = sc.source;
+      const a = back(lt / .5);
+      el.style.opacity = 1; el.style.zIndex = 10;
+      el.style.transform = `translateY(${(1 - a) * 900}px) rotate(${(1 - a) * 6}deg)`;
+      if (sc.type === 'stat') el.querySelector('.n').textContent = (sc.prefix || '') + fmt(sc.value * ease((lt - .3) / 1.1), sc.dec ?? 0) + (sc.suffix || '');
+      if (sc.type === 'bars') el.querySelectorAll('.bar').forEach((b, k) => { const p = ease((lt - .35 - k * .35) / .8);
+        b.querySelector('.col').style.height = (p * b.querySelector('.col').dataset.h * 330) + 'px';
+        b.querySelector('.v').textContent = p > 0 ? fmt(b.querySelector('.v').dataset.v * p, sc.dec ?? 1) + (sc.suffix || '') : ''; });
+      if (sc.type === 'compare') { const r = sc.rows[0], p = ease((lt - .6) / 1);
+        el.querySelector('.to').textContent = p > 0 ? fmt(r.from + (r.to - r.from) * p, r.dec ?? 1) + (r.suffix ?? '') : ''; }
+      if (sc.type === 'cta') { const k = el.querySelector('.cta-k'), p = back((lt - .35) / .5); k.style.transform = `scale(${.5 + .5 * p})`; k.style.transformOrigin = 'left center'; }
+    } else if (i === cur - 1) {
+      const a = ease((t - S.scenes[cur].start) / .5);
+      el.style.opacity = 1 - a * .55; el.style.zIndex = 5;
+      el.style.transform = `translateY(${-a * 70}px) scale(${1 - a * .07}) rotate(${-a * 3}deg)`;
+      el.style.filter = `brightness(${1 - a * .35})`;
+    } else { el.style.opacity = 0; }
+  });
+  document.getElementById('source').textContent = src ? 'Fuente: ' + src : '';
+  let html = '';
+  for (const c of chunks) { const s0 = S.words[c[0]].s, e1 = S.words[c[c.length - 1]].e;
+    if (t >= s0 - .05 && t < e1 + .25) { html = c.map(i => `<span class="${t >= S.words[i].s && t < S.words[i].e + .05 ? 'cur' : ''}">${esc(S.words[i].w)}</span>`).join(' '); break; } }
+  document.getElementById('subs').innerHTML = html;
+  return true;
+};
+</script>
+</body>
+</html>

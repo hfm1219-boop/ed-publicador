@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:B;src:url(fonts/barlow-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:B;src:url(fonts/barlow-latin-600-normal.woff2);font-weight:600}
+:root{--azul:#0F1E3A;--oro:#F2B33D;--papel:#F4F1EA}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--azul)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--papel);font-family:B}
+#bg{position:absolute;inset:0}
+.header{position:absolute;top:120px;left:96px;right:96px;font-family:BC;font-weight:700;font-size:38px;letter-spacing:6px;color:var(--papel)}
+.header .line{height:5px;background:var(--oro);margin-top:16px;transform-origin:left}
+.handle{position:absolute;top:212px;left:96px;font-family:B;font-weight:600;font-size:32px;color:var(--oro)}
+#progress{position:absolute;top:0;left:0;height:10px;background:var(--oro)}
+.scene{position:absolute;left:96px;right:96px;top:420px;height:720px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.kicker{font-family:BC;font-weight:700;font-size:48px;letter-spacing:4px;color:var(--oro);margin-bottom:18px}
+.big{font-family:BC;font-weight:800;font-size:132px;line-height:.98;text-transform:uppercase}
+.big .w{display:inline-block;margin-right:.22em}
+.hl{color:var(--oro)}
+.num{font-family:BC;font-weight:800;font-size:300px;line-height:.9;color:var(--oro);letter-spacing:-4px;white-space:nowrap}
+.num .n{display:inline-block}
+.label{font-family:BC;font-weight:800;font-size:76px;text-transform:uppercase;margin-top:20px}
+.sub{font-family:B;font-weight:400;font-size:44px;opacity:.85;margin-top:22px}
+.row{margin:22px 0}
+.row .rl{font-family:BC;font-weight:700;font-size:52px;letter-spacing:2px}
+.row .vals{font-family:BC;font-weight:800;font-size:100px;line-height:1;margin-top:6px}
+.row .vals .arrow{color:var(--oro);margin:0 22px}
+.row .bars{margin-top:16px}
+.bar{height:26px;background:rgba(244,241,234,.25);margin:8px 0;border-radius:3px}
+.bar.b2{background:var(--oro)}
+.compact .row{margin:10px 0}.compact .row .rl{font-size:42px}.compact .row .vals{font-size:78px}.compact .bar{height:20px;margin:6px 0}
+.tag{display:inline-block;font-family:BC;font-weight:800;font-size:48px;background:var(--oro);color:var(--azul);padding:4px 18px;margin-top:14px}
+.cta-k{display:inline-block;background:var(--oro);color:var(--azul);font-family:BC;font-weight:800;font-size:200px;line-height:1;padding:18px 44px 8px;margin-top:20px}
+#subs{position:absolute;left:80px;right:80px;top:1190px;text-align:center;font-family:BC;font-weight:800;font-size:84px;line-height:1.08;text-transform:uppercase;text-shadow:0 4px 18px rgba(0,0,0,.55)}
+#subs .cur{color:var(--oro)}
+#source{position:absolute;left:96px;right:96px;top:1430px;font-family:B;font-size:28px;opacity:.7;line-height:1.3}
+#wipe{position:absolute;left:0;top:-200px;width:220px;height:2320px;background:var(--oro);transform:translateX(-800px) skewX(-12deg)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <div id="progress"></div>
+  <div class="header">ECONOMÍA &amp; DEMOCRACIA<div class="line"></div></div>
+  <div class="handle">@economia_democracia</div>
+  <div id="scenes"></div>
+  <div id="subs"></div>
+  <div id="source"></div>
+  <div id="wipe"></div>
+</div>
+<script>
+// SPEC = {duration, scenes:[{type,start,end,...}], words:[{w,s,e}], source}
+const fmt = (v, dec) => {
+  const neg = v < 0; v = Math.abs(v);
+  let s = v.toFixed(dec);
+  let [i, d] = s.split('.');
+  i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return (neg ? '−' : '') + i + (d ? ',' + d : '');
+};
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeIO = x => { x = clamp(x); return x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x+2,3)/2; };
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function hlWords(text, hl) {
+  // wrap each word in span; words that appear in hl get gold
+  const hs = (hl||'').toUpperCase().split(/\s+/).filter(Boolean);
+  return text.toUpperCase().split(/\s+/).map(w =>
+    `<span class="w${hs.includes(w.replace(/[.,:;¿?¡!]/g,'')) || hs.includes(w) ? ' hl' : ''}">${esc(w)}</span>`).join('');
+}
+
+const S = window.SPEC;
+const root = document.getElementById('scenes');
+const fitters = []; let fitted = false;
+S.scenes.forEach((sc, i) => {
+  const el = document.createElement('div');
+  el.className = 'scene'; el.id = 'sc' + i;
+  let h = '';
+  if (sc.kicker) h += `<div class="kicker">${esc(sc.kicker)}</div>`;
+  if (sc.type === 'hook' || sc.type === 'statement') {
+    h += `<div class="big">${hlWords(sc.text, sc.highlight)}</div>`;
+  } else if (sc.type === 'stat') {
+    h += `<div class="num"><span class="n"></span></div><div class="label">${esc(sc.label)}</div>`;
+    if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`;
+  } else if (sc.type === 'compare') {
+    if (sc.rows.length > 2) el.classList.add('compact');
+    sc.rows.forEach((r, j) => {
+      const mx = Math.max(r.from, r.to);
+      h += `<div class="row" id="r${i}_${j}"><div class="rl">${esc(r.label)}</div>
+        <div class="vals"><span class="v1">${fmt(r.from, r.dec ?? 1)}${r.suffix ?? ''}</span><span class="arrow">→</span><span class="v2"></span></div>
+        <div class="bars"><div class="bar b1" data-w="${r.from/mx}"></div><div class="bar b2" data-w="${r.to/mx}"></div></div>
+        ${r.tag ? `<div class="tag">${esc(r.tag)}</div>` : ''}</div>`;
+    });
+    if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`;
+  } else if (sc.type === 'cta') {
+    h += `<div class="big">${hlWords(sc.text || 'COMENTA', '')}</div><div><span class="cta-k">${esc(sc.keyword)}</span></div>`;
+    if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`;
+  }
+  el.innerHTML = h;
+  root.appendChild(el);
+  if (sc.type === 'stat') fitters.push(() => {
+    const n = el.querySelector('.num'); n.firstChild.textContent = (sc.prefix||'') + fmt(sc.value, sc.dec ?? 0) + (sc.suffix||'');
+    let fs = 300; n.style.fontSize = fs + 'px';
+    const sp = n.querySelector('.n');
+    while (sp.offsetWidth > 888 && fs > 120) { fs -= 8; n.style.fontSize = fs + 'px'; }
+  });
+});
+
+// subtitle chunks: up to 4 words, break at punctuation
+const chunks = [];
+{ let cur = [];
+  S.words.forEach((w, i) => {
+    cur.push(i);
+    if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === S.words.length - 1) { chunks.push(cur); cur = []; }
+  });
+}
+
+// background: deterministic particles
+const cv = document.getElementById('bg'), cx = cv.getContext('2d');
+const P = Array.from({length: 70}, (_, i) => {
+  const r = Math.sin(i * 12.9898) * 43758.5453; const f = r - Math.floor(r);
+  const r2 = Math.sin(i * 78.233) * 12345.678; const f2 = r2 - Math.floor(r2);
+  return {x: f * 1080, y: f2 * 1920, s: 1.5 + f * 3.5, v: 8 + f2 * 22, a: .15 + f * .45};
+});
+function drawBg(t) {
+  const g = cx.createRadialGradient(540, 760, 80, 540, 760, 1300);
+  g.addColorStop(0, '#1B3260'); g.addColorStop(1, '#0A1428');
+  cx.fillStyle = g; cx.fillRect(0, 0, 1080, 1920);
+  cx.strokeStyle = 'rgba(242,179,61,.06)'; cx.lineWidth = 2;
+  const off = (t * 18) % 120;
+  for (let y = -120 + off; y < 1920; y += 120) { cx.beginPath(); cx.moveTo(0, y); cx.lineTo(1080, y); cx.stroke(); }
+  for (let x = 0; x < 1080; x += 120) { cx.beginPath(); cx.moveTo(x, 0); cx.lineTo(x, 1920); cx.stroke(); }
+  P.forEach(p => {
+    const y = ((p.y - t * p.v) % 1920 + 1920) % 1920;
+    cx.fillStyle = `rgba(242,179,61,${p.a * (.6 + .4 * Math.sin(t * 2 + p.x))})`;
+    cx.beginPath(); cx.arc(p.x, y, p.s, 0, 6.283); cx.fill();
+  });
+}
+
+window.renderAt = function (t) {
+  if (!fitted) { fitters.forEach(f => f()); fitted = true; }
+  drawBg(t);
+  document.getElementById('progress').style.width = (1080 * clamp(t / S.duration)) + 'px';
+  document.querySelector('.header .line').style.transform = `scaleX(${ease(t / .8)})`;
+  let src = S.source || '';
+  S.scenes.forEach((sc, i) => {
+    const el = document.getElementById('sc' + i);
+    const lt = t - sc.start, d = sc.end - sc.start;
+    if (lt < 0 || lt >= d) { el.style.opacity = 0; return; }
+    if (sc.source) src = sc.source;
+    const inA = ease(lt / .35), outA = clamp((d - lt) / .22);
+    el.style.opacity = Math.min(inA, outA);
+    el.style.transform = `translateY(${(1 - inA) * 60}px)`;
+    if (sc.type === 'hook' || sc.type === 'statement' || sc.type === 'cta') {
+      el.querySelectorAll('.big .w').forEach((w, k) => {
+        const a = ease((lt - k * .07) / .3);
+        w.style.opacity = a; w.style.transform = `translateY(${(1 - a) * 50}px) scale(${.9 + .1 * a})`;
+      });
+      const k = el.querySelector('.cta-k');
+      if (k) { const a = ease((lt - .35) / .4); k.style.transform = `scale(${.6 + .4 * a})`; k.style.opacity = a;
+        k.style.transformOrigin = 'left center'; }
+    } else if (sc.type === 'stat') {
+      const p = ease(lt / 1.1);
+      el.querySelector('.n').textContent = (sc.prefix || '') + fmt(sc.value * p, sc.dec ?? 0) + (sc.suffix || '');
+      const pulse = lt > 1.1 && lt < 1.4 ? 1 + .04 * Math.sin((lt - 1.1) / .3 * Math.PI) : 1;
+      el.querySelector('.num').style.transform = `scale(${pulse})`;
+    } else if (sc.type === 'compare') {
+      sc.rows.forEach((r, j) => {
+        const row = document.getElementById(`r${i}_${j}`);
+        const st = j * .5, p = easeIO((lt - st - .3) / 1.0);
+        row.style.opacity = ease((lt - st) / .3);
+        row.querySelector('.v2').textContent = fmt(r.from + (r.to - r.from) * p, r.dec ?? 1) + (r.suffix ?? '');
+        row.querySelector('.b1').style.width = (ease((lt - st) / .6) * row.querySelector('.b1').dataset.w * 888) + 'px';
+        row.querySelector('.b2').style.width = (p * row.querySelector('.b2').dataset.w * 888) + 'px';
+        const tg = row.querySelector('.tag'); if (tg) tg.style.opacity = clamp((lt - st - 1.3) / .3);
+      });
+    }
+  });
+  document.getElementById('source').textContent = src ? 'Fuente: ' + src : '';
+  // subtitles
+  let html = '';
+  for (const c of chunks) {
+    const s0 = S.words[c[0]].s, e1 = S.words[c[c.length - 1]].e;
+    if (t >= s0 - .05 && t < e1 + .25) {
+      html = c.map(i => `<span class="${t >= S.words[i].s && t < S.words[i].e + .05 ? 'cur' : ''}">${esc(S.words[i].w)}</span>`).join(' ');
+      break;
+    }
+  }
+  document.getElementById('subs').innerHTML = html;
+  // gold wipe between scenes
+  let wx = -800;
+  S.scenes.forEach((sc, i) => { if (i === 0) return; const u = (t - sc.start + .2) / .4; if (u > 0 && u < 1) wx = -800 + 2200 * easeIO(u); });
+  document.getElementById('wipe').style.transform = `translateX(${wx}px) skewX(-12deg)`;
+  return true;
+};
+</script>
+</body>
+</html>
