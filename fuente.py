@@ -101,8 +101,11 @@ def main():
         nuevos = 0
         for c in comentarios:
             cid = c["id"]
-            if cid in reg or c.get("username") == mio or not pide(c.get("text"), regla.get("palabra", "FUENTE")):
-                continue
+            previo = reg.get(cid, {})
+            intentos = previo.get("intentos", 1 if previo.get("estado") == "error" else 0)
+            if (previo and (previo.get("estado") != "error" or intentos >= 12)) \
+                    or c.get("username") == mio or not pide(c.get("text"), regla.get("palabra", "FUENTE")):
+                continue  # ya atendido, o error reintentado 12 veces (~1 hora)
             cuando = dt.datetime.strptime(c["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
             base = {"post": regla["codigo"], "usuario": c.get("username"), "comentario": c.get("text"),
                     "fecha_comentario": c["timestamp"], "revisado": ahora.isoformat()}
@@ -122,7 +125,7 @@ def main():
                 print(f"  ✓ DM a @{c.get('username')} ({regla['codigo']})")
             except Exception as e:
                 errores += 1
-                reg[cid] = {**base, "estado": "error", "error": str(e)[:500]}
+                reg[cid] = {**base, "estado": "error", "intentos": intentos + 1, "error": str(e)[:500]}
                 print(f"  ✗ @{c.get('username')}: {e}")
         print(f"· {regla['codigo']} ({regla.get('tema', '')}): {len(comentarios)} comentarios, {nuevos} pidieron FUENTE")
     REGISTRO.write_text(json.dumps(reg, ensure_ascii=False, indent=2), encoding="utf-8")
