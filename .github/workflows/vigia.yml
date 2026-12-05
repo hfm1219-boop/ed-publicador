@@ -1,0 +1,61 @@
+name: Vigía de Instagram
+
+# Corre ~5 h 40 min: revisa la cola cada minuto y los comentarios FUENTE cada 4 minutos.
+# Al terminar se relanza solo. El horario de respaldo lo reinicia si la cadena se corta.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */3 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: "17841466178737902"
+      FB_PAGE_ID: "256784880861401"
+      GRAPH: https://graph.facebook.com/v25.0
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vigilar cola y comentarios
+        id: vigilar
+        run: |
+          git config user.name "ed-publicador"
+          git config user.email "ed-publicador@users.noreply.github.com"
+          PAGE_TOKEN=$(curl -s -H "Authorization: Bearer $IG_TOKEN" "$GRAPH/$FB_PAGE_ID?fields=access_token" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('access_token',''))")
+          [ -n "$PAGE_TOKEN" ] && echo "::add-mask::$PAGE_TOKEN"
+          IG_USERNAME=$(curl -s -H "Authorization: Bearer $IG_TOKEN" "$GRAPH/$IG_USER_ID?fields=username" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('username',''))")
+          export PAGE_TOKEN IG_USERNAME
+          fin=$((SECONDS + 20400))
+          i=0
+          while [ $SECONDS -lt $fin ]; do
+            git pull -q --rebase || true
+            python3 publicar.py || true
+            if [ $((i % 4)) -eq 0 ]; then python3 fuente.py || true; fi
+            git add -A cola fuente*.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Resultado de publicación [skip ci]"
+              git push -q || { git pull -q --rebase && git push -q; } || true
+            fi
+            i=$((i + 1))
+            sleep 60
+          done
+          echo "completo=1" >> "$GITHUB_OUTPUT"
+
+      - name: Relevo
+        if: steps.vigilar.outputs.completo == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vigia.yml --ref main

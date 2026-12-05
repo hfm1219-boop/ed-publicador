@@ -1,11 +1,8 @@
 name: Publicar en Instagram
 
+# El vigía (vigia.yml) publica y responde FUENTE de forma continua.
+# Este flujo queda solo para lanzarlo a mano (por ejemplo, modo verificar).
 on:
-  push:
-    branches: [main]
-    paths: ["cola/**/post.json"]
-  schedule:
-    - cron: "*/5 * * * *"   # cada 5 min (mínimo de GitHub; puede retrasarse). Re-registrado 5 dic 2026
   workflow_dispatch:
     inputs:
       modo:

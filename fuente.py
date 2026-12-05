@@ -84,9 +84,13 @@ def main():
         print("Sin reglas en fuente.json")
         return
 
-    mio = llamar("GET", f"{GRAPH}/{IG_ID}?fields=username")["username"]
-    page_token = llamar("GET", f"{GRAPH}/{PAGE_ID}?fields=access_token")["access_token"]
-    medios = todas(f"{GRAPH}/{IG_ID}/media?fields=id,permalink,timestamp,caption&limit=50", maximo=100)
+    # El vigía pasa estos dos valores ya resueltos para no gastar llamadas en cada vuelta
+    mio = os.environ.get("IG_USERNAME") or llamar("GET", f"{GRAPH}/{IG_ID}?fields=username")["username"]
+    page_token = os.environ.get("PAGE_TOKEN") or llamar("GET", f"{GRAPH}/{PAGE_ID}?fields=access_token")["access_token"]
+    medios = todas(f"{GRAPH}/{IG_ID}/media?fields=id,permalink,timestamp,caption&limit=25", maximo=25)
+    limite = ahora - dt.timedelta(days=8)  # comentarios de más de 7 días ya no admiten respuesta privada
+    medios = [m for m in medios
+              if dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") >= limite]
     errores = 0
     for m in medios:
         cod = codigo(m.get("permalink"))
