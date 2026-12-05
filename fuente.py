@@ -75,20 +75,26 @@ def codigo(permalink):
 
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
-    reglas = {r["codigo"]: r for r in cfg.get("reglas", [])}
+    reglas = {r["codigo"]: r for r in cfg.get("reglas", []) if r.get("codigo")}
+    por_caption = [r for r in cfg.get("reglas", []) if not r.get("codigo") and r.get("caption_contiene")]
     modo = cfg.get("modo", "prueba")
     reg = json.loads(REGISTRO.read_text(encoding="utf-8")) if REGISTRO.exists() else {}
     ahora = dt.datetime.now(dt.timezone.utc)
-    if not reglas:
+    if not reglas and not por_caption:
         print("Sin reglas en fuente.json")
         return
 
     mio = llamar("GET", f"{GRAPH}/{IG_ID}?fields=username")["username"]
     page_token = llamar("GET", f"{GRAPH}/{PAGE_ID}?fields=access_token")["access_token"]
-    medios = todas(f"{GRAPH}/{IG_ID}/media?fields=id,permalink,timestamp&limit=50", maximo=100)
+    medios = todas(f"{GRAPH}/{IG_ID}/media?fields=id,permalink,timestamp,caption&limit=50", maximo=100)
     errores = 0
     for m in medios:
-        regla = reglas.get(codigo(m.get("permalink")))
+        cod = codigo(m.get("permalink"))
+        regla = reglas.get(cod)
+        if not regla:  # reglas preparadas antes de publicar: se reconocen por una frase del caption
+            regla = next((r for r in por_caption if normal(r["caption_contiene"]) in normal(m.get("caption"))), None)
+            if regla:
+                regla = {**regla, "codigo": cod}
         if not regla:
             continue
         comentarios = todas(f"{GRAPH}/{m['id']}/comments?fields=id,text,username,timestamp&limit=50")

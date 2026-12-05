@@ -12,6 +12,30 @@
       "tema": "Tu aporte a salud",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está el comunicado del Senado sobre la ponencia: https://www.senado.gov.co/index.php/el-senado/noticias/7797-ponencia-de-la-ley-de-rescate-economico-propone-recortar-el-estado. Busca la parte de aportes a salud. ¿En qué rango quedas tú?"
+    },
+    {
+      "caption_contiene": "El IVA no lo pagan las empresas",
+      "tema": "Quién paga el IVA (dom 6, programado en Instagram)",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el estudio del Banco de la República sobre el IVA: https://banrep.gov.co/es/publicaciones-investigaciones/borradores-economia/traspaso-incremento-tarifa-iva-sobre. Mira el resumen: el traspaso a precios fue mucho menor que el aumento y muy distinto por producto. ¿Qué impuesto revisamos después?"
+    },
+    {
+      "caption_contiene": "Mismo país, mismas leyes, distinta suerte",
+      "tema": "Pobreza e informalidad (lun 7, programado en Instagram)",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí están los dos boletines del DANE. Pobreza 2025: https://www.dane.gov.co/files/operaciones/PM/bol-PM-2025.pdf (página 6 para Valledupar). Informalidad: https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-jun-ago2026.pdf (página 7, las 23 ciudades). ¿Cómo salió tu ciudad?"
+    },
+    {
+      "caption_contiene": "En toda la OCDE, ningún país produce menos por hora trabajada",
+      "tema": "Productividad y competencia (mar 8, programado en Instagram)",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí están las dos fuentes de la OCDE. Sobre competencia y barreras de entrada en Colombia: https://www.oecd.org/en/publications/economic-policy-reforms-2023_9953de23-en/full-report/component-17.html. Sobre productividad por hora: https://www.oecd.org/es/publications/estudios-economicos-de-la-ocde-colombia-2024_e61e16ad-es/full-report/component-6. ¿Qué mercado abrirías primero?"
+    },
+    {
+      "caption_contiene": "Tu prima de diciembre puede comprar menos",
+      "tema": "Tu prima y la inflación (mié 9, programado en Instagram)",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está la página del IPC del DANE: https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc. En los anexos de variaciones de octubre 2026 está el 6,30 % anual. ¿Cuánto te subieron este año?"
     }
   ]
 }
