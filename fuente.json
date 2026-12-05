@@ -1,0 +1,17 @@
+{
+  "modo": "prueba",
+  "reglas": [
+    {
+      "codigo": "DgjO8JVRf5w",
+      "tema": "Salario mínimo y empleo",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el boletín del mercado laboral de octubre del DANE: https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIH-oct2026.pdf. En la página 3 están las tasas y en la 7, cuántas personas trabajan. ¿Cuánto debería subir 2027?"
+    },
+    {
+      "codigo": "Dgjc5BVxNkf",
+      "tema": "Tu aporte a salud",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el comunicado del Senado sobre la ponencia: https://www.senado.gov.co/index.php/el-senado/noticias/7797-ponencia-de-la-ley-de-rescate-economico-propone-recortar-el-estado. Busca la parte de aportes a salud. ¿En qué rango quedas tú?"
+    }
+  ]
+}

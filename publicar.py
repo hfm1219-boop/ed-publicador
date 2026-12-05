@@ -118,6 +118,22 @@ def publicar(pieza):
     return {"media_id": media_id, **info}
 
 
+def agregar_regla_fuente(post, permalink, nombre):
+    """Si post.json trae "dm_fuente", deja lista la regla del bot de FUENTE para esa publicación."""
+    import re
+    mensaje = post.get("dm_fuente")
+    m = re.search(r"/(?:reel|p|tv)/([^/?#]+)", permalink or "")
+    if not mensaje or not m:
+        return
+    ruta = RAIZ / "fuente.json"
+    cfg = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {"modo": "prueba", "reglas": []}
+    if any(r["codigo"] == m.group(1) for r in cfg["reglas"]):
+        return
+    cfg["reglas"].append({"codigo": m.group(1), "tema": post.get("tema", nombre),
+                          "palabra": post.get("palabra_fuente", "FUENTE"), "mensaje": mensaje})
+    ruta.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def vencida(post, ahora):
     cuando = post.get("publicar_en")
     return not cuando or dt.datetime.fromisoformat(cuando) <= ahora
@@ -139,6 +155,7 @@ def main():
             (pieza / "publicado.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
             for a in post["archivos"]:
                 (pieza / a).unlink(missing_ok=True)
+            agregar_regla_fuente(post, res.get("permalink"), pieza.name)
             print(f"   ✓ {res.get('permalink')}")
         except Exception as e:  # una pieza fallida no frena las demás
             fallos += 1
