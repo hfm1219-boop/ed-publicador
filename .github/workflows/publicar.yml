@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ["cola/**/post.json"]
   schedule:
-    - cron: "*/5 * * * *"   # cada 5 min, el mínimo de GitHub (puede retrasarse en horas pico)
+    - cron: "*/5 * * * *"   # cada 5 min (mínimo de GitHub; puede retrasarse). Re-registrado 5 dic 2026
   workflow_dispatch:
     inputs:
       modo:
