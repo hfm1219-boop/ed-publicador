@@ -118,9 +118,13 @@ def main():
                 reg[cid] = {**base, "estado": "prueba_no_enviado"}
                 print(f"  [prueba] le escribiría a @{c.get('username')} ({regla['codigo']})")
                 continue
+            cuerpo_dm = {"recipient": {"comment_id": cid}, "message": {"text": texto}}
             try:
-                llamar("POST", f"{GRAPH}/{IG_ID}/messages",
-                       {"recipient": {"comment_id": cid}, "message": {"text": texto}}, token=page_token)
+                try:
+                    llamar("POST", f"{GRAPH}/{IG_ID}/messages", cuerpo_dm, token=page_token)
+                except Exception as e1:  # respaldo: envío por la página de Facebook vinculada
+                    print(f"  · vía IG falló ({str(e1)[:120]}); intento vía página")
+                    llamar("POST", f"{GRAPH}/{PAGE_ID}/messages", cuerpo_dm, token=page_token)
                 reg[cid] = {**base, "estado": "enviado"}
                 print(f"  ✓ DM a @{c.get('username')} ({regla['codigo']})")
             except Exception as e:
