@@ -1,2 +1,28 @@
 # ed-publicador
-Publicador automatico de Economia y Democracia en Instagram
+
+Publica en Instagram (@economia_democracia) lo que Claude deja en `cola/`.
+
+## Cómo funciona
+1. Claude crea `cola/<fecha>_<tema>/` con `post.json` y el medio (MP4 para reels, JPG para imagen o carrusel).
+2. GitHub Actions corre cada 15 minutos (y al subir una pieza). Si `publicar_en` ya pasó, publica.
+3. Deja `publicado.json` con el enlace, o `error.json` con el motivo, y borra el medio del repositorio.
+
+## post.json
+```json
+{
+  "tipo": "reel",
+  "caption": "Texto del caption",
+  "archivos": ["reel.mp4"],
+  "publicar_en": "2026-12-06T18:30:00-05:00"
+}
+```
+`tipo`: `reel`, `imagen` o `carrusel` (2 a 10 imágenes). Sin `publicar_en` sale en la siguiente corrida.
+
+## Configuración (una vez)
+- Secreto `IG_TOKEN` (Settings → Secrets and variables → Actions): token del usuario del sistema `ed-publicador` del portafolio Economia & Democracia.
+- Probar: Actions → "Publicar en Instagram" → Run workflow → modo `verificar`.
+
+## Notas
+- El repositorio es público: una pieza en cola se puede ver aquí hasta que se publique. El token nunca aparece.
+- Los reels se suben directo a Meta (subida reanudable); las imágenes Instagram las descarga desde `raw.githubusercontent.com`.
+- Para reintentar una pieza con error, borra su `error.json`.
