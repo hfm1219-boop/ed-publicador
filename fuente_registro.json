@@ -1,1 +1,11 @@
-{}
+{
+  "17992514313087767": {
+    "post": "Dgjc5BVxNkf",
+    "usuario": "bto_fm",
+    "comentario": "Fuente",
+    "fecha_comentario": "2026-12-05T04:54:25+0000",
+    "revisado": "2026-12-05T05:05:42.612882+00:00",
+    "estado": "error",
+    "error": "POST https://graph.facebook.com/v25.0/17841466178737902/messages -> 403: {\"error\":{\"message\":\"(#200) The account owner has disabled access to Instagram Direct Messaging Outside of Instagram App.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A9ZYQ6dmfZjd17aIc5M5w0F\"}}"
+  }
+}
