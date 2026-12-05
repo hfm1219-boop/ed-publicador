@@ -36,6 +36,12 @@
       "tema": "Tu prima y la inflación (mié 9, programado en Instagram)",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está la página del IPC del DANE: https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc. En los anexos de variaciones de octubre 2026 está el 6,30 % anual. ¿Cuánto te subieron este año?"
+    },
+    {
+      "caption_contiene": "Un salario mínimo más alto sirve poco si no te contratan",
+      "tema": "Salario mínimo y empleo (republicado jue 10, programado en Instagram)",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el boletín del mercado laboral de octubre del DANE: https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIH-oct2026.pdf. En la página 3 están las tasas y en la 7, cuántas personas trabajan. ¿Cuánto debería subir 2027?"
     }
   ]
 }
