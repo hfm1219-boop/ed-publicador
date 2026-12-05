@@ -1,0 +1,11 @@
+{
+  "titulo": "Prueba técnica de voz (no se publica)",
+  "tema": "clasico",
+  "texto": "Esto es una prueba de Economía y Democracia.",
+  "fuente": "Prueba técnica",
+  "escenas": [
+    {"type": "hook", "text": "Prueba de voz", "highlight": "VOZ"}
+  ],
+  "caption": "Prueba técnica, no publicar.",
+  "publicar_en": "2027-12-31T05:00:00-05:00"
+}
