@@ -152,13 +152,14 @@ def main():
         b = base[g]
         L.append(f"| {nom} | {b['n']} | {b['views']} | {b['reach']} | {b['saved']} | {b['shares']} | {b['likes']} |")
     L += ["", f"## Últimos {VENTANA_REPORTE} días", "",
-          "| Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) |",
-          "|---|---|---|---|---|---|---|---|"]
+          "| Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |",
+          "|---|---|---|---|---|---|---|---|---|"]
     for f in sorted([f for f in filas if f["dias"] <= VENTANA_REPORTE], key=lambda x: x["fecha"], reverse=True):
         m = f["metricas"]
         etiqueta = f["tema"] or f["primera_linea"][:60]
         L.append(f"| {f['fecha'][:10]} | {f['formato']} | [{etiqueta}]({f['permalink']}) | {m.get('views', '—')} | "
-                 f"{m.get('reach', '—')} | {m.get('saved', '—')} | {m.get('shares', '—')} | {f['multiplo'].get('views', '—')} |")
+                 f"{m.get('reach', '—')} | {m.get('saved', '—')} | {m.get('shares', '—')} | {f['multiplo'].get('views', '—')} | "
+                 f"{str(round(m['ig_reels_avg_watch_time'] / 1000, 1)) + ' s' if isinstance(m.get('ig_reels_avg_watch_time'), (int, float)) else '—'} |")
     maduras = [f for f in filas if 7 <= f["dias"] <= VENTANA_MEDIANA and f["multiplo"].get("views")]
     if maduras:
         orden = sorted(maduras, key=lambda x: x["multiplo"]["views"], reverse=True)
@@ -166,8 +167,11 @@ def main():
         for f in orden[:5]:
             L.append(f"- {f['multiplo']['views']}× · {f['formato']} · {f['tema'] or f['primera_linea'][:70]} ({f['permalink']})")
         L += ["", "## Lo que quedó más abajo", ""]
-        for f in orden[-5:][::-1]:
+        for f in (orden[5:][-5:][::-1] if len(orden) > 5 else []):
             L.append(f"- {f['multiplo']['views']}× · {f['formato']} · {f['tema'] or f['primera_linea'][:70]} ({f['permalink']})")
+    if base["reel"]["n"] < 5 or base["feed"]["n"] < 5:
+        L.append("")
+        L.append(f"Ojo: pocas piezas para comparar (reels {base['reel']['n']}, carruseles o imágenes {base['feed']['n']}); los múltiplos todavía son una señal débil.")
     L += ["", "Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones."]
     if sin_datos:
         L.append(f"Aviso: {sin_datos} publicaciones recientes no devolvieron estadísticas.")
