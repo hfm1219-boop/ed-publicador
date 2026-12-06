@@ -1,0 +1,75 @@
+{
+ "titulo": "Trámites para abrir empresa · publicar lun 14 dic",
+ "tema": "tarjetas",
+ "texto": "Registrar una empresa en Colombia puede tomar un día. Dejarla lista para operar, dos mil setecientas cuarenta y cuatro horas de trámites. Son trescientas cuarenta y tres jornadas de trabajo antes de vender lo primero. Lo midió el Índice de Burocracia dos mil veintiséis. En América Latina, solo Perú pide más. Brasil pide ocho veces menos. Cada hora en trámites es una hora que no va a clientes ni a empleo. Y lo que no se puede formalizar, se queda en la informalidad. Compártelo con alguien que quiera emprender.",
+ "fuente": "Índice de Burocracia 2026, Adam Smith Center (FIU)",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Registrar: un día",
+   "text": "Operar: 2.744 horas de trámites",
+   "highlight": "2.744 horas",
+   "source": "Confecámaras (VUE) · Índice de Burocracia 2026, Adam Smith Center (FIU)"
+  },
+  {
+   "type": "stat",
+   "cue": "Dejarla lista",
+   "kicker": "Para abrir una pequeña empresa",
+   "value": 2744,
+   "dec": 0,
+   "label": "horas de trámites",
+   "sub": "Antes de operar formalmente"
+  },
+  {
+   "type": "stat",
+   "cue": "Son trescientas",
+   "value": 343,
+   "dec": 0,
+   "label": "jornadas de 8 horas",
+   "sub": "Antes de vender lo primero"
+  },
+  {
+   "type": "bars",
+   "cue": "En América",
+   "kicker": "Horas para abrir",
+   "dec": 0,
+   "suffix": "",
+   "items": [
+    {
+     "label": "Perú",
+     "value": 3853
+    },
+    {
+     "label": "Colombia",
+     "value": 2744,
+     "hot": true
+    },
+    {
+     "label": "Brasil",
+     "value": 334
+    }
+   ],
+   "sub": "16 países de América Latina · Colombia, segunda"
+  },
+  {
+   "type": "statement",
+   "cue": "Cada hora",
+   "text": "Una hora en trámites no va a clientes ni a empleo",
+   "highlight": "ni a empleo"
+  },
+  {
+   "type": "statement",
+   "cue": "Y lo que",
+   "text": "Lo que no se formaliza, se queda informal",
+   "highlight": "informal"
+  },
+  {
+   "type": "cta",
+   "cue": "Compártelo",
+   "text": "Compártelo",
+   "sub": "con alguien que quiera emprender"
+  }
+ ],
+ "caption": "Registrar una empresa en Colombia puede tomar un día. Dejarla lista para operar toma 2.744 horas de trámites, la segunda carga más alta entre 16 países de América Latina, solo detrás de Perú. Fuente: Índice de Burocracia 2026, Adam Smith Center for Economic Freedom (FIU). Compártelo con alguien que quiera emprender. #emprendimiento #tramites #economiacolombiana",
+ "publicar_en": "2026-12-14T05:00:00-05:00"
+}
