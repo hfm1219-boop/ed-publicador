@@ -74,7 +74,7 @@ S.scenes.forEach((sc, i) => {
   else if (sc.type === 'compare') { const r = sc.rows[0];
     h += `<div class="label" style="margin:0 0 20px">${esc(r.label)}</div><div class="ft"><span>${fmt(r.from, r.dec ?? 1)}${r.suffix ?? ''}</span><span class="arrow">→</span><span class="to"></span></div>`;
     if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
-  else if (sc.type === 'cta') { h += `<div class="big">${esc(sc.text || 'Comenta')}</div><div><span class="cta-k">${esc(sc.keyword)}</span></div>`; if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
+  else if (sc.type === 'cta') { h += `<div class="big">${esc(sc.text || 'Comenta')}</div>` + (sc.keyword ? `<div><span class="cta-k">${esc(sc.keyword)}</span></div>` : ''); if (sc.sub) h += `<div class="sub">${esc(sc.sub)}</div>`; }
   el.innerHTML = h; root.appendChild(el);
 });
 const chunks = []; { let cur = []; S.words.forEach((w, i) => { cur.push(i); if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === S.words.length - 1) { chunks.push(cur); cur = []; } }); }
@@ -104,7 +104,7 @@ window.renderAt = function (t) {
         b.querySelector('.v').textContent = p > 0 ? fmt(b.querySelector('.v').dataset.v * p, sc.dec ?? 1) + (sc.suffix || '') : ''; });
       if (sc.type === 'compare') { const r = sc.rows[0], p = ease((lt - .6) / 1);
         el.querySelector('.to').textContent = p > 0 ? fmt(r.from + (r.to - r.from) * p, r.dec ?? 1) + (r.suffix ?? '') : ''; }
-      if (sc.type === 'cta') { const k = el.querySelector('.cta-k'), p = back((lt - .35) / .5); k.style.transform = `scale(${.5 + .5 * p})`; k.style.transformOrigin = 'left center'; }
+      if (sc.type === 'cta') { const k = el.querySelector('.cta-k'), p = back((lt - .35) / .5); if (k) { k.style.transform = `scale(${.5 + .5 * p})`; k.style.transformOrigin = 'left center'; } }
     } else if (i === cur - 1) {
       const a = ease((t - S.scenes[cur].start) / .5);
       el.style.opacity = 1 - a * .55; el.style.zIndex = 5;
