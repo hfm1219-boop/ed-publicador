@@ -1,0 +1,18 @@
+{
+  "titulo": "Supervivencia empresarial · publicar mar 22 dic",
+  "tema": "tarjetas",
+  "texto": "De cada tres empresas que nacen en Colombia, dos cierran antes de cumplir cinco años. De las trescientas seis mil que se crearon en dos mil diecinueve, solo noventa y ocho mil seguían activas en dos mil veinticuatro. Y de esas, apenas siete de cada cien lograron crecer de tamaño. En la OCDE, más del cuarenta por ciento pasa los cinco años. Aquí, más de la mitad de los negocios nace por necesidad, no por oportunidad. Sin empresas que duren y crezcan, no hay empleo formal que alcance. Comenta fuente y te mando el estudio.",
+  "fuente": "Confecámaras y BID Invest, Observatorio de Movilidad Empresarial (2025)",
+  "escenas": [
+    {"type": "hook", "kicker": "De cada 3 empresas", "text": "Dos cierran antes de los 5 años", "highlight": "Dos cierran"},
+    {"type": "bars", "cue": "De las trescientas", "kicker": "Empresas creadas en 2019", "dec": 0, "suffix": "", "items": [{"label": "Creadas 2019", "value": 306607}, {"label": "Activas 2024", "value": 98383, "hot": true}], "sub": "Supervivencia a cinco años: 32 %"},
+    {"type": "stat", "cue": "Y de esas", "kicker": "De las que sobreviven", "value": 6.8, "dec": 1, "suffix": "%", "label": "creció de tamaño", "sub": "Pasó de micro a pequeña, mediana o grande"},
+    {"type": "bars", "cue": "En la OCDE", "kicker": "Sobreviven 5 años", "dec": 0, "suffix": "%", "items": [{"label": "Colombia", "value": 32, "hot": true}, {"label": "OCDE", "value": 40}], "sub": "En la OCDE, más del 40 %", "source": "Confecámaras y BID Invest (2025); comparación OCDE citada por Confecámaras"},
+    {"type": "statement", "cue": "Aquí, más", "kicker": "57 %", "text": "Nacen por necesidad, no por oportunidad", "highlight": "por necesidad", "source": "Confecámaras, presidente Nicolás Botero-Páramo, La República (4 jun 2026)"},
+    {"type": "statement", "cue": "Sin empresas", "text": "Sin empresas que duren, no hay empleo formal", "highlight": "empleo formal"},
+    {"type": "cta", "cue": "Comenta", "text": "Comenta", "keyword": "FUENTE", "sub": "Te mando el estudio por DM"}
+  ],
+  "caption": "De cada tres empresas que nacen en Colombia, dos cierran antes de cumplir cinco años. De las 306.607 creadas en 2019, solo 98.383 seguían activas en 2024, y de esas apenas el 6,8 % creció de tamaño. Fuente: Confecámaras y BID Invest, Observatorio de Movilidad Empresarial. Comenta FUENTE y te envío el estudio. #emprendimiento #empresas #economiacolombiana",
+  "publicar_en": "2026-12-22T05:00:00-05:00",
+  "dm_fuente": "Hola {nombre}, aquí está el resumen de BID Invest sobre el estudio con Confecámaras: https://idbinvest.org/es/blog/impacto-en-el-desarrollo/seis-factores-que-impulsan-el-crecimiento-empresarial-en-colombia. Ahí están las 306.607 empresas de 2019 y los seis factores de las que crecen. ¿Cuál crees que pesa más?"
+}
