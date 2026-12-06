@@ -176,7 +176,26 @@ def main():
     if sin_datos:
         L.append(f"Aviso: {sin_datos} publicaciones recientes no devolvieron estadísticas.")
     (ESTADO / "metricas.md").write_text("\n".join(L) + "\n")
-    print(f"ok: {len(filas)} publicaciones, sin datos: {sin_datos}")
+
+    # Comentarios de los últimos 14 días, sin nombres de usuario (el repositorio es público).
+    # Sirven para sacar ganchos y temas con las palabras de la audiencia. Se omiten los "FUENTE".
+    coment = []
+    for p_, f in zip(posts, filas):
+        if f["dias"] > VENTANA_REPORTE:
+            continue
+        try:
+            r = get(f"{p_['id']}/comments", {"fields": "text,timestamp,like_count", "limit": 50})
+        except RuntimeError:
+            continue
+        for c in r.get("data", []):
+            t = (c.get("text") or "").strip()
+            if not t or t.lower().strip(" .!¡") in ("fuente",):
+                continue
+            coment.append({"post": f["codigo"], "tema": f["tema"] or f["primera_linea"][:60],
+                           "fecha": c.get("timestamp"), "me_gusta": c.get("like_count"), "texto": t[:500]})
+    (ESTADO / "comentarios.json").write_text(json.dumps(
+        {"actualizado": salida["actualizado"], "comentarios": coment}, ensure_ascii=False, indent=1))
+    print(f"ok: {len(filas)} publicaciones, sin datos: {sin_datos}, comentarios: {len(coment)}")
 
 
 if __name__ == "__main__":

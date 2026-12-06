@@ -10,8 +10,12 @@ post.json:
   "caption": "texto...",
   "archivos": ["video.mp4"]            # o ["1.jpg","2.jpg",...] para carrusel
   "publicar_en": "2026-12-06T18:30:00-05:00",   # opcional; sin esto sale ya
-  "portada_ms": 1500                    # opcional, solo reels: milisegundo de la portada
+  "portada_ms": 1500,                   # opcional, solo reels: milisegundo de la portada
+  "encuesta": {"opciones": ["Sí", "No"], "extendida": false},   # opcional: encuesta en el caption (2 a 4 opciones, máx. 25 caracteres)
+  "invitar_comentarios": true           # opcional: invitación a comentar (el caption es la pregunta)
 }
+"tipo": "historia" publica una historia de imagen (1080x1920, JPEG, un solo archivo, sin caption ni stickers).
+Una publicación lleva como máximo un complemento: encuesta o invitación a comentar, no ambos.
 Al publicar escribe cola/<pieza>/publicado.json y borra los archivos de medios.
 """
 import datetime as dt
@@ -70,8 +74,28 @@ def esperar_contenedor(cid, limite=600):
         time.sleep(10)
 
 
-def contenedor_reel(video, caption, portada_ms=None):
+def complementos(post):
+    """Encuesta o invitación a comentar en el caption (API con inicio de sesión de Facebook, desde sep 2026)."""
+    enc, inv = post.get("encuesta"), post.get("invitar_comentarios")
+    if enc and inv:
+        raise RuntimeError("Una publicación lleva encuesta o invitación a comentar, no ambas")
+    if enc:
+        ops = enc.get("opciones") or []
+        if not 2 <= len(ops) <= 4 or any(not 1 <= len(o) <= 25 for o in ops):
+            raise RuntimeError("La encuesta lleva de 2 a 4 opciones de 1 a 25 caracteres")
+        poll = {f"option_{l}": o for l, o in zip("abcd", ops)}
+        datos = {"poll_attachment": json.dumps(poll, ensure_ascii=False)}
+        if enc.get("extendida"):
+            datos["is_poll_duration_extended"] = "true"
+        return datos
+    if inv:
+        return {"is_comment_prompt_used": "true"}
+    return {}
+
+
+def contenedor_reel(video, caption, portada_ms=None, extra=None):
     datos = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
+    datos.update(extra or {})
     if portada_ms is not None:
         datos["thumb_offset"] = str(portada_ms)
     cid = llamar("POST", f"{GRAPH}/{IG_ID}/media", datos)["id"]
@@ -82,12 +106,15 @@ def contenedor_reel(video, caption, portada_ms=None):
     return cid
 
 
-def contenedor_imagen(img, caption=None, en_carrusel=False):
+def contenedor_imagen(img, caption=None, en_carrusel=False, extra=None, historia=False):
     datos = {"image_url": url_publica(img)}
-    if en_carrusel:
+    if historia:
+        datos["media_type"] = "STORIES"
+    elif en_carrusel:
         datos["is_carousel_item"] = "true"
     else:
         datos["caption"] = caption
+        datos.update(extra or {})
     return llamar("POST", f"{GRAPH}/{IG_ID}/media", datos)["id"]
 
 
@@ -98,10 +125,15 @@ def publicar(pieza):
     for a in archivos:
         if not a.exists():
             raise RuntimeError(f"Falta el archivo {a.name}")
-    if tipo == "reel":
-        cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"))
+    extra = complementos(post)
+    if tipo == "historia":
+        if extra:
+            raise RuntimeError("Las historias no admiten encuesta ni invitación a comentar por la API")
+        cid = contenedor_imagen(archivos[0], historia=True)
+    elif tipo == "reel":
+        cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"), extra)
     elif tipo == "imagen":
-        cid = contenedor_imagen(archivos[0], caption)
+        cid = contenedor_imagen(archivos[0], caption, extra=extra)
     elif tipo == "carrusel":
         if not 2 <= len(archivos) <= 10:
             raise RuntimeError("Un carrusel lleva de 2 a 10 imágenes")
@@ -109,13 +141,20 @@ def publicar(pieza):
         for h in hijos:
             esperar_contenedor(h)
         cid = llamar("POST", f"{GRAPH}/{IG_ID}/media", {
-            "media_type": "CAROUSEL", "children": ",".join(hijos), "caption": caption})["id"]
+            "media_type": "CAROUSEL", "children": ",".join(hijos), "caption": caption, **extra})["id"]
     else:
         raise RuntimeError(f"Tipo desconocido: {tipo}")
     esperar_contenedor(cid)
     media_id = llamar("POST", f"{GRAPH}/{IG_ID}/media_publish", {"creation_id": cid})["id"]
     info = llamar("GET", f"{GRAPH}/{media_id}?fields=permalink,timestamp")
-    return {"media_id": media_id, **info}
+    res = {"media_id": media_id, **info}
+    if extra:
+        try:
+            est = llamar("GET", f"{GRAPH}/{media_id}?fields=caption_add_on_attachment_status")
+            res["complemento"] = est.get("caption_add_on_attachment_status")
+        except Exception as e:  # el post ya salió; solo se registra
+            res["complemento"] = f"sin confirmar: {e}"[:300]
+    return res
 
 
 def agregar_regla_fuente(post, permalink, nombre):
