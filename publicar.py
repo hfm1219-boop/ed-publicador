@@ -170,5 +170,8 @@ if __name__ == "__main__":
         print(json.dumps(llamar("GET", f"{GRAPH}/me?fields=id,name"), ensure_ascii=False))
         print(json.dumps(llamar("GET", f"{GRAPH}/{IG_ID}?fields=username,followers_count,media_count"), ensure_ascii=False))
         print(json.dumps(llamar("GET", f"{GRAPH}/{IG_ID}/content_publishing_limit?fields=config,quota_usage"), ensure_ascii=False))
+        medios = llamar("GET", f"{GRAPH}/{IG_ID}/media?fields=timestamp,media_product_type,permalink,caption&limit=5")
+        for m in medios.get("data", []):
+            print(m.get("timestamp"), m.get("media_product_type"), m.get("permalink"), "|", (m.get("caption") or "SIN CAPTION")[:70].replace("\n", " "))
     else:
         main()
