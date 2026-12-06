@@ -1,4 +1,4 @@
-# Métricas de @economia_democracia · 2026-12-06 15:30 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-06 15:31 (hora de Bogotá)
 
 Seguidores: 2931 · Publicaciones: 129
 
@@ -11,12 +11,12 @@ Seguidores: 2931 · Publicaciones: 129
 
 ## Últimos 14 días
 
-| Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) |
-|---|---|---|---|---|---|---|---|
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 191 | 168 | 0 | 1 | — |
-| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 127 | 74 | 1 | 0 | 0.35 |
-| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 285 | 229 | 1 | 0 | — |
-| 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 106 | 43 | 0 | 0 | 0.3 |
+| Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 191 | 168 | 0 | 1 | — | 5.3 s |
+| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 127 | 74 | 1 | 0 | 0.35 | — |
+| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 285 | 229 | 1 | 0 | — | 20.1 s |
+| 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 106 | 43 | 0 | 0 | 0.3 | — |
 
 ## Lo que más superó su mediana (90 días, piezas con 7 días o más)
 
@@ -32,6 +32,7 @@ Seguidores: 2931 · Publicaciones: 129
 - 0.93× · carousel_album · 📊 ¿Más impuestos significan necesariamente más recaudo? (https://www.instagram.com/p/DfTXdDjkbY6/)
 - 0.98× · carousel_album · 🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas? (https://www.instagram.com/p/DfLCiXdjyHy/)
 - 0.99× · carousel_album · 📉 Colombia: más inflación, menos crecimiento y tasas de interés elevad (https://www.instagram.com/p/DfX8RJ8Dy34/)
-- 1.01× · carousel_album · 📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN CADA CIUDAD (https://www.instagram.com/p/DfybxfBEdub/)
+
+Ojo: pocas piezas para comparar (reels 0, carruseles o imágenes 10); los múltiplos todavía son una señal débil.
 
 Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones.
