@@ -1,6 +1,6 @@
-# Métricas de @economia_democracia · 2026-12-06 15:31 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-06 18:42 (hora de Bogotá)
 
-Seguidores: 2931 · Publicaciones: 129
+Seguidores: 2932 · Publicaciones: 129
 
 ## Mediana de los últimos 90 días (piezas con 2 días o más)
 
@@ -13,7 +13,7 @@ Seguidores: 2931 · Publicaciones: 129
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 191 | 168 | 0 | 1 | — | 5.3 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 201 | 176 | 0 | 1 | — | 5.2 s |
 | 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 127 | 74 | 1 | 0 | 0.35 | — |
 | 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 285 | 229 | 1 | 0 | — | 20.1 s |
 | 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 106 | 43 | 0 | 0 | 0.3 | — |
