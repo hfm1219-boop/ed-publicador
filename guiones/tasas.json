@@ -1,0 +1,18 @@
+{
+  "titulo": "Tu crédito y el Banco de la República · publicar vie 18 dic",
+  "tema": "terminal",
+  "ticker": "BANCO DE LA REPÚBLICA · TASA DE INTERÉS · USURA · TU TARJETA · ",
+  "texto": "Hoy el Banco de la República decide su tasa de interés. Y esa decisión llega a tu tarjeta de crédito. En enero, lo máximo que te podían cobrar era veinticuatro por ciento al año. En diciembre, veintinueve. La tasa del Banco subió tres puntos este año: de nueve con veinticinco a doce con veinticinco. ¿Por qué? Por la inflación. Y el propio Banco dice que las finanzas del Estado son un factor de primer orden. Por eso el déficit no es un tema lejano: también se paga en tus cuotas. Comenta fuente y te mando el comunicado del Banco.",
+  "fuente": "Banco de la República; Superintendencia Financiera",
+  "escenas": [
+    {"type": "statement", "kicker": "hoy decide el banrep", "text": "Esa decisión llega a tu tarjeta de crédito.", "highlight": "tu tarjeta", "source": "Banco de la República, calendario de la Junta Directiva (reunión del 18 dic 2026)"},
+    {"type": "stat", "cue": "En enero", "kicker": "usura --consumo", "value": 29.27, "dec": 2, "suffix": "%", "label": "lo máximo que te pueden cobrar al año", "sub": "Diciembre 2026. En enero era 24,36 %", "source": "Superintendencia Financiera, Resoluciones 2288 de 2025 y 1908 de 2026"},
+    {"type": "stat", "cue": "La tasa del", "kicker": "banrep --tasa", "value": 12.25, "dec": 2, "suffix": "%", "label": "tasa del Banco de la República", "sub": "Diciembre 2025: 9,25 %. Tres puntos más en 2026", "source": "Banco de la República, comunicados de la Junta (dic 2025 y oct 2026)"},
+    {"type": "quote", "cue": "Y el propio", "kicker": "banrep --comunicado", "text": "La evolución de las finanzas públicas es un factor de primer orden.", "highlight": "factor de primer orden", "who": "Junta Directiva del Banco de la República, 30 oct 2026", "source": "Banco de la República, comunicado del 30 oct 2026"},
+    {"type": "statement", "cue": "Por eso", "kicker": "tesis", "text": "El déficit también se paga en tus cuotas.", "highlight": "tus cuotas"},
+    {"type": "cta", "cue": "Comenta", "kicker": "pedido", "text": "Comenta", "keyword": "FUENTE", "sub": "Te mando el comunicado del Banco por DM"}
+  ],
+  "caption": "En enero, la tasa máxima de un crédito de consumo era 24,36 % al año. En diciembre es 29,27 %. La tasa del Banco de la República subió de 9,25 % a 12,25 % en 2026, y el propio Banco dice que las finanzas públicas son un factor de primer orden. Fuente: Banco de la República y Superfinanciera. Comenta FUENTE y te envío el comunicado. #tasasdeinteres #bancodelarepublica #economiacolombiana",
+  "publicar_en": "2026-12-18T05:00:00-05:00",
+  "dm_fuente": "Hola {nombre}, aquí está el comunicado del Banco de la República de octubre, donde dice que las finanzas públicas son un factor de primer orden: https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026. La tasa de usura de diciembre (29,27 %) está en la Resolución 1908 de 2026 de la Superfinanciera. ¿Cuánto pagas hoy por tu tarjeta?"
+}
