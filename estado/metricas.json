@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 18:42",
+ "actualizado": "2026-12-06 19:32",
  "cuenta": {
   "id": "17841466178737902",
   "followers_count": 2932,
@@ -37,13 +37,13 @@
    "primera_linea": "El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 % a 19 %, entre 33 % y 40 % del aumento",
    "metricas": {
     "views": 201,
-    "reach": 176,
+    "reach": 177,
     "saved": 0,
     "shares": 1,
     "likes": 4,
-    "comments": 1,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 5156
+    "comments": 2,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 5142
    },
    "no_disponibles": [],
    "multiplo": {}
@@ -947,7 +947,7 @@
    "codigo": "DaOqqLxEVQB",
    "permalink": "https://www.instagram.com/p/DaOqqLxEVQB/",
    "fecha": "2026-06-30 18:53",
-   "dias": 158,
+   "dias": 159,
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El Banco de la República elevó la tasa de interés de 11,25 % a 12 %, un aumento de 75 puntos básicos.",
@@ -1115,7 +1115,7 @@
    "codigo": "DZyVlBIEZp6",
    "permalink": "https://www.instagram.com/p/DZyVlBIEZp6/",
    "fecha": "2026-06-19 18:50",
-   "dias": 169,
+   "dias": 170,
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Impuestos, gasto público y redistribución",
@@ -1355,7 +1355,7 @@
    "codigo": "DK0cfGAPmCE",
    "permalink": "https://www.instagram.com/reel/DK0cfGAPmCE/",
    "fecha": "2025-06-12 18:43",
-   "dias": 541,
+   "dias": 542,
    "formato": "reel",
    "tema": null,
    "primera_linea": "Mañana se presentarán las razones para salirse de la regla fiscal…",
