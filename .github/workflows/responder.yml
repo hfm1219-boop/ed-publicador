@@ -1,0 +1,25 @@
+name: Responder un comentario (aprobado)
+on:
+  workflow_dispatch:
+    inputs:
+      post: {description: "Código del post", required: true}
+      comentario: {description: "Texto exacto del comentario", required: true}
+      respuesta: {description: "Respuesta aprobada", required: true}
+permissions:
+  contents: write
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: "17841466178737902"
+      FB_PAGE_ID: "256784880861401"
+      POST: ${{ inputs.post }}
+      COMENTARIO: ${{ inputs.comentario }}
+      RESPUESTA: ${{ inputs.respuesta }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 responder_uno.py "$POST" "$COMENTARIO" "$RESPUESTA"
+      - run: |
+          git config user.name "ed-publicador"; git config user.email "ed-publicador@users.noreply.github.com"
+          git add respuestas_registro.json && git commit -q -m "Respuesta manual [skip ci]" && (git push -q || (git pull -q --rebase && git push -q)) || true

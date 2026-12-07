@@ -43,8 +43,8 @@ jobs:
           while [ $SECONDS -lt $fin ]; do
             git pull -q --rebase || true
             python3 publicar.py || true
-            if [ $((i % 4)) -eq 0 ]; then python3 fuente.py || true; fi
-            git add -A cola fuente*.json
+            if [ $((i % 4)) -eq 0 ]; then python3 fuente.py || true; python3 respuestas.py || true; fi
+            git add -A cola fuente*.json respuestas_registro.json estado/pendientes_respuesta.json
             if ! git diff --cached --quiet; then
               git commit -q -m "Resultado de publicación [skip ci]"
               git push -q || { git pull -q --rebase && git push -q; } || true

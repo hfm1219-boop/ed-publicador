@@ -1,0 +1,31 @@
+{
+  "modo": "prueba",
+  "ventana_horas": 72,
+  "fuente": [
+    "Te lo envié por DM 📩",
+    "Listo, revisa tus mensajes.",
+    "Enviado. Si no lo ves, mira en solicitudes de mensajes.",
+    "Ya te llegó por mensaje directo.",
+    "Hecho, está en tu bandeja de mensajes.",
+    "Te lo mandé. Cuéntame qué te pareció.",
+    "Enviado 📩 Si no aparece, revisa solicitudes.",
+    "Listo, te escribí por DM."
+  ],
+  "apoyo": [
+    "Gracias por verlo.",
+    "Gracias. ¿Lo has notado en tus compras del mes?",
+    "Qué bueno que te sirvió.",
+    "Gracias, se vienen más.",
+    "Gracias por estar pendiente.",
+    "Me alegra que se entienda. Esa es la idea.",
+    "Gracias 🙌",
+    "Gracias. Si te sirvió, compártelo con alguien.",
+    "Gracias por comentar.",
+    "Así es. Gracias por verlo.",
+    "Gracias, cada cifra tiene su fuente.",
+    "Gracias. Si quieres los datos, comenta FUENTE.",
+    "Gracias por el apoyo.",
+    "Qué bien que te gustó.",
+    "Gracias. ¿Qué tema quieres que revisemos?"
+  ]
+}
