@@ -27,6 +27,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from revisar import revisar, limpiar
 
 API = os.environ.get("GRAPH_VERSION", "v25.0")
 GRAPH = f"https://graph.facebook.com/{API}"
@@ -125,6 +126,10 @@ def publicar(pieza):
     for a in archivos:
         if not a.exists():
             raise RuntimeError(f"Falta el archivo {a.name}")
+    bloqueos, _ = revisar(post)
+    if bloqueos:
+        raise RuntimeError("Control del caption: " + " | ".join(bloqueos))
+    caption = limpiar(caption)
     extra = complementos(post)
     if tipo == "historia":
         if extra:
@@ -185,8 +190,16 @@ def main():
         if (pieza / "publicado.json").exists() or (pieza / "error.json").exists():
             continue
         post = json.loads((pieza / "post.json").read_text(encoding="utf-8"))
+        b, a = revisar(post)
+        rev = pieza / "revision.json"
+        nuevo = json.dumps({"bloqueos": b, "avisos": a}, ensure_ascii=False, indent=2)
+        if b or a:
+            if not rev.exists() or rev.read_text(encoding="utf-8") != nuevo:
+                rev.write_text(nuevo, encoding="utf-8")
+        elif rev.exists():
+            rev.unlink()
         if not vencida(post, ahora):
-            print(f"· {pieza.name}: programada para {post['publicar_en']}")
+            print(f"· {pieza.name}: programada para {post['publicar_en']}" + (" · BLOQUEADA por el control del caption" if b else ""))
             continue
         print(f"→ Publicando {pieza.name} ({post['tipo']})")
         try:
