@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 19:32",
+ "actualizado": "2026-12-06 19:49",
  "cuenta": {
   "id": "17841466178737902",
   "followers_count": 2932,
@@ -35,15 +35,16 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 % a 19 %, entre 33 % y 40 % del aumento",
+   "caption_completo": "El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 % a 19 %, entre 33 % y 40 % del aumento llegó a los precios, según el método (Banco de la República, Borradores de Economía 1310, 2025). Comenta FUENTE y te envío el estudio. #IVA #impuestos #economiacolombiana",
    "metricas": {
-    "views": 201,
+    "views": 203,
     "reach": 177,
     "saved": 0,
     "shares": 1,
     "likes": 4,
     "comments": 2,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 5142
+    "ig_reels_avg_watch_time": 5442
    },
    "no_disponibles": [],
    "multiplo": {}
@@ -56,6 +57,7 @@
    "formato": "carousel_album",
    "tema": "votar-no-basta",
    "primera_linea": "Votas unos pocos días cada cuatro años. Las reglas del juego te afectan todos los demás. En Economía & Democra",
+   "caption_completo": "Votas unos pocos días cada cuatro años. Las reglas del juego te afectan todos los demás. En Economía & Democracia explico con datos cómo los impuestos, la regulación y las instituciones cambian tu bolsillo y tus oportunidades. La tesis de la cuenta es simple: una economía libre sostiene una democrac",
    "metricas": {
     "views": 127,
     "reach": 74,
@@ -82,6 +84,7 @@
    "formato": "reel",
    "tema": "2026-12-04_salud",
    "primera_linea": "Si ganas más de dos salarios mínimos, tu aporte a salud podría subir con la Ley de Rescate. La ponencia del Se",
+   "caption_completo": "Si ganas más de dos salarios mínimos, tu aporte a salud podría subir con la Ley de Rescate. La ponencia del Senado (2 dic) deja el aporte en 4 % hasta dos mínimos, 4,5 % entre dos y tres, 5 % entre tres y cuatro, y hasta 9 % para los ingresos más altos. Todavía no es ley y puede cambiar en las plena",
    "metricas": {
     "views": 285,
     "reach": 229,
@@ -90,7 +93,7 @@
     "likes": 1,
     "comments": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 20107
+    "ig_reels_avg_watch_time": 20045
    },
    "no_disponibles": [],
    "multiplo": {}
@@ -103,6 +106,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🇪🇸 Cuando el rechazo pesa más que las propuestas.",
+   "caption_completo": "🇪🇸 Cuando el rechazo pesa más que las propuestas.\n\nLas recientes elecciones en España y el retroceso electoral del PSOE de Pedro Sánchez invitan a reflexionar sobre un fenómeno estudiado por la ciencia política: el partidismo negativo.\n\nEn 2016, Alan Abramowitz y Steven Webster documentaron cómo, en",
    "metricas": {
     "views": 106,
     "reach": 43,
@@ -129,6 +133,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN CADA CIUDAD",
+   "caption_completo": "📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN CADA CIUDAD\n\nLa inflación anual alcanzó el 6,30 % en octubre de 2026, mientras que el incremento acumulado del año llegó al 5,94 %.\n\n📍 Las diferencias regionales son significativas:\n\n🔺 Armenia registró la mayor inflación anual del país: 7,29 %.\n\n🔻 V",
    "metricas": {
     "views": 364,
     "reach": 151,
@@ -155,6 +160,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interés todavía elevadas.",
+   "caption_completo": "📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interés todavía elevadas.\n\nEl Banco de Bogotá, a partir del último Informe de Política Monetaria del Banco de la República, advierte sobre un posible escenario de estanflación: una economía que pierde dinamismo mientras los precios sigu",
    "metricas": {
     "views": 250,
     "reach": 115,
@@ -181,6 +187,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "📉 Colombia: más inflación, menos crecimiento y tasas de interés elevadas.",
+   "caption_completo": "📉 Colombia: más inflación, menos crecimiento y tasas de interés elevadas.\n\nEl Banco de la República revisó sus proyecciones económicas para 2026 y 2027, mostrando un panorama más complejo:\n\n📈 Inflación 2026: 7,1% (antes 6,9%)\n📈 Inflación 2027: 4,8% (antes 4,3%)\n\n📉 Crecimiento PIB 2026: 2,0% (antes 2",
    "metricas": {
     "views": 354,
     "reach": 179,
@@ -207,6 +214,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🇨🇴 Colombia ocupa el puesto 37 de 38 países de la OCDE en competitividad fiscal.",
+   "caption_completo": "🇨🇴 Colombia ocupa el puesto 37 de 38 países de la OCDE en competitividad fiscal.\n\nSegún el Índice de Competitividad Fiscal 2026, el principal problema no es únicamente cuánto se recauda, sino cómo se grava la inversión y el capital.\n\n📊 Los datos más relevantes:\n\n• Impuesto de renta empresarial: 35 %",
    "metricas": {
     "views": 535,
     "reach": 314,
@@ -233,6 +241,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar más impuestos?",
+   "caption_completo": "🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar más impuestos?\n\nEl Proyecto de Ley de Rescate Económico plantea un ajuste fiscal equivalente al 4,20% del PIB para 2030. Sin embargo, su composición revela algo importante:\n\n📊 65,5% provendría de mayores ingresos tributarios y par",
    "metricas": {
     "views": 929,
     "reach": 455,
@@ -259,6 +268,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "📊 ¿Más impuestos significan necesariamente más recaudo?",
+   "caption_completo": "📊 ¿Más impuestos significan necesariamente más recaudo?\n\nUn estudio de la Universidad de los Andes analiza cómo los incrementos del impuesto al cigarrillo pueden terminar fortaleciendo el contrabando y reduciendo los ingresos fiscales.\n\n🇨🇴 Los datos son preocupantes:\n\n📉 El contrabando pasó del 13% d",
    "metricas": {
     "views": 333,
     "reach": 205,
@@ -285,6 +295,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas?",
+   "caption_completo": "🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas?\n\nLa Ley de Rescate Económico busca corregir el deterioro fiscal mediante reducción del gasto estatal, reformas tributarias e incentivos a la inversión.\n\n📊 Las cifras que preocupan:\n\n- Déficit fiscal proyectado para 2026: 8,2% del ",
    "metricas": {
     "views": 352,
     "reach": 147,
@@ -311,6 +322,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🇨🇴 Colombia 2027: crecer no es suficiente.",
+   "caption_completo": "🇨🇴 Colombia 2027: crecer no es suficiente.\n\nLa economía colombiana seguiría avanzando, pero con importantes desafíos estructurales.\n\n📊 Las proyecciones de Grupo Cibest:\n\n- Crecimiento económico: 2,4 %\n- Inflación: 5,5 %\n- Tasa de política monetaria: 11,5 %\n- Inversión: cerca del 17 % del PIB\n- Ajust",
    "metricas": {
     "views": 503,
     "reach": 265,
@@ -337,6 +349,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🏅 Nobel de Economía 2026 | Robert Hall",
+   "caption_completo": "🏅 Nobel de Economía 2026 | Robert Hall\n\n¿Gastamos más simplemente porque ganamos más?\n\nRobert Hall revolucionó la teoría del consumo al demostrar que nuestras decisiones de gasto no dependen únicamente del ingreso actual, sino también de las expectativas sobre el futuro.\n\nSu investigación cuestionó ",
    "metricas": {
     "views": 561,
     "reach": 278,
@@ -363,6 +376,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El terremoto no solo deja una emergencia humanitaria: también abre un nuevo frente fiscal para Colombia.",
+   "caption_completo": "El terremoto no solo deja una emergencia humanitaria: también abre un nuevo frente fiscal para Colombia.\n\nLa reconstrucción podría requerir inicialmente más de $20 billones, cerca del 1% del PIB, justo cuando el Gobierno ya evaluaba recortes presupuestales de entre $20 y $30 billones.\n\nEl reto será ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -375,6 +389,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Desde la visión anarcocapitalista, la pregunta no es si una sociedad necesita seguridad, justicia y reglas.",
+   "caption_completo": "Desde la visión anarcocapitalista, la pregunta no es si una sociedad necesita seguridad, justicia y reglas.\n\nLa pregunta es si esas funciones deben estar monopolizadas por el Estado.\n\nEsta visión sostiene que la protección de derechos podría surgir mediante contratos, arbitraje, seguros, reputación ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -387,6 +402,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La economía colombiana muestra señales de recuperación, pero no todos los sectores avanzan al mismo ritmo.",
+   "caption_completo": "La economía colombiana muestra señales de recuperación, pero no todos los sectores avanzan al mismo ritmo.\n\nEl consumo de los hogares, el comercio y los servicios están impulsando buena parte del crecimiento reciente. Las ventas minoristas repuntan y los servicios se mantienen claramente por encima ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -399,6 +415,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El sistema formal colombiano recaudó más en 2025, pero su financiación sigue bastante concentrada.",
+   "caption_completo": "El sistema formal colombiano recaudó más en 2025, pero su financiación sigue bastante concentrada.\n\nLos aportes empresariales crecieron 10,53% nominal y 5,12% en términos reales, pasando de cerca de $11,01 billones a $12,17 billones.\n\nAl mismo tiempo, las grandes empresas aumentaron su participación",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -411,6 +428,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia está consumiendo más, pero su industria no avanza al mismo ritmo.",
+   "caption_completo": "Colombia está consumiendo más, pero su industria no avanza al mismo ritmo.\n\nEntre enero y mayo de 2026, el comercio minorista creció 11,9%, mientras la producción manufacturera apenas aumentó 1,2%.\n\nEl consumo puede impulsar la economía en el corto plazo, pero si la producción nacional no responde, ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -423,6 +441,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia sumó más empresas formales en 2025, pero eso no se tradujo en un crecimiento equivalente del empleo.",
+   "caption_completo": "Colombia sumó más empresas formales en 2025, pero eso no se tradujo en un crecimiento equivalente del empleo.\n\nLas empresas aportantes aumentaron 3,14%, unas 21.587 adicionales. En contraste, los trabajadores afiliados crecieron apenas 0,31%, cerca de 25.752 personas en promedio anual.\n\nLa diferenci",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -435,6 +454,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "🌡️ El Niño podría volver a presionar la inflación en Colombia.",
+   "caption_completo": "🌡️ El Niño podría volver a presionar la inflación en Colombia.\n\nEl impacto se sentiría principalmente en dos frentes: alimentos y energía. Menores lluvias y temperaturas más altas pueden reducir la producción agropecuaria, mientras que los bajos niveles de los embalses aumentan la dependencia de gen",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -447,6 +467,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El empleo formal en Colombia cerró 2025 mejor de lo que comenzó, pero la recuperación todavía es débil.",
+   "caption_completo": "El empleo formal en Colombia cerró 2025 mejor de lo que comenzó, pero la recuperación todavía es débil.\n\nEn promedio anual, los trabajadores afiliados crecieron apenas 0,31%, es decir, cerca de 25.752 personas adicionales sobre una base superior a 8 millones.\n\nEl primer trimestre registró una caída ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -459,6 +480,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia no tiene que escoger entre crecimiento y equidad. El verdadero reto es transformar su estructura prod",
+   "caption_completo": "Colombia no tiene que escoger entre crecimiento y equidad. El verdadero reto es transformar su estructura productiva para generar más empleo formal, elevar la productividad y ampliar las oportunidades de ingreso.\n\nEl problema no está únicamente en cómo se distribuye la riqueza, sino en cómo se produ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -471,6 +493,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El anarcocapitalismo no propone ausencia de orden ni ausencia de reglas.",
+   "caption_completo": "El anarcocapitalismo no propone ausencia de orden ni ausencia de reglas.\n\nPropone una sociedad sin monopolio estatal del orden, donde la convivencia se coordina mediante propiedad privada, contratos voluntarios, arbitraje, reputación y competencia institucional.\n\nDesde esta visión, el problema no es",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -483,6 +506,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "El Caribe avanzó más lento en la reducción de la pobreza monetaria.",
+   "caption_completo": "El Caribe avanzó más lento en la reducción de la pobreza monetaria.\n\nAunque Colombia mostró una mejora después de la pandemia, el estudio del Banco de la República evidencia que el avance no fue igual en todos los territorios.\n\nVarias ciudades del Caribe quedaron rezagadas frente al promedio naciona",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -495,6 +519,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia es una de las elecciones más observadas de 2026 en América Latina.",
+   "caption_completo": "Colombia es una de las elecciones más observadas de 2026 en América Latina.\nNo solo por la política, sino por lo que puede significar para la economía, la seguridad, la confianza inversionista y la gobernabilidad.\n\nPara los mercados, no basta con ganar una elección.\nTambién importa la capacidad de c",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -507,6 +532,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El verdadero problema de América Latina no es solo crecer poco. Es producir con baja productividad.",
+   "caption_completo": "El verdadero problema de América Latina no es solo crecer poco. Es producir con baja productividad.\n\nLa productividad significa generar más valor con los mismos recursos: mejor uso del tiempo, del trabajo, del capital, de la tecnología y de la organización.\n\nCuando una economía es poco productiva, l",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -519,6 +545,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "En la antigua Grecia, la paideia no era simplemente “educación”.",
+   "caption_completo": "En la antigua Grecia, la paideia no era simplemente “educación”.\n\nEra una forma de construir personas completas: capaces de pensar, cuidar el cuerpo, formar el carácter y participar en la vida pública.\n\nSu objetivo no era solo transmitir información, sino formar ciudadanos con criterio, virtud y res",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -531,6 +558,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La nueva economía no funciona solo con datos, inteligencia artificial y centros de innovación.",
+   "caption_completo": "La nueva economía no funciona solo con datos, inteligencia artificial y centros de innovación.\n\nTambién necesita energía.\n\nLa electrificación, la industria, los centros de datos y la infraestructura digital están aumentando la demanda eléctrica. Y si la energía es escasa, cara o inestable, el crecim",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -543,6 +571,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La competitividad en Colombia sigue concentrada en pocos territorios.",
+   "caption_completo": "La competitividad en Colombia sigue concentrada en pocos territorios.\n\nEl Índice Departamental de Competitividad 2026 analiza 93 indicadores agrupados en 13 pilares para evaluar a los 32 departamentos y Bogotá en temas como instituciones, infraestructura, educación, salud, empleo, sistema financiero",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -555,6 +584,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Desde esta visión, la convivencia libre necesita un límite claro: nadie debería iniciar el uso de la fuerza co",
+   "caption_completo": "Desde esta visión, la convivencia libre necesita un límite claro: nadie debería iniciar el uso de la fuerza contra otra persona, su cuerpo o su propiedad.\n\nLa fuerza solo se justifica como defensa frente a una agresión previa.\n\nPor eso, no todo intercambio es libre. Solo lo es cuando existe consenti",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -567,6 +597,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El consumo masivo en Colombia está cambiando de forma estructural.",
+   "caption_completo": "El consumo masivo en Colombia está cambiando de forma estructural.\n\nLos hogares hacen menos visitas a los puntos de venta, concentran más gasto por compra y priorizan cada vez más el ahorro, la eficiencia y la relación costo-beneficio. El consumidor no necesariamente está comprando menos: está compr",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -579,6 +610,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Tener más información no significa comprender mejor.",
+   "caption_completo": "Tener más información no significa comprender mejor.\n\nHoy sabemos lo que ocurre casi en tiempo real, pero conocer un hecho no basta. También hay que entender sus causas, consecuencias y contexto.\n\nSin pensamiento crítico, los mensajes simples ganan terreno sobre las explicaciones rigurosas. Y una ci",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -591,6 +623,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia no necesita otra reforma aislada.",
+   "caption_completo": "Colombia no necesita otra reforma aislada.\n\nSegún la OCDE, el país requiere una agenda coherente para recuperar productividad y crecimiento. No basta con anunciar cambios si la ejecución es débil, las instituciones están fragmentadas y las reformas no se complementan entre sí.\n\nUno de los puntos crí",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -603,6 +636,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Tener empleo no siempre significa tener estabilidad económica.",
+   "caption_completo": "Tener empleo no siempre significa tener estabilidad económica.\n\nEl estudio del Banco de la República muestra que la reducción sostenible de la pobreza no depende solo de que más personas estén ocupadas. También importa la calidad del empleo.\n\nUn trabajo informal, con bajos ingresos, pocas horas o si",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -615,6 +649,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia muestra una mejora en su riesgo país: bajaron los CDS, se fortaleció el peso y los mercados perciben ",
+   "caption_completo": "Colombia muestra una mejora en su riesgo país: bajaron los CDS, se fortaleció el peso y los mercados perciben menor probabilidad de incumplimiento.\n\nPero la mejora no significa que los problemas estén resueltos. La inflación esperada sigue por encima de la meta, los TES mantienen rendimientos cercan",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -627,6 +662,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "América Latina tiene una oportunidad enorme: concentra minerales, recursos energéticos y potencial agrícola cl",
+   "caption_completo": "América Latina tiene una oportunidad enorme: concentra minerales, recursos energéticos y potencial agrícola clave para la economía mundial.\n\nPero tener recursos naturales no garantiza desarrollo.\n\nEl verdadero reto es convertir esa riqueza en inversión, infraestructura, industria, productividad y cr",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -639,6 +675,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La economía colombiana creció 4,10 % anual en mayo de 2026, según el Indicador de Seguimiento a la Economía de",
+   "caption_completo": "La economía colombiana creció 4,10 % anual en mayo de 2026, según el Indicador de Seguimiento a la Economía del DANE.\n\nEl dato es positivo, pero el crecimiento estuvo fuertemente concentrado en los servicios, que explicaron casi toda la expansión. Mientras tanto, la industria, la construcción y las ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -651,6 +688,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El sector de edificaciones en Colombia sigue atravesando un momento difícil.",
+   "caption_completo": "El sector de edificaciones en Colombia sigue atravesando un momento difícil.\n\nEn el primer trimestre de 2026, el PIB de edificaciones cayó 7,6% anual y completó 11 trimestres consecutivos en contracción. El nivel de actividad ya se ubica 25% por debajo del nivel prepandemia.\n\nEl golpe se concentra e",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -663,6 +701,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Quiénes están detrás de los negocios urbanos en Colombia?",
+   "caption_completo": "¿Quiénes están detrás de los negocios urbanos en Colombia?\nLa tercera entrega del CENU muestra que, entre las unidades con información sociodemográfica del propietario, las mujeres tienen una participación ligeramente mayor que los hombres.\n\nTambién evidencia que la mayor concentración de propietari",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -675,6 +714,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Por qué Colombia ya no crece como antes?",
+   "caption_completo": "¿Por qué Colombia ya no crece como antes?\n\nSegún la OCDE, el crecimiento potencial del país cayó de más del 4 % antes de 2010 a cerca del 2,5 % actualmente. Esto no es un dato menor: significa que Colombia avanza más lento y tiene más dificultad para cerrar la brecha de ingreso frente a las economía",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -687,6 +727,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La pobreza monetaria bajó en Colombia, pero no al mismo ritmo en todo el país.",
+   "caption_completo": "La pobreza monetaria bajó en Colombia, pero no al mismo ritmo en todo el país.\nEl promedio nacional oculta diferencias territoriales importantes: las grandes ciudades lideraron la recuperación, mientras varias zonas, especialmente del Caribe, avanzaron más lento.\n\nEsto muestra que la pobreza no se r",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -699,6 +740,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La productividad de una empresa no depende solo de su esfuerzo, también del entorno en el que opera.",
+   "caption_completo": "La productividad de una empresa no depende solo de su esfuerzo, también del entorno en el que opera.\n\nSegún la OCDE, en Colombia hay barreras que frenan a las empresas incluso cuando quieren crecer, innovar y competir.\n\nEl problema no es solo interno. Una regulación poco evaluada puede volver más di",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -711,6 +753,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Las reglas son necesarias para proteger derechos, ordenar los mercados y evitar abusos. El problema aparece cu",
+   "caption_completo": "Las reglas son necesarias para proteger derechos, ordenar los mercados y evitar abusos. El problema aparece cuando la regulación se vuelve excesiva, confusa o costosa.\n\nEn esos casos, lo que debería proteger puede terminar cerrando oportunidades, dificultando la competencia y favoreciendo a quienes ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -723,6 +766,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Desde esta visión, la libertad no es solo una idea abstracta.",
+   "caption_completo": "Desde esta visión, la libertad no es solo una idea abstracta.\n\nTambién implica poder decidir sobre tu cuerpo, tu trabajo y los bienes que adquieres legítimamente.\n\nLa propiedad privada no se limita a grandes patrimonios. También protege el salario, la vivienda, el ahorro, las herramientas y los pequ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -735,6 +779,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Colombia redujo la pobreza o solo se recuperó tras la pandemia?",
+   "caption_completo": "¿Colombia redujo la pobreza o solo se recuperó tras la pandemia?\n\nEl estudio del Banco de la República muestra que parte de la mejora reciente debe leerse como una recuperación pospandemia.\n\nEn 2020, millones de hogares perdieron empleo e ingresos. Luego, entre 2021 y 2024, la reapertura económica y",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -747,6 +792,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La productividad no empieza en la empresa, empieza en la educación.",
+   "caption_completo": "La productividad no empieza en la empresa, empieza en la educación.\nSegún la OCDE, aunque en Colombia ha mejorado el acceso a la educación, los resultados de aprendizaje siguen siendo bajos y muy marcados por el origen socioeconómico.\n\nEsto importa porque una educación débil limita el desarrollo de ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -759,6 +805,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La desigualdad no surge solo del mercado. También puede construirse desde las instituciones, cuando las reglas",
+   "caption_completo": "La desigualdad no surge solo del mercado. También puede construirse desde las instituciones, cuando las reglas y las prácticas favorecen a ciertos grupos y limitan las oportunidades de los demás.\n\nEso reduce la competencia, frena la movilidad social y profundiza brechas entre regiones, comunidades y",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -771,6 +818,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La inteligencia artificial no solo cambiará el trabajo. También puede cambiar quién acumula riqueza.",
+   "caption_completo": "La inteligencia artificial no solo cambiará el trabajo. También puede cambiar quién acumula riqueza.\n\nSegún Larry Fink, la IA generará enorme valor económico, pero ese valor puede concentrarse en las empresas que ya tienen datos, infraestructura, capital y capacidad de invertir a gran escala.\n\nPor e",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -783,6 +831,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia actualizó, después de más de tres décadas, la radiografía de su economía urbana.",
+   "caption_completo": "Colombia actualizó, después de más de tres décadas, la radiografía de su economía urbana.\n\nEl CENU identificó 2.005.613 unidades económicas urbanas visibles. Más de la mitad pertenece al comercio, seguido por los servicios y la industria.\n\nEl censo también confirma una alta concentración territorial",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -795,6 +844,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Desde la visión austriaca, el crecimiento sostenible no nace simplemente de aumentar el gasto o estimular la d",
+   "caption_completo": "Desde la visión austriaca, el crecimiento sostenible no nace simplemente de aumentar el gasto o estimular la demanda.\n\nLa economía necesita primero una base real: producción, ahorro, inversión, capital bien asignado e incentivos correctos.\n\nMás gasto puede mover actividad visible en el corto plazo, ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -807,6 +857,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Qué redujo la pobreza en Colombia después de la pandemia?",
+   "caption_completo": "¿Qué redujo la pobreza en Colombia después de la pandemia?\n\nSegún un estudio del Banco de la República, la caída reciente de la pobreza monetaria no se explica principalmente por los subsidios, sino por la recuperación del mercado laboral.\n\nEntre 2021 y 2024, más hogares lograron mejorar sus ingreso",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -819,6 +870,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia produce buena parte de su riqueza en pocos territorios.",
+   "caption_completo": "Colombia produce buena parte de su riqueza en pocos territorios.\n\nSegún las Cuentas Departamentales 2025 preliminar del DANE, Bogotá D.C., Antioquia y Valle del Cauca concentran cerca de la mitad del PIB nacional. Y si se suman Santander, Cundinamarca y Atlántico, seis territorios explican el 67,3% ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -831,6 +883,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La inflación en Colombia volvió a sorprender al alza.",
+   "caption_completo": "La inflación en Colombia volvió a sorprender al alza.\n\nEn junio de 2026, el IPC subió 0,39% mensual y la inflación anual llegó a 6,14%. El dato preocupa porque muestra que la desinflación perdió fuerza y que los precios siguen lejos de la meta del Banco de la República.\n\nEl problema no es solo que a",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -843,6 +896,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Tener más tiempo libre no siempre significa tener más libertad.",
+   "caption_completo": "Tener más tiempo libre no siempre significa tener más libertad.\n\nCuando el día no tiene estructura, se mezclan el trabajo, el descanso y el ocio. Las tareas se aplazan, la atención se dispersa y al final queda la sensación de haber estado ocupado sin avanzar realmente.\n\nLas redes sociales agravan es",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -855,6 +909,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Teoría Austriaca del ciclo económico",
+   "caption_completo": "Teoría Austriaca del ciclo económico\n\nDesde esta visión, las crisis no comienzan cuando estalla una burbuja, sino antes: cuando el crédito fácil y las tasas artificialmente bajas envían señales equivocadas.\n\nEse auge hace parecer que existe más ahorro disponible del real. Entonces se alargan proyect",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -867,6 +922,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La continuidad de un país no debería depender de la permanencia de un líder, sino de instituciones capaces de ",
+   "caption_completo": "La continuidad de un país no debería depender de la permanencia de un líder, sino de instituciones capaces de sostener objetivos durante varios gobiernos.\n\nColombia podría avanzar hacia un Plan Estratégico Nacional de 12 a 16 años, con metas verificables en pobreza, educación, seguridad, productivid",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -879,6 +935,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La economía puede crecer sin que ese crecimiento llegue a todos.",
+   "caption_completo": "La economía puede crecer sin que ese crecimiento llegue a todos.\n\nDurante décadas, el valor de las acciones, los fondos y otros activos financieros avanzó mucho más rápido que los salarios. Por eso, quienes ya tenían patrimonio capturaron una mayor parte de la riqueza, mientras muchos trabajadores q",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -891,6 +948,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -903,6 +961,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia necesita discutir no solo cuánto gasta el Estado, sino en qué gasta, qué resultados obtiene y cuánto ",
+   "caption_completo": "Colombia necesita discutir no solo cuánto gasta el Estado, sino en qué gasta, qué resultados obtiene y cuánto cuesta mantener estructuras ineficientes.\n\nLa propuesta de ajuste fiscal plantea reducir burocracia, revisar entidades y fondos especiales, focalizar subsidios y recuperar la confianza para ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -915,6 +974,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El populismo crece cuando la política deja de responder, las instituciones se cierran y la economía no genera ",
+   "caption_completo": "El populismo crece cuando la política deja de responder, las instituciones se cierran y la economía no genera oportunidades.\n\nEse malestar es aprovechado por discursos de derecha y de izquierda que ofrecen culpables simples y soluciones rápidas para problemas complejos.\n\nUna democracia sólida no ign",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -927,6 +987,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La discusión sobre un salario mínimo diferencial no debería reducirse a “pagar menos” en unas regiones y más e",
+   "caption_completo": "La discusión sobre un salario mínimo diferencial no debería reducirse a “pagar menos” en unas regiones y más en otras.\n\nEl verdadero debate es cómo diseñar una política laboral que proteja el ingreso de los trabajadores sin cerrarles la puerta al empleo formal en territorios de menor productividad.\n",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -939,6 +1000,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿La economía está creciendo, pero en la Costa se siente más frenada?",
+   "caption_completo": "¿La economía está creciendo, pero en la Costa se siente más frenada?\n\nLas cifras nacionales pueden ocultar diferencias importantes entre regiones y sectores. Mientras algunos rubros como alimentos, vehículos, motocicletas o consumo financiado muestran movimiento, actividades como restaurantes, bares",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -951,6 +1013,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El Banco de la República elevó la tasa de interés de 11,25 % a 12 %, un aumento de 75 puntos básicos.",
+   "caption_completo": "El Banco de la República elevó la tasa de interés de 11,25 % a 12 %, un aumento de 75 puntos básicos.\n\nLa decisión se sustenta en tres señales: una inflación que sigue lejos de la meta del 3 %, una demanda interna que crece más rápido que la capacidad productiva y un mercado laboral que todavía mues",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -963,6 +1026,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La política no fue diseñada para una época dominada por las redes sociales.",
+   "caption_completo": "La política no fue diseñada para una época dominada por las redes sociales.\n\nHoy, más personas pueden participar, opinar y hacerse escuchar. Eso representa un avance importante. Pero también cambió la forma en que circula la información y se construye la conversación pública.\n\nLas plataformas suelen",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -975,6 +1039,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La deuda pública de Colombia seguirá siendo una de las principales presiones sobre las finanzas del país.",
+   "caption_completo": "La deuda pública de Colombia seguirá siendo una de las principales presiones sobre las finanzas del país.\n\nSegún el CARF, la deuda neta llegaría a 61 % del PIB en 2026, el nivel más alto de la historia. Y el problema no se detiene ahí: incluso en un escenario de cumplimiento de la Regla Fiscal, la d",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -987,6 +1052,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Para la escuela austriaca, la desigualdad no es injusta por sí misma. Lo importante es entender cómo se origin",
+   "caption_completo": "Para la escuela austriaca, la desigualdad no es injusta por sí misma. Lo importante es entender cómo se originó.\n\nPuede surgir de la innovación, el ahorro, la inversión y la creación de valor. Pero también puede ser consecuencia de privilegios políticos, monopolios protegidos, subsidios selectivos o",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -999,6 +1065,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El problema fiscal de Colombia no se resuelve únicamente con nuevos impuestos.",
+   "caption_completo": "El problema fiscal de Colombia no se resuelve únicamente con nuevos impuestos.\n\nSegún el CARF, la principal diferencia frente a las proyecciones del Gobierno está en el gasto. Para 2026, el gasto de funcionamiento e inversión podría ser cerca de $39,6 billones superior a lo estimado oficialmente.\n\nE",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1011,6 +1078,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Las instituciones inclusivas son las reglas que abren oportunidades para más personas.",
+   "caption_completo": "Las instituciones inclusivas son las reglas que abren oportunidades para más personas.\nSon aquellas que permiten producir, competir, invertir, emprender y participar en la vida pública sin que todo quede reservado para una minoría.\n\nCuando un país protege la propiedad privada, respeta el Estado de d",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1023,6 +1091,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Banco central y manipulación de tasas",
+   "caption_completo": "Banco central y manipulación de tasas\n\nLa tasa de interés no es solo un número. Es una señal que coordina ahorro, inversión y decisiones de largo plazo.\n\nCuando un banco central la reduce artificialmente, el crédito parece más barato y muchos proyectos comienzan a verse rentables.\n\nEl problema es qu",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1035,6 +1104,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La estabilidad macroeconómica es necesaria, pero no paga sola las cuentas públicas.",
+   "caption_completo": "La estabilidad macroeconómica es necesaria, pero no paga sola las cuentas públicas.\n\nUna inflación más controlada, menor percepción de riesgo y mayor confianza financiera mejoran el entorno. Sin embargo, no eliminan la deuda elevada, el déficit ni el aumento de los pagos de intereses.\n\nCuando una pa",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1047,6 +1117,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La elección terminó, pero el verdadero reto apenas comienza: gobernar.",
+   "caption_completo": "La elección terminó, pero el verdadero reto apenas comienza: gobernar.\n\nUna victoria electoral no garantiza por sí sola estabilidad, mayorías ni capacidad de ejecución. El nuevo gobierno tendrá que construir acuerdos políticos, incorporar criterio técnico, definir prioridades claras y respetar el eq",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1059,6 +1130,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Inflación, más que subida de precios",
+   "caption_completo": "Inflación, más que subida de precios\n\nLa inflación no es solo que todo esté más caro.\n\nDesde la visión austriaca, el punto central está antes: en la expansión del dinero y del crédito, que altera precios, cambia el poder adquisitivo y afecta de forma desigual a las personas.\n\nPor eso, la subida de p",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1071,6 +1143,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Crecer cerca del 2% puede ayudar a mantener la estabilidad, pero no alcanza para transformar una economía.",
+   "caption_completo": "Crecer cerca del 2% puede ayudar a mantener la estabilidad, pero no alcanza para transformar una economía.\n\nA ese ritmo, la reducción de la pobreza es demasiado lenta, las brechas de ingreso persisten y la movilidad social avanza con dificultad.\n\nEl problema no es solo cuánto crece una economía, sin",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1083,6 +1156,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El dinero, intercambio y cálculo",
+   "caption_completo": "El dinero, intercambio y cálculo\n\nEl dinero no nació simplemente de un decreto. Surgió porque facilitó el intercambio.\n\nEn lugar de depender del trueque, permite vender hoy, comprar después, ahorrar y comparar precios.\n\nPor eso cumple funciones clave:\n\nfacilita el intercambio,\n\npermite ahorrar,\n\nsir",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1095,6 +1169,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Por qué algunos países prosperan mientras otros permanecen estancados?",
+   "caption_completo": "¿Por qué algunos países prosperan mientras otros permanecen estancados?\n\nLa idea central de Por qué fracasan los países es que el desarrollo no depende únicamente de la geografía, la cultura o los recursos naturales. Depende, sobre todo, de sus instituciones: las reglas que determinan quién puede pr",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1107,6 +1182,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "América Latina llega a 2026 con una economía más resistente: inflación más controlada, menor percepción de rie",
+   "caption_completo": "América Latina llega a 2026 con una economía más resistente: inflación más controlada, menor percepción de riesgo y mercados laborales relativamente sólidos.\n\nPero resistir no es lo mismo que avanzar.\n\nEl crecimiento cercano al 2% sigue siendo insuficiente para cerrar brechas de ingreso, elevar la p",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1119,6 +1195,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Impuestos, gasto público y redistribución",
+   "caption_completo": "Impuestos, gasto público y redistribución\n\nEl gasto público no aparece de la nada.\n\nCada subsidio, programa, obra o transferencia debe financiarse de alguna manera: con impuestos, deuda o emisión monetaria.\n\nPor eso, desde la visión austriaca, la discusión no debería limitarse a preguntar quién reci",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1131,6 +1208,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia obtuvo 59,8 puntos sobre 100 en el Índice de Libertad Económica 2026 y quedó en el puesto 91 entre 18",
+   "caption_completo": "Colombia obtuvo 59,8 puntos sobre 100 en el Índice de Libertad Económica 2026 y quedó en el puesto 91 entre 184 economías.\n\nEl dato más importante no es solo la posición. El país está prácticamente en el promedio mundial y regional, pero ha perdido terreno frente a años anteriores: desde 2021 cayó 8",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1143,6 +1221,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Las libertades digitales no suelen desaparecer de un día para otro. Se erosionan poco a poco, mientras aceptam",
+   "caption_completo": "Las libertades digitales no suelen desaparecer de un día para otro. Se erosionan poco a poco, mientras aceptamos más vigilancia, entregamos más datos y normalizamos controles que antes habríamos cuestionado.\n\nLa metáfora del Titanic nos recuerda un peligro: creer que algo es seguro no significa que ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1155,6 +1234,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Salario mínimo, empleo y productividad",
+   "caption_completo": "Salario mínimo, empleo y productividad\n\nQuerer mejores salarios es razonable.\n\nLa discusión no está en el objetivo, sino en cómo hacerlo sostenible.\n\nDesde la visión austriaca, los salarios reales no suben de forma duradera porque una autoridad fije un número más alto. Suben cuando aumenta la produc",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1167,6 +1247,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Intervencionismo y efectos en cadena",
+   "caption_completo": "Intervencionismo y efectos en cadena\n\nUna intervención puede parecer simple.\n\nSe identifica un problema, se aprueba una medida y se espera un resultado inmediato. Pero la economía no funciona por piezas aisladas.\n\nCada intervención modifica precios, incentivos y decisiones. Por eso también puede pro",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1179,6 +1260,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La movilidad social no significa que todos terminen igual.",
+   "caption_completo": "La movilidad social no significa que todos terminen igual.\n\nSignifica algo más importante: que el lugar donde una persona nace no determine por completo hasta dónde puede llegar.\n\nUna sociedad con movilidad abre caminos reales: buena educación, salud, empleo productivo, competencia, crédito, institu",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1191,6 +1273,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Competencia y monopolios",
+   "caption_completo": "Competencia y monopolios\n\nLa competencia no es simplemente que existan muchas empresas haciendo lo mismo.\n\nPara la Escuela Austriaca, la competencia es un proceso: entrada, innovación, mejora, corrección de errores y presión constante por servir mejor al consumidor.\n\nCompetir no es solo bajar precio",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1203,6 +1286,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Por qué la desigualdad sigue siendo tan alta si hoy hay más democracia?",
+   "caption_completo": "¿Por qué la desigualdad sigue siendo tan alta si hoy hay más democracia?\n\nUn estudio de Leopoldo Fergusson, James A. Robinson y Santiago Torres analiza esta pregunta usando el caso de Colombia.\n\nLa idea central es poderosa: la democracia no produce los mismos resultados en todos los territorios.\n\nCu",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1215,6 +1299,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El empresario y el descubrimiento de oportunidades",
+   "caption_completo": "El empresario y el descubrimiento de oportunidades\n\nEl mercado no es estático.\n\nNo es una foto congelada donde todo ya está resuelto. Es un proceso en movimiento, lleno de cambios, errores, necesidades no satisfechas y oportunidades que todavía nadie ha visto.\n\nAhí entra el empresario.\n\nDesde la vis",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1227,6 +1312,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El crecimiento económico sí importa. Sin crecimiento no hay riqueza nueva, empleo ni inversión.",
+   "caption_completo": "El crecimiento económico sí importa. Sin crecimiento no hay riqueza nueva, empleo ni inversión.\n\nPero el crecimiento por sí solo no garantiza que todos puedan progresar.\n\nEl verdadero reto es construir un crecimiento que abra caminos: más educación útil, más competencia, menos privilegios, mejores i",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1239,6 +1325,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El problema del cálculo económico",
+   "caption_completo": "El problema del cálculo económico\n\nUna economía no solo necesita recursos.\nNecesita saber cómo usarlos.\n\nEse fue uno de los grandes aportes de Ludwig von Mises: mostrar que el problema del socialismo no es solo político, moral o administrativo. Es también un problema de cálculo.\n\nPara elegir entre p",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1251,6 +1338,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El sistema de precios",
+   "caption_completo": "El sistema de precios\n\nLos precios no son simples números.\n\nSon señales.\n\nCada precio resume información que ninguna persona podría reunir completa por sí sola: escasez, abundancia, costos, preferencias, urgencia, riesgo, transporte, inventario y expectativas.\n\nCuando sube el precio de un producto, ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1263,6 +1351,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "*Preferencia temporal, ahorro e inversión* ",
+   "caption_completo": "*Preferencia temporal, ahorro e inversión* \n\nLa economía no solo trata de precios y mercados. También trata del tiempo.\n\nLas personas no valoramos igual un bien hoy que ese mismo bien en el futuro.\n\nNormalmente, preferimos disponer de algo ahora antes que después. Por eso, si alguien nos pide espera",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1275,6 +1364,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Acción humana y valor subjetivo",
+   "caption_completo": "Acción humana y valor subjetivo\n\nLa economía empieza con una idea simple: las personas actúan.\n\nActuar significa elegir un fin y usar medios para alcanzarlo. Cada decisión revela que una persona quiere pasar de una situación menos satisfactoria a una mejor.\n\nPor eso, para la Escuela Austriaca, antes",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1287,6 +1377,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Qué es la Escuela Austriaca?",
+   "caption_completo": "¿Qué es la Escuela Austriaca?\n\nLa economía no es una máquina que pueda ser programada desde un escritorio.\n\nLa Escuela Austriaca parte de una idea simple, pero poderosa: la economía está formada por personas actuando, decidiendo, comprando, vendiendo, ahorrando, invirtiendo y asumiendo riesgos en me",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1299,6 +1390,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Pueden los impuestos influir en la natalidad?",
+   "caption_completo": "¿Pueden los impuestos influir en la natalidad?\n\nUn estudio sobre Corea del Sur plantea una hipótesis incómoda: la política fiscal también puede afectar las decisiones familiares.\n\nCorea del Sur pasó de tener cerca de 5,9 hijos por mujer en 1960 a menos de 1 hijo por mujer en la actualidad. Normalmen",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1311,6 +1403,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Los impuestos frenan o aceleran el crecimiento?",
+   "caption_completo": "¿Los impuestos frenan o aceleran el crecimiento?\n\nUn estudio reciente sobre 23 economías europeas encuentra algo importante: no basta con mirar si los impuestos son “altos” o “bajos”.\n\nLo relevante parece ser la arquitectura completa del sistema tributario: qué tan competitivo, estable, neutral y si",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1323,6 +1416,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "El mercado y el propio Banco de la República ya no ven un ciclo de recortes rápido.",
+   "caption_completo": "El mercado y el propio Banco de la República ya no ven un ciclo de recortes rápido.\n\n🔹 La tasa de intervención se quedaría en 9,25 % durante 2025 y bien entrado 2026.\n🔹 A comienzos de año se esperaba cerrar 2025 cerca de 7 %. Hoy ese escenario prácticamente desapareció.\n🔹 ¿Por qué? Riesgos de salari",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1335,6 +1429,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "En el último debate se habló de Plan Colombia como si solo pudiera ser una de dos cosas: un fracaso total o un",
+   "caption_completo": "En el último debate se habló de Plan Colombia como si solo pudiera ser una de dos cosas: un fracaso total o un éxito rotundo. @mauriciocard_ @mariafernandacabal @camiloromero \n\nPero los propios informes enviados al Congreso de EE. UU. son más claros y más incómodos:\n\t•\t❌ Como política antidrogas, fr",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1347,6 +1442,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "Colombia no necesita más extremos, necesita memoria. Hoy pagamos el precio de haber confundido promesas con so",
+   "caption_completo": "Colombia no necesita más extremos, necesita memoria. Hoy pagamos el precio de haber confundido promesas con soluciones. En 2026 tendremos otra oportunidad: o aprendemos, o en 2030 el costo será aún mayor.",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1359,6 +1455,7 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "Mañana se presentarán las razones para salirse de la regla fiscal…",
+   "caption_completo": "Mañana se presentarán las razones para salirse de la regla fiscal…\n\nEl gobierno expondrá los motivos por los cuales propone no cumplir la regla fiscal.\nDetrás de esto está el déficit fiscal proyectado:\n🔴 Se estima que será el más alto de los últimos 120 años (exceptuando pandemia).\n🔎 Un nivel de gas",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1371,6 +1468,7 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "¿Hasta dónde debe llegar el Estado? La visión de Milton Friedman",
+   "caption_completo": "¿Hasta dónde debe llegar el Estado? La visión de Milton Friedman\n\nMilton Friedman sostenía que el Estado solo debe intervenir en funciones esenciales:\n\n1️⃣ Garantizar seguridad y justicia → Defensa, orden público y cumplimiento de contratos.\n2️⃣ Regular el mercado sin distorsionarlo → Evitar monopol",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1383,6 +1481,7 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "La intervención del Estado, aunque a veces parece necesaria, puede generar una cadena interminable de problema",
+   "caption_completo": "La intervención del Estado, aunque a veces parece necesaria, puede generar una cadena interminable de problemas. Cada regulación, control o política excesiva crea nuevos obstáculos que, a su vez, necesitan más intervención para ser resueltos.\n\nEste círculo vicioso no solo limita las libertades indiv",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1395,6 +1494,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "¿Qué tan libre es realmente el mercado?",
+   "caption_completo": "¿Qué tan libre es realmente el mercado?\n\nCuando el éxito empresarial se decide en las oficinas gubernamentales en lugar de en el mercado, el verdadero perdedor es la sociedad. Subsidios, contratos exclusivos y protecciones excesivas no solo sofocan la competencia, sino que también limitan la innovac",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1407,6 +1507,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "La evolución de la democracia a través de las olas de democratización",
+   "caption_completo": "La evolución de la democracia a través de las olas de democratización\n\nLa democracia, como sistema político, ha atravesado diferentes momentos históricos marcados por avances y retrocesos. Desde las primeras revoluciones que sembraron su semilla hasta los movimientos modernos que luchan por mantener",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1419,6 +1520,7 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "💼💡 La Productividad: Motor de la Economía 💡💼",
+   "caption_completo": "💼💡 La Productividad: Motor de la Economía 💡💼\n\nLa productividad es mucho más que hacer más en menos tiempo. ¡Es el corazón de una economía en crecimiento! 🌱 Aquí te contamos por qué:\n\n1️⃣ Impulsa los ingresos: Cuanto más eficiente es un país, mayores son los ingresos para sus empresas y trabajadores.",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1431,6 +1533,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "💬 “La financiación deficitaria del gasto público, una vez emprendida, engendra poderosos intereses privados qu",
+   "caption_completo": "💬 “La financiación deficitaria del gasto público, una vez emprendida, engendra poderosos intereses privados que exigirán su prosecución bajo cualesquiera circunstancias.”\n\nUna reflexión importante sobre el impacto a largo plazo de las decisiones económicas. ¿Qué opinas sobre el papel de los interese",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1443,6 +1546,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Reflexión sobre las Ideologías Políticas",
+   "caption_completo": "Reflexión sobre las Ideologías Políticas\n\nLas ideologías son programas políticos diseñados para abordar y satisfacer las diversas contradicciones humanas. En su esencia, buscan ofrecer soluciones y respuestas a los dilemas y conflictos inherentes a nuestra sociedad. ¿Cómo logran las ideologías balan",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1455,6 +1559,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "El Dilema de la Democracia: Entre Elitismo y Populismo",
+   "caption_completo": "El Dilema de la Democracia: Entre Elitismo y Populismo\n\nConfiar en exceso en los mecanismos de selección puede ser contraproducente y antidemocrático, ya que podría resultar en líderes de partido desconectados de sus bases, perdiendo así la verdadera representación del pueblo. Por otro lado, deposit",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1467,6 +1572,7 @@
    "formato": "carousel_album",
    "tema": null,
    "primera_linea": "¿Qué puede enseñarnos Robinson Crusoe sobre la cuarentena? ",
+   "caption_completo": "¿Qué puede enseñarnos Robinson Crusoe sobre la cuarentena? \n\nDurante la pandemia, muchos encontramos similitudes con Robinson Crusoe, aislados y gestionando recursos limitados. Aquí cómo el modelo Crusoniano ilustra nuestras decisiones durante la cuarentena:\n\n1. Asignación de Recursos: En casa, tuvi",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1479,6 +1585,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Reflexión Profunda sobre Políticas Económicas",
+   "caption_completo": "Reflexión Profunda sobre Políticas Económicas\n\nCuando consideramos implementar medidas económicas, es esencial no limitarnos a evaluar los efectos inmediatos, sino también los impactos a largo plazo y las consecuencias secundarias. Asimismo, debemos analizar no solo cómo estas medidas afectarán a un",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1491,6 +1598,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Debate sobre el Impacto de la Legislación Salarial",
+   "caption_completo": "Debate sobre el Impacto de la Legislación Salarial\n\nEl salario, que se entiende como una cifra arbitrariamente establecida por el empleador, a menudo es objeto de intentos por elevarlo a través de leyes. Sin embargo, es crucial entender que aumentar artificialmente los salarios por encima del nivel ",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1503,6 +1611,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Impacto del Alza de Salarios Reales en la Economía",
+   "caption_completo": "Impacto del Alza de Salarios Reales en la Economía\n\nCuando hablamos de “alza de salarios reales”, nos referimos al incremento en la cantidad de bienes y servicios que los trabajadores pueden adquirir con sus ingresos. Este aumento no solo mejora el poder adquisitivo individual, sino que también tien",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1515,6 +1624,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Fundamentos de la Economía de Mercado",
+   "caption_completo": "Fundamentos de la Economía de Mercado\n\nLa economía de mercado se sostiene sobre dos pilares esenciales: la libertad de precios y de competencia, y la institución de la propiedad privada. Estos elementos no solo facilitan el intercambio económico y la innovación, sino que también definen las reglas d",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1527,6 +1637,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Segun Levitsky y Ziblatt en su libro Como mueren las democracias existen cuatro Indicadores Clave del Comporta",
+   "caption_completo": "Segun Levitsky y Ziblatt en su libro Como mueren las democracias existen cuatro Indicadores Clave del Comportamiento Autoritario en Políticos\n\n1. ���Rechazo o débil aceptación de las reglas democráticas: Los líderes autoritarios a menudo muestran poco respeto por las normas democráticas fundamentale",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1539,6 +1650,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "**Debate Económico: El Abandono del Patrón Oro**",
+   "caption_completo": "**Debate Económico: El Abandono del Patrón Oro**\n\nPodría argumentarse que dejar atrás el patrón oro ha permitido una manipulación más artificial del mercado monetario. Al desvincular la moneda de las reservas físicas de oro, los gobiernos han adquirido una mayor capacidad para influir en la economía",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1551,6 +1663,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1563,6 +1676,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Nuestro ingreso depende en gran medida de nuestra propia productividad y de la de los demás. Este hecho resalt",
+   "caption_completo": "Nuestro ingreso depende en gran medida de nuestra propia productividad y de la de los demás. Este hecho resalta la importancia de crear un entorno donde todos puedan contribuir de manera efectiva. Mejorando nuestras habilidades y las de quienes nos rodean, no solo incrementamos nuestra eficiencia, s",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1575,6 +1689,7 @@
    "formato": "reel",
    "tema": null,
    "primera_linea": "Revitalizar el sistema occidental podría ser la respuesta a frenar el avance del proteccionismo y la desglobal",
+   "caption_completo": "Revitalizar el sistema occidental podría ser la respuesta a frenar el avance del proteccionismo y la desglobalización. La combinación de crecimiento económico lento y aumento de la desigualdad son caldo de cultivo para el populismo, que a menudo culmina en un ferviente nacionalismo económico. ¿Puede",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1587,6 +1702,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "**Reflexión sobre la Culpa y el Cambio**",
+   "caption_completo": "**Reflexión sobre la Culpa y el Cambio**\n\n“En el mismo instante en que uno culpa a los demás, se menoscaba la voluntad de cambio, que quizás nunca fue lo suficientemente grande desde el principio.” Esta cita nos invita a reflexionar sobre cómo la actitud de señalar a otros puede inhibir nuestra prop",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1599,6 +1715,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "Una de sus responsabilidades es establecer filtros que impidan que candidatos demagogos y autoritarios accedan",
+   "caption_completo": "Una de sus responsabilidades es establecer filtros que impidan que candidatos demagogos y autoritarios accedan al poder. Sin embargo, debido a la actual estructura, prácticamente cualquier individuo puede postularse como candidato y crear su propio partido político. \n\n#democracia #colombia #partidos",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1611,6 +1728,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "**Reflexión sobre Empleo y Producción**",
+   "caption_completo": "**Reflexión sobre Empleo y Producción**\n\nLa producción es el objetivo final, mientras que el empleo es simplemente el medio para alcanzarla. Esta perspectiva nos invita a reconsiderar cómo valoramos y estructuramos el trabajo en nuestras economías. Si enfocamos mal nuestras estrategias de empleo, co",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1623,6 +1741,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "La calidad de vida que experimentamos no se mide por la cantidad de trabajo que realizamos, sino por lo que so",
+   "caption_completo": "La calidad de vida que experimentamos no se mide por la cantidad de trabajo que realizamos, sino por lo que somos capaces de generar con nuestro esfuerzo. Esto nos invita a reflexionar sobre la eficiencia y la productividad, y cómo estos factores influyen directamente en nuestro nivel de vida en tér",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1635,6 +1754,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "¿Es esta superficialidad un síntoma de un problema más profundo en nuestra sociedad? ¿Qué implica esto para el",
+   "caption_completo": "¿Es esta superficialidad un síntoma de un problema más profundo en nuestra sociedad? ¿Qué implica esto para el futuro de nuestra participación cívica y la calidad del debate público? Invito a todos a reflexionar y debatir sobre cómo podemos revertir esta tendencia y fomentar un diálogo más sustancia",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1647,6 +1767,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "En la búsqueda de recursos, las estrategias varían significativamente: una se basa en el esfuerzo personal, mi",
+   "caption_completo": "En la búsqueda de recursos, las estrategias varían significativamente: una se basa en el esfuerzo personal, mientras que la otra implica aprovecharse del trabajo de otros. Esta última puede incluir métodos autoritarios como la confiscación impuesta por autoridades estatales. Este enfoque plantea pre",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1659,6 +1780,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "“Los políticos hacen políticas para ser políticos, no políticos para hacer políticas.” Este juego de palabras ",
+   "caption_completo": "“Los políticos hacen políticas para ser políticos, no políticos para hacer políticas.” Este juego de palabras nos lleva a pensar sobre las verdaderas motivaciones detrás de las decisiones políticas. ¿Se diseñan las políticas principalmente para mantener el poder o para servir genuinamente al público",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1671,6 +1793,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "**Reflexión sobre el Salario Mínimo y Productividad Laboral**",
+   "caption_completo": "**Reflexión sobre el Salario Mínimo y Productividad Laboral**\n\nLos salarios suelen ser inferiores en áreas donde la productividad laboral es baja. Esto nos lleva a pensar en las consecuencias de un salario mínimo uniforme para todo el país. Imponer un salario mínimo nacional podría incentivar la inf",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1683,6 +1806,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1695,6 +1819,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1707,6 +1832,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1719,6 +1845,7 @@
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1727,10 +1854,11 @@
    "codigo": "C6xLRdTLy4A",
    "permalink": "https://www.instagram.com/p/C6xLRdTLy4A/",
    "fecha": "2024-05-09 19:47",
-   "dias": 940,
+   "dias": 941,
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
@@ -1739,10 +1867,11 @@
    "codigo": "C6xKqf3LlD9",
    "permalink": "https://www.instagram.com/p/C6xKqf3LlD9/",
    "fecha": "2024-05-09 19:42",
-   "dias": 940,
+   "dias": 941,
    "formato": "image",
    "tema": null,
    "primera_linea": "",
+   "caption_completo": "",
    "metricas": {},
    "no_disponibles": [],
    "multiplo": {}
