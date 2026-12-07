@@ -1,4 +1,4 @@
-# Métricas de @economia_democracia · 2026-12-06 19:51 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-06 19:53 (hora de Bogotá)
 
 Seguidores: 2932 · Publicaciones: 129
 
@@ -42,5 +42,8 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
 | 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | — |
+| 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | — |
+| 2026-11-15 | post | [📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN](https://www.facebook.com/122246611388305699/posts/122244237116305699) | DfybxfBEdub | — |
+| 2026-11-12 | post | [📉 Colombia en 2027: más inflación, menos crecimien](https://www.facebook.com/122246611388305699/posts/122243902496305699) | DfqqLV2kRje | — |
 
-Errores al leer Facebook (2): Falta el permiso read_insights en el token: sin vistas ni alcance de Facebook (solo reacciones, comentarios y compartidos). · 256784880861401/posts: GET 256784880861401/posts -> 400: {"error":{"message":"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\/\/developers.facebook.com\/docs\/apps\/review\/login-permissions#manage-pages and https:\/\/developers.facebook.com\/docs\/apps\/review\/feature#re
+Errores al leer Facebook (1): Falta el permiso read_insights en el token: sin estadísticas de Facebook. Se listan las piezas, pero sin números.
