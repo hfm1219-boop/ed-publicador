@@ -51,8 +51,7 @@ def leer(filas_ig):
     desde = HOY - dt.timedelta(days=DIAS)
 
     fuentes = [("reel", f"{PAGE_ID}/video_reels", "id,description,created_time,permalink_url"),
-               ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url,"
-                "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares")]
+               ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url")]
     sin_permiso = False
     for clase, ruta, campos in fuentes:
         try:
@@ -66,17 +65,13 @@ def leer(filas_ig):
                 continue
             texto = x.get("description") or x.get("message") or ""
             met = {}
-            if clase == "post":  # interacción pública: no necesita read_insights
-                met = {"reacciones": x.get("reactions", {}).get("summary", {}).get("total_count"),
-                       "comentarios": x.get("comments", {}).get("summary", {}).get("total_count"),
-                       "compartidos": x.get("shares", {}).get("count", 0)}
-            elif not sin_permiso:
+            if clase == "reel" and not sin_permiso:
                 try:
                     met = valores(get_page(f"{x['id']}/video_insights", token))
                 except Exception as e:
                     if "read_insights" in str(e):
                         sin_permiso = True
-                        errores.append("Falta el permiso read_insights en el token: sin vistas ni alcance de Facebook (solo reacciones, comentarios y compartidos).")
+                        errores.append("Falta el permiso read_insights en el token: sin estadísticas de Facebook. Se listan las piezas, pero sin números.")
                     else:
                         errores.append(f"{clase} {x['id']}: {str(e)[:200]}")
             piezas.append({"clase": clase, "id": x["id"], "fecha": fecha.strftime("%Y-%m-%d %H:%M"),
