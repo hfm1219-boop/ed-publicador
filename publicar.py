@@ -171,7 +171,7 @@ def agregar_regla_fuente(post, permalink, nombre):
         return
     ruta = RAIZ / "fuente.json"
     cfg = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {"modo": "prueba", "reglas": []}
-    if any(r["codigo"] == m.group(1) for r in cfg["reglas"]):
+    if any(r.get("codigo") == m.group(1) for r in cfg["reglas"]):
         return
     cfg["reglas"].append({"codigo": m.group(1), "tema": post.get("tema", nombre),
                           "palabra": post.get("palabra_fuente", "FUENTE"), "mensaje": mensaje})

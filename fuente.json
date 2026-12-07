@@ -42,6 +42,12 @@
       "tema": "Salario mínimo y empleo (republicado jue 10, programado en Instagram)",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está el boletín del mercado laboral de octubre del DANE: https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIH-oct2026.pdf. En la página 3 están las tasas y en la 7, cuántas personas trabajan. ¿Cuánto debería subir 2027?"
+    },
+    {
+      "codigo": "DgqnYGrjsce",
+      "tema": "buchanan-deficit",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está Democracy in Deficit (Buchanan y Wagner, 1977), gratis en la Online Library of Liberty: https://oll.libertyfund.org/titles/wagner-democracy-in-deficit-the-political-legacy-of-lord-keynes Mira el capítulo 7, sobre Keynes en la política democrática. ¿Regla fija o flexible?"
     }
   ]
 }
