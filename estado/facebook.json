@@ -1,10 +1,7 @@
 {
  "errores": [
-  "reel 1695187252277810: GET 1695187252277810/video_insights -> 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuth",
-  "post 256784880861401_122246538068305699: GET 256784880861401_122246538068305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARZiM0nzPvx8afaJAlm8Jt4\"",
-  "post 256784880861401_122245895186305699: GET 256784880861401_122245895186305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ah8gWGUKE3HCrLp28wYb1cq\"",
-  "post 256784880861401_122244237116305699: GET 256784880861401_122244237116305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AorxEp-_ac_ouGnXG0tzTDO\"",
-  "post 256784880861401_122243902496305699: GET 256784880861401_122243902496305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AEGn_rKJUHvtWkHW9nRATzC\""
+  "Falta el permiso read_insights en el token: sin vistas ni alcance de Facebook (solo reacciones, comentarios y compartidos).",
+  "256784880861401/posts: GET 256784880861401/posts -> 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re"
  ],
  "piezas": [
   {
@@ -15,43 +12,8 @@
    "primera_linea": "El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 % a 19 %, entre 33 % y 40 % del aumento",
    "metricas": {},
    "instagram": "Dgn7lT1B5p8"
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122246538068305699",
-   "fecha": "2026-12-06 05:30",
-   "permalink": "https://www.facebook.com/reel/1695187252277810/",
-   "primera_linea": "El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 % a 19 %, entre 33 % y 40 % del aumento",
-   "metricas": {}
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122245895186305699",
-   "fecha": "2026-11-30 07:32",
-   "permalink": "https://www.facebook.com/122246611388305699/posts/122245895186305699",
-   "primera_linea": "🇪🇸 Cuando el rechazo pesa más que las propuestas.",
-   "metricas": {},
-   "instagram": "DgXaaUxEZNL"
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122244237116305699",
-   "fecha": "2026-11-15 22:52",
-   "permalink": "https://www.facebook.com/122246611388305699/posts/122244237116305699",
-   "primera_linea": "📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN CADA CIUDAD",
-   "metricas": {},
-   "instagram": "DfybxfBEdub"
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122243902496305699",
-   "fecha": "2026-11-12 22:24",
-   "permalink": "https://www.facebook.com/122246611388305699/posts/122243902496305699",
-   "primera_linea": "📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interés todavía elevadas.",
-   "metricas": {},
-   "instagram": "DfqqLV2kRje"
   }
  ],
- "actualizado": "2026-12-06 19:49",
+ "actualizado": "2026-12-06 19:51",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }

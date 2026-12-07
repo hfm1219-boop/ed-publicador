@@ -1,4 +1,4 @@
-# Métricas de @economia_democracia · 2026-12-06 19:49 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-06 19:51 (hora de Bogotá)
 
 Seguidores: 2932 · Publicaciones: 129
 
@@ -13,7 +13,7 @@ Seguidores: 2932 · Publicaciones: 129
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 203 | 177 | 0 | 1 | — | 5.4 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 203 | 179 | 0 | 1 | — | 5.4 s |
 | 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 127 | 74 | 1 | 0 | 0.35 | — |
 | 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 285 | 229 | 1 | 0 | — | 20.0 s |
 | 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 106 | 43 | 0 | 0 | 0.3 | — |
@@ -42,9 +42,5 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
 | 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | — |
-| 2026-12-06 | post | [El IVA no lo pagan las empresas: lo pagan personas](https://www.facebook.com/reel/1695187252277810/) | — | — |
-| 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | — |
-| 2026-11-15 | post | [📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN](https://www.facebook.com/122246611388305699/posts/122244237116305699) | DfybxfBEdub | — |
-| 2026-11-12 | post | [📉 Colombia en 2027: más inflación, menos crecimien](https://www.facebook.com/122246611388305699/posts/122243902496305699) | DfqqLV2kRje | — |
 
-Errores al leer Facebook (5): reel 1695187252277810: GET 1695187252277810/video_insights -> 403: {"error":{"message":"(#200) read_insights permission missing (https:\/\/developers.facebook.com\/docs\/permissions\/reference\/read_insights)","type":"OAuth · post 256784880861401_122246538068305699: GET 256784880861401_122246538068305699/insights -> 400: {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"ARZiM0nzPvx8afaJAlm8Jt4" · post 256784880861401_122245895186305699: GET 256784880861401_122245895186305699/insights -> 400: {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"Ah8gWGUKE3HCrLp28wYb1cq"
+Errores al leer Facebook (2): Falta el permiso read_insights en el token: sin vistas ni alcance de Facebook (solo reacciones, comentarios y compartidos). · 256784880861401/posts: GET 256784880861401/posts -> 400: {"error":{"message":"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\/\/developers.facebook.com\/docs\/apps\/review\/login-permissions#manage-pages and https:\/\/developers.facebook.com\/docs\/apps\/review\/feature#re
