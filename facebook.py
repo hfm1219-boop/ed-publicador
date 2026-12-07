@@ -51,7 +51,9 @@ def leer(filas_ig):
     desde = HOY - dt.timedelta(days=DIAS)
 
     fuentes = [("reel", f"{PAGE_ID}/video_reels", "id,description,created_time,permalink_url"),
-               ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url")]
+               ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url,"
+                "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares")]
+    sin_permiso = False
     for clase, ruta, campos in fuentes:
         try:
             r = get_page(ruta, token, {"fields": campos, "limit": 50})
@@ -64,14 +66,19 @@ def leer(filas_ig):
                 continue
             texto = x.get("description") or x.get("message") or ""
             met = {}
-            try:
-                if clase == "reel":
+            if clase == "post":  # interacción pública: no necesita read_insights
+                met = {"reacciones": x.get("reactions", {}).get("summary", {}).get("total_count"),
+                       "comentarios": x.get("comments", {}).get("summary", {}).get("total_count"),
+                       "compartidos": x.get("shares", {}).get("count", 0)}
+            elif not sin_permiso:
+                try:
                     met = valores(get_page(f"{x['id']}/video_insights", token))
-                else:
-                    met = valores(get_page(f"{x['id']}/insights", token,
-                                           {"metric": "post_impressions_unique,post_clicks,post_reactions_by_type_total"}))
-            except Exception as e:
-                errores.append(f"{clase} {x['id']}: {str(e)[:200]}")
+                except Exception as e:
+                    if "read_insights" in str(e):
+                        sin_permiso = True
+                        errores.append("Falta el permiso read_insights en el token: sin vistas ni alcance de Facebook (solo reacciones, comentarios y compartidos).")
+                    else:
+                        errores.append(f"{clase} {x['id']}: {str(e)[:200]}")
             piezas.append({"clase": clase, "id": x["id"], "fecha": fecha.strftime("%Y-%m-%d %H:%M"),
                            "permalink": x.get("permalink_url"), "primera_linea": texto.strip().split("\n")[0][:110],
                            "metricas": met, "_texto": texto, "_fecha": fecha})
@@ -88,9 +95,14 @@ def leer(filas_ig):
         if cand and cand[0]["codigo"] not in vistos:
             p["instagram"] = cand[0]["codigo"]
             vistos.add(cand[0]["codigo"])
-    # Las publicaciones de reels también aparecen en /posts: quitar duplicados por enlace emparejado
-    unicas, ya = [], set()
+    # Un reel también aparece en /posts: se unen por fecha y primera línea, y el post aporta la interacción
+    unicas, ya, por_clave = [], set(), {}
     for p in sorted(piezas, key=lambda x: x["clase"] != "reel"):
+        clave = (p["fecha"], norm(p["primera_linea"])[:40])
+        if clave in por_clave:
+            por_clave[clave]["metricas"].update({k: v for k, v in p["metricas"].items() if v is not None})
+            continue
+        por_clave[clave] = p
         k = p.get("instagram") or p["id"]
         if k in ya:
             continue
