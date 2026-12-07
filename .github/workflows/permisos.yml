@@ -1,0 +1,13 @@
+name: Ver permisos del token (solo lectura)
+on: workflow_dispatch
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - run: |
+          curl -s -H "Authorization: Bearer $IG_TOKEN" "https://graph.facebook.com/v25.0/me/permissions" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print([p['permission'] for p in d.get('data',[]) if p.get('status')=='granted'] or d)"
+          PT=$(curl -s -H "Authorization: Bearer $IG_TOKEN" "https://graph.facebook.com/v25.0/256784880861401?fields=access_token,tasks" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('tasks'))")
+          echo "tareas en la página: $PT"
