@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Métricas de Facebook de Economía & Democracia, como dato aparte (no entran en las medianas).
+
+Los reels y posts de Instagram pueden salir cruzados en la página de Facebook. Este módulo
+lee lo publicado en la página en los últimos 30 días, sus estadísticas, y lo empareja con
+la pieza de Instagram por el texto o por la hora. Escribe estado/facebook.json.
+Si a un permiso le falta algo, lo anota en "errores" y sigue.
+"""
+import datetime as dt
+import json
+import os
+import unicodedata
+
+from metricas import get, ESTADO, TZ, HOY
+
+PAGE_ID = os.environ.get("FB_PAGE_ID", "256784880861401")
+DIAS = 30
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    return " ".join("".join(c for c in s if not unicodedata.combining(c)).lower().split())
+
+
+def get_page(ruta, token, params=None):
+    """Llamada con el token de la página (sin el encabezado del token de Instagram)."""
+    import urllib.error, urllib.parse, urllib.request
+    from metricas import GRAPH
+    url = f"{GRAPH}/{ruta}?" + urllib.parse.urlencode({**(params or {}), "access_token": token})
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"GET {ruta} -> {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+
+
+def valores(r):
+    out = {}
+    for d in r.get("data", []):
+        v = (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
+        out[d["name"]] = v
+    return out
+
+
+def leer(filas_ig):
+    errores, piezas = [], []
+    try:
+        token = get(PAGE_ID, {"fields": "access_token"})["access_token"]
+    except Exception as e:
+        return {"errores": [f"token de página: {e}"], "piezas": []}
+    desde = HOY - dt.timedelta(days=DIAS)
+
+    fuentes = [("reel", f"{PAGE_ID}/video_reels", "id,description,created_time,permalink_url"),
+               ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url")]
+    for clase, ruta, campos in fuentes:
+        try:
+            r = get_page(ruta, token, {"fields": campos, "limit": 50})
+        except Exception as e:
+            errores.append(f"{ruta}: {e}")
+            continue
+        for x in r.get("data", []):
+            fecha = dt.datetime.strptime(x["created_time"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TZ)
+            if fecha < desde:
+                continue
+            texto = x.get("description") or x.get("message") or ""
+            met = {}
+            try:
+                if clase == "reel":
+                    met = valores(get_page(f"{x['id']}/video_insights", token))
+                else:
+                    met = valores(get_page(f"{x['id']}/insights", token,
+                                           {"metric": "post_impressions_unique,post_clicks,post_reactions_by_type_total"}))
+            except Exception as e:
+                errores.append(f"{clase} {x['id']}: {str(e)[:200]}")
+            piezas.append({"clase": clase, "id": x["id"], "fecha": fecha.strftime("%Y-%m-%d %H:%M"),
+                           "permalink": x.get("permalink_url"), "primera_linea": texto.strip().split("\n")[0][:110],
+                           "metricas": met, "_texto": texto, "_fecha": fecha})
+
+    # Emparejar con Instagram: mismo comienzo del texto, o la hora más cercana (máx. 3 h)
+    vistos = set()
+    for p in piezas:
+        n = norm(p.pop("_texto"))[:60]
+        f = p.pop("_fecha")
+        cand = [i for i in filas_ig if n and norm(i.get("caption_completo", i["primera_linea"]))[:60] == n]
+        if not cand:
+            cand = sorted((i for i in filas_ig if abs((dt.datetime.strptime(i["fecha"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ) - f).total_seconds()) <= 3 * 3600),
+                          key=lambda i: abs((dt.datetime.strptime(i["fecha"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ) - f).total_seconds()))
+        if cand and cand[0]["codigo"] not in vistos:
+            p["instagram"] = cand[0]["codigo"]
+            vistos.add(cand[0]["codigo"])
+    # Las publicaciones de reels también aparecen en /posts: quitar duplicados por enlace emparejado
+    unicas, ya = [], set()
+    for p in sorted(piezas, key=lambda x: x["clase"] != "reel"):
+        k = p.get("instagram") or p["id"]
+        if k in ya:
+            continue
+        ya.add(k)
+        unicas.append(p)
+    return {"errores": errores, "piezas": sorted(unicas, key=lambda x: x["fecha"], reverse=True)}
+
+
+def escribir(filas_ig):
+    res = leer(filas_ig)
+    res["actualizado"] = HOY.strftime("%Y-%m-%d %H:%M")
+    res["nota"] = "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
+    (ESTADO / "facebook.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+    L = ["", "## Facebook (dato aparte, últimos 30 días)", ""]
+    if res["piezas"]:
+        L += ["| Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |", "|---|---|---|---|---|"]
+        for p in res["piezas"][:20]:
+            m = ", ".join(f"{k}: {v}" for k, v in p["metricas"].items() if isinstance(v, (int, float)))[:160] or "—"
+            L.append(f"| {p['fecha'][:10]} | {p['clase']} | [{p['primera_linea'][:50]}]({p['permalink']}) | {p.get('instagram', '—')} | {m} |")
+    else:
+        L.append("Sin publicaciones leídas en la página.")
+    if res["errores"]:
+        L += ["", f"Errores al leer Facebook ({len(res['errores'])}): " + " · ".join(res["errores"][:3])]
+    return L

@@ -118,10 +118,11 @@ def main():
                 sin_datos += 1
         code = (p.get("permalink") or "").rstrip("/").split("/")[-1]
         cap = (p.get("caption") or "").strip().split("\n")[0][:110]
+        cap_full = (p.get("caption") or "")[:300]
         filas.append({
             "codigo": code, "permalink": p.get("permalink"), "fecha": fecha.strftime("%Y-%m-%d %H:%M"),
             "dias": dias, "formato": "reel" if tipo == "REELS" else p.get("media_type", "").lower(),
-            "tema": temas.get(code), "primera_linea": cap, "metricas": met, "no_disponibles": fallas,
+            "tema": temas.get(code), "primera_linea": cap, "caption_completo": cap_full, "metricas": met, "no_disponibles": fallas,
         })
 
     # Mediana por formato (reel frente a carrusel/imagen) en la ventana
@@ -175,6 +176,11 @@ def main():
     L += ["", "Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones."]
     if sin_datos:
         L.append(f"Aviso: {sin_datos} publicaciones recientes no devolvieron estadísticas.")
+    try:
+        from facebook import escribir as escribir_facebook
+        L += escribir_facebook(filas)
+    except Exception as e:  # Facebook es un dato aparte: nunca frena las métricas de Instagram
+        L += ["", f"Facebook: no se pudo leer ({str(e)[:200]})."]
     (ESTADO / "metricas.md").write_text("\n".join(L) + "\n")
 
     # Comentarios de los últimos 14 días, sin nombres de usuario (el repositorio es público).
