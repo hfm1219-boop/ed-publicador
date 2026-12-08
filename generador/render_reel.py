@@ -90,6 +90,8 @@ def main():
     html = tpl.read_text(encoding='utf-8').replace(
         '<script>\n// SPEC', '<script>window.SPEC=' + json.dumps(page_spec, ensure_ascii=False) + ';\n// SPEC', 1)
     page = HERE / '_render.html'; page.write_text(html, encoding='utf-8')
+    # tiempos de cada escena, para sfx.py (efectos de sonido)
+    Path(a.out + '.escenas.json').write_text(json.dumps([{'type': x['type'], 'start': x['start'], 'state': x.get('state')} for x in spec['escenas']], ensure_ascii=False), encoding='utf-8')
 
     from playwright.sync_api import sync_playwright
     n = int(duration * a.fps)
