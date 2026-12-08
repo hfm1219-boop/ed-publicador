@@ -3,7 +3,7 @@
 
 Por cada guiones/<id>.json que no tenga guiones/<id>.hecho.json:
   1. Pide la voz a ElevenLabs con los tiempos de cada palabra (gasta créditos; una sola vez por guion).
-  2. Renderiza el MP4 con render_reel.py.
+  2. Renderiza el MP4 con render_reel.py y le mezcla efectos de sonido con sfx.py.
   3. Crea cola/<fecha>_<id>/ con reel.mp4 y post.json (caption, hora, DM de FUENTE).
   4. Escribe guiones/<id>.hecho.json para no volver a gastar créditos.
 
@@ -62,8 +62,17 @@ def producir(g):
     destino = COLA / f"{fecha}_{gid}"
     destino.mkdir(parents=True, exist_ok=True)
     print(f"→ {gid}: renderizando")
+    crudo = destino / "reel_sin_sfx.mp4"
     subprocess.run([sys.executable, str(GEN / "render_reel.py"), str(g), "--voz", str(voz_json),
-                    "-o", str(destino / "reel.mp4")], check=True)
+                    "-o", str(crudo)], check=True)
+    # Efectos de sonido (whoosh, golpe, swoosh). Si algo falla, el reel sale igual, solo con la voz.
+    try:
+        subprocess.run([sys.executable, str(GEN / "sfx.py"), str(crudo), str(destino / "reel.mp4")], check=True)
+        crudo.unlink()
+    except Exception as e:
+        print(f"   ! {gid}: sin efectos de sonido ({e})")
+        crudo.replace(destino / "reel.mp4")
+    pathlib.Path(str(crudo) + ".escenas.json").unlink(missing_ok=True)
     post = {"tipo": "reel", "caption": spec["caption"], "archivos": ["reel.mp4"],
             "publicar_en": spec["publicar_en"], "tema": spec.get("titulo", gid)}
     if spec.get("dm_fuente"):
