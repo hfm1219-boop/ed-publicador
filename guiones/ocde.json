@@ -1,0 +1,18 @@
+{
+ "titulo": "Productividad por hora en la OCDE · publicar vie 11 dic",
+ "estilo": "Faceless con acentos de Data story (barras por país)",
+ "tema": "tarjetas",
+ "texto": "Trabajas más horas que casi cualquier persona en la OCDE. Y cada hora rinde menos que en cualquiera de esos países. En Colombia, una hora de trabajo produce dieciocho dólares con setenta. En México, treinta y tres. En Estados Unidos, ochenta y cuatro. No es que trabajes peor. Es con qué trabajas: el capital, la tecnología y las reglas. Más horas no lo arreglan. Mejores reglas, sí. Comenta fuente y te mando el informe de la OCDE.",
+ "fuente": "OCDE, Compendium of Productivity Indicators 2025 y 2026",
+ "escenas": [
+  {"type": "hook", "kicker": "Más de 2.000 horas al año", "text": "Trabajas más. Cada hora rinde menos.", "highlight": "rinde menos", "source": "OCDE, Compendium of Productivity Indicators 2025 (horas por trabajador, 2023)"},
+  {"type": "bars", "cue": "En Colombia", "kicker": "US$ de PIB por hora trabajada (2024)", "dec": 1, "suffix": "", "items": [{"label": "Colombia", "value": 18.7, "hot": true}, {"label": "México", "value": 33.6}, {"label": "EE. UU.", "value": 84.1}], "sub": "Colombia: la cifra más baja de la OCDE", "source": "OCDE, Compendium of Productivity Indicators 2026 (dólares PPA de 2020)"},
+  {"type": "statement", "cue": "No es que", "text": "No es que trabajes peor", "highlight": "peor"},
+  {"type": "statement", "cue": "Es con qué", "kicker": "Es con qué trabajas", "text": "Capital, tecnología y reglas", "highlight": "reglas"},
+  {"type": "statement", "cue": "Más horas", "text": "Más horas no lo arreglan. Mejores reglas, sí.", "highlight": "Mejores reglas"},
+  {"type": "cta", "cue": "Comenta", "text": "Comenta", "keyword": "FUENTE", "sub": "Te mando el informe de la OCDE por DM"}
+ ],
+ "caption": "En Colombia, una hora de trabajo produce US$18,7: la cifra más baja de la OCDE. En México son US$33,6 y en Estados Unidos, US$84,1 (2024, dólares PPA de 2020). Y Colombia está entre los países que más horas trabajan. La diferencia no está en el esfuerzo, sino en el capital, la tecnología y las reglas. Fuente: OCDE, Compendium of Productivity Indicators 2026. Comenta FUENTE y te envío el informe. #productividad #trabajo #economiacolombiana",
+ "publicar_en": "2026-12-11T05:00:00-05:00",
+ "dm_fuente": "Hola {nombre}, aquí está el informe de productividad de la OCDE (2026, en inglés): https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-compendium-of-productivity-indicators-2026_04e21c23/734a5e68-en.pdf. En el capítulo de productividad laboral está el PIB por hora trabajada de cada país. ¿Qué regla cambiarías primero?"
+}
