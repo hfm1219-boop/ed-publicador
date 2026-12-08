@@ -48,6 +48,12 @@
       "tema": "buchanan-deficit",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está Democracy in Deficit (Buchanan y Wagner, 1977), gratis en la Online Library of Liberty: https://oll.libertyfund.org/titles/wagner-democracy-in-deficit-the-political-legacy-of-lord-keynes Mira el capítulo 7, sobre Keynes en la política democrática. ¿Regla fija o flexible?"
+    },
+    {
+      "codigo": "DgrvZeaIGVL",
+      "tema": "inflacion-ciudades-nov",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí están los resultados del IPC de noviembre del DANE: https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc. En \"Variaciones porcentuales – noviembre 2026\" está la inflación de cada ciudad. ¿Cómo salió la tuya?"
     }
   ]
 }
