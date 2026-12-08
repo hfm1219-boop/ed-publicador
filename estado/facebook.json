@@ -5,6 +5,15 @@
  "piezas": [
   {
    "clase": "reel",
+   "id": "1179456105047299",
+   "fecha": "2026-12-07 05:30",
+   "permalink": "/reel/1179456105047299/",
+   "primera_linea": "Mismo país, mismas leyes, distinta suerte. En Valledupar, 40 de cada 100 personas viven en pobreza (40,2 % en ",
+   "metricas": {},
+   "instagram": "DgpN_tAhSti"
+  },
+  {
+   "clase": "reel",
    "id": "1695187252277810",
    "fecha": "2026-12-06 05:30",
    "permalink": "/reel/1695187252277810/",
@@ -40,6 +49,6 @@
    "instagram": "DfqqLV2kRje"
   }
  ],
- "actualizado": "2026-12-06 21:28",
+ "actualizado": "2026-12-08 02:05",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
