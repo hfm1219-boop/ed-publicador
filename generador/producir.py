@@ -11,7 +11,9 @@ Campos extra del guion (además de texto, escenas, fuente, tema):
   "publicar_en": "2026-12-12T05:00:00-05:00",   # obligatorio para entrar a la cola
   "caption": "...",                             # obligatorio
   "dm_fuente": "Hola {nombre}, ...",            # opcional (activa el bot de FUENTE)
-  "voz": "dmhH2prAmoohn8gIhBca"                 # opcional; por defecto la voz de ED
+  "voz": "dmhH2prAmoohn8gIhBca",                # opcional; por defecto la voz de ED
+  "portada": {"kicker": "...", "titulo": "...",  # opcional; sin esto la portada sale de la primera escena
+              "destacado": "...", "bajada": "..."}
 """
 import json
 import os
@@ -75,6 +77,12 @@ def producir(g):
     pathlib.Path(str(crudo) + ".escenas.json").unlink(missing_ok=True)
     post = {"tipo": "reel", "caption": spec["caption"], "archivos": ["reel.mp4"],
             "publicar_en": spec["publicar_en"], "tema": spec.get("titulo", gid)}
+    # Portada (cover_url). Si falla, el reel sale igual con el primer cuadro como portada.
+    try:
+        subprocess.run([sys.executable, str(GEN / "portada.py"), str(g), "-o", str(destino / "portada.jpg")], check=True)
+        post["portada"] = "portada.jpg"
+    except Exception as e:
+        print(f"   ! {gid}: sin portada ({e})")
     if spec.get("dm_fuente"):
         post["dm_fuente"] = spec["dm_fuente"]
     (destino / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

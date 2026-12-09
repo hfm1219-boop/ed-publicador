@@ -10,7 +10,8 @@ post.json:
   "caption": "texto...",
   "archivos": ["video.mp4"]            # o ["1.jpg","2.jpg",...] para carrusel
   "publicar_en": "2026-12-06T18:30:00-05:00",   # opcional; sin esto sale ya
-  "portada_ms": 1500,                   # opcional, solo reels: milisegundo de la portada
+  "portada": "portada.jpg",             # opcional, solo reels: imagen de portada (JPEG 9:16, va como cover_url)
+  "portada_ms": 1500,                   # opcional, solo reels: milisegundo de la portada (se ignora si hay "portada")
   "encuesta": {"opciones": ["Sí", "No"], "extendida": false},   # opcional: encuesta en el caption (2 a 4 opciones, máx. 25 caracteres)
   "invitar_comentarios": true           # opcional: invitación a comentar (el caption es la pregunta)
 }
@@ -94,10 +95,12 @@ def complementos(post):
     return {}
 
 
-def contenedor_reel(video, caption, portada_ms=None, extra=None):
+def contenedor_reel(video, caption, portada_ms=None, extra=None, portada=None):
     datos = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
     datos.update(extra or {})
-    if portada_ms is not None:
+    if portada is not None:
+        datos["cover_url"] = url_publica(portada)  # Meta la descarga de raw.githubusercontent.com
+    elif portada_ms is not None:
         datos["thumb_offset"] = str(portada_ms)
     cid = llamar("POST", f"{GRAPH}/{IG_ID}/media", datos)["id"]
     cuerpo = video.read_bytes()
@@ -136,7 +139,20 @@ def publicar(pieza):
             raise RuntimeError("Las historias no admiten encuesta ni invitación a comentar por la API")
         cid = contenedor_imagen(archivos[0], historia=True)
     elif tipo == "reel":
-        cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"), extra)
+        portada = pieza / post["portada"] if post.get("portada") else None
+        if portada is not None and not portada.exists():
+            raise RuntimeError(f"Falta la portada {portada.name}")
+        aviso_portada = None
+        try:
+            cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"), extra, portada)
+            esperar_contenedor(cid)
+        except Exception as e:
+            if portada is None:
+                raise
+            # Una portada rechazada no debe frenar el reel: se reintenta sin ella.
+            aviso_portada = f"sin portada: {e}"[:300]
+            print(f"   ! portada rechazada, reintento sin ella ({e})")
+            cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"), extra)
     elif tipo == "imagen":
         cid = contenedor_imagen(archivos[0], caption, extra=extra)
     elif tipo == "carrusel":
@@ -153,6 +169,8 @@ def publicar(pieza):
     media_id = llamar("POST", f"{GRAPH}/{IG_ID}/media_publish", {"creation_id": cid})["id"]
     info = llamar("GET", f"{GRAPH}/{media_id}?fields=permalink,timestamp")
     res = {"media_id": media_id, **info}
+    if tipo == "reel" and post.get("portada"):
+        res["portada"] = aviso_portada or "ok"
     if extra:
         try:
             est = llamar("GET", f"{GRAPH}/{media_id}?fields=caption_add_on_attachment_status")
@@ -205,7 +223,7 @@ def main():
         try:
             res = publicar(pieza)
             (pieza / "publicado.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
-            for a in post["archivos"]:
+            for a in post["archivos"] + ([post["portada"]] if post.get("portada") else []):
                 (pieza / a).unlink(missing_ok=True)
             agregar_regla_fuente(post, res.get("permalink"), pieza.name)
             print(f"   ✓ {res.get('permalink')}")
