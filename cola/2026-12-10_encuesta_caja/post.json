@@ -1,0 +1,17 @@
+{
+  "tipo": "imagen",
+  "caption": "Si el Estado tiene que cuadrar caja, ¿por dónde debería empezar?\n\nEl Gobierno cerrará 2026 con un déficit de 7,8 % del PIB, según el Comité Autónomo de la Regla Fiscal (CARF). Alguien lo va a pagar: con menos gasto hoy, con más impuestos o con deuda que se paga después.\n\nVota en la encuesta.\n\n#deficitfiscal #leyderescate #economiacolombiana",
+  "archivos": [
+    "1.jpg"
+  ],
+  "publicar_en": "2026-12-10T05:00:00-05:00",
+  "tema": "encuesta-cuadrar-caja",
+  "encuesta": {
+    "opciones": [
+      "Recortar gasto",
+      "Subir impuestos",
+      "Más deuda"
+    ],
+    "extendida": false
+  }
+}
