@@ -1,6 +1,6 @@
 {
  "titulo": "Trámites para abrir empresa · publicar lun 14 dic",
- "tema": "tarjetas",
+ "tema": "periodico",
  "texto": "Registrar una empresa en Colombia puede tomar un día. Dejarla lista para operar, dos mil setecientas cuarenta y cuatro horas de trámites. Son trescientas cuarenta y tres jornadas de trabajo antes de vender lo primero. Lo midió el Índice de Burocracia dos mil veintiséis. En América Latina, solo Perú pide más. Brasil pide ocho veces menos. Cada hora en trámites es una hora que no va a clientes ni a empleo. Y lo que no se puede formalizar, se queda en la informalidad. Compártelo con alguien que quiera emprender.",
  "fuente": "Índice de Burocracia 2026, Adam Smith Center (FIU)",
  "escenas": [
@@ -29,27 +29,23 @@
    "sub": "Antes de vender lo primero"
   },
   {
-   "type": "bars",
+   "type": "stat",
    "cue": "En América",
-   "kicker": "Horas para abrir",
+   "kicker": "16 países de América Latina",
+   "prefix": "N.º ",
+   "value": 2,
    "dec": 0,
-   "suffix": "",
-   "items": [
-    {
-     "label": "Perú",
-     "value": 3853
-    },
-    {
-     "label": "Colombia",
-     "value": 2744,
-     "hot": true
-    },
-    {
-     "label": "Brasil",
-     "value": 334
-    }
-   ],
-   "sub": "16 países de América Latina · Colombia, segunda"
+   "label": "Colombia: la segunda carga más alta",
+   "sub": "Solo Perú pide más: 3.853 horas",
+   "source": "Índice de Burocracia 2026, Adam Smith Center (FIU)"
+  },
+  {
+   "type": "strike",
+   "cue": "Brasil pide",
+   "from": "2.744 horas",
+   "to": "334 horas",
+   "label": "Lo que pide Brasil",
+   "sub": "Ocho veces menos"
   },
   {
    "type": "statement",
@@ -71,5 +67,6 @@
   }
  ],
  "caption": "Registrar una empresa en Colombia puede tomar un día. Dejarla lista para operar toma 2.744 horas de trámites, la segunda carga más alta entre 16 países de América Latina, solo detrás de Perú. Fuente: Índice de Burocracia 2026, Adam Smith Center for Economic Freedom (FIU). Compártelo con alguien que quiera emprender. #emprendimiento #tramites #economiacolombiana",
- "publicar_en": "2026-12-14T05:00:00-05:00"
+ "publicar_en": "2026-12-14T05:00:00-05:00",
+ "estilo": "Faceless con acentos de Documental (portada de periódico)"
 }
