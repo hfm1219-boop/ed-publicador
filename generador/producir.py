@@ -8,7 +8,7 @@ Por cada guiones/<id>.json que no tenga guiones/<id>.hecho.json:
   4. Escribe guiones/<id>.hecho.json para no volver a gastar créditos.
 
 Campos extra del guion (además de texto, escenas, fuente, tema):
-  "publicar_en": "2026-12-12T05:00:00-05:00",   # obligatorio para entrar a la cola
+  "publicar_en": "2026-12-12T06:00:00-05:00",   # obligatorio; 06:00 noticia y coyuntura, 18:30 ideas, autores y atemporales
   "caption": "...",                             # obligatorio
   "dm_fuente": "Hola {nombre}, ...",            # opcional (activa el bot de FUENTE)
   "voz": "dmhH2prAmoohn8gIhBca",                # opcional; por defecto la voz de ED
