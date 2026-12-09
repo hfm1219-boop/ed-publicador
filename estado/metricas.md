@@ -1,24 +1,25 @@
-# Métricas de @economia_democracia · 2026-12-08 02:04 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-09 00:38 (hora de Bogotá)
 
-Seguidores: 2931 · Publicaciones: 131
+Seguidores: 2930 · Publicaciones: 132
 
 ## Mediana de los últimos 90 días (piezas con 2 días o más)
 
 | Formato | Piezas | Vistas | Alcance | Guardados | Compartidos | Me gusta |
 |---|---|---|---|---|---|---|
-| Reel | 1 | 285 | 229 | 1 | 0 | 1 |
+| Reel | 2 | 263.5 | 219.0 | 1.0 | 0.5 | 3.0 |
 | Carrusel o imagen | 11 | 354 | 179 | 2 | 1 | 11 |
 
 ## Últimos 14 días
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 119 | 63 | 0 | 1 | 0.34 | — |
-| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 120 | 97 | 0 | 0 | 0.42 | 7.2 s |
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 233 | 202 | 1 | 1 | 0.82 | 5.5 s |
-| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 133 | 76 | 1 | 0 | 0.38 | — |
-| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 285 | 229 | 1 | 0 | 1.0 | 20.2 s |
-| 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 106 | 43 | 0 | 0 | 0.3 | — |
+| 2026-12-08 | carousel_album | [inflacion-ciudades-nov](https://www.instagram.com/p/DgrvZeaIGVL/) | 120 | 57 | 0 | 1 | 0.34 | — |
+| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 243 | 144 | 0 | 2 | 0.69 | — |
+| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 140 | 109 | 0 | 0 | 0.53 | 8.2 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 240 | 207 | 1 | 1 | 0.91 | 5.6 s |
+| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 136 | 78 | 1 | 0 | 0.38 | — |
+| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 287 | 231 | 1 | 0 | 1.09 | 19.8 s |
+| 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 107 | 44 | 0 | 0 | 0.3 | — |
 
 ## Lo que más superó su mediana (90 días, piezas con 7 días o más)
 
@@ -33,10 +34,10 @@ Seguidores: 2931 · Publicaciones: 131
 - 0.3× · carousel_album · 🇪🇸 Cuando el rechazo pesa más que las propuestas. (https://www.instagram.com/p/DgXaaUxEZNL/)
 - 0.71× · carousel_album · 📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interé (https://www.instagram.com/p/DfqqLV2kRje/)
 - 0.94× · carousel_album · 📊 ¿Más impuestos significan necesariamente más recaudo? (https://www.instagram.com/p/DfTXdDjkbY6/)
-- 0.99× · carousel_album · 🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas? (https://www.instagram.com/p/DfLCiXdjyHy/)
+- 1.0× · carousel_album · 🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas? (https://www.instagram.com/p/DfLCiXdjyHy/)
 - 1.0× · carousel_album · 📉 Colombia: más inflación, menos crecimiento y tasas de interés elevad (https://www.instagram.com/p/DfX8RJ8Dy34/)
 
-Ojo: pocas piezas para comparar (reels 1, carruseles o imágenes 11); los múltiplos todavía son una señal débil.
+Ojo: pocas piezas para comparar (reels 2, carruseles o imágenes 11); los múltiplos todavía son una señal débil.
 
 Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones.
 
