@@ -67,7 +67,10 @@ def revisar(post):
     elif len(hashtags) > 5:
         avisos.append(f"{len(hashtags)} hashtags: la guía dice 0 a 5.")
 
-    pide_fuente = re.search(r"comenta\W+fuente", n) is not None
+    palabra = sin_tildes(post.get("palabra_fuente", "FUENTE"))
+    pide_fuente = re.search(rf"comenta\W+{re.escape(palabra)}", n) is not None
+    if post.get("palabra_fuente") and not pide_fuente:
+        bloqueos.append(f"Trae palabra_fuente '{post['palabra_fuente']}' pero el caption no dice 'Comenta {post['palabra_fuente']}'.")
     if pide_fuente and not post.get("dm_fuente") and not regla_existente(cap):
         bloqueos.append("Pide 'Comenta FUENTE' pero no trae dm_fuente: nadie recibiría el documento.")
     if pide_fuente and (post.get("encuesta") or post.get("invitar_comentarios")):
@@ -75,7 +78,7 @@ def revisar(post):
     otros = [p for p in ("guardalo", "compartelo") if p in n]
     if pide_fuente and otros:
         avisos.append(f"Además de FUENTE pide {' y '.join(otros)}: la guía dice un solo pedido.")
-    if post.get("dm_fuente") and "http" not in post["dm_fuente"]:
+    if post.get("dm_fuente") and palabra == "fuente" and "http" not in post["dm_fuente"]:
         bloqueos.append("dm_fuente no trae ningún link.")
 
     if re.search(r"https?://|www\.|\b\w+\.(com|co|org|gov)\b/?", cap, re.I):
@@ -91,6 +94,10 @@ def revisar(post):
         avisos.append("Más de un 'no es solo X, sino Y': la guía permite uno por pieza.")
 
     primera = cap.strip().split("\n")[0] if cap.strip() else ""
+    if re.match(r"el problema\b", sin_tildes(primera)):
+        avisos.append("Abre con 'El problema…': Humberto pidió no repetir esa apertura.")
+    if tipo == "carrusel" and not 6 <= len(post.get("archivos", [])) <= 10:
+        avisos.append(f"Carrusel de {len(post.get('archivos', []))} láminas: la guía dice 6 a 10.")
     if tipo == "carrusel" and len(primera) > 125:
         avisos.append(f"Primera línea de {len(primera)} caracteres: se corta antes de '… más' (máx. 125).")
     if tipo == "reel" and len(cap) > 400:

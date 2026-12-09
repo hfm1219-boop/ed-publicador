@@ -1,0 +1,18 @@
+name: Revisar cola
+
+# Corre revisar.py cada vez que cambia algo en cola/ o en revisar.py.
+# Si una pieza pendiente quedaría bloqueada al publicar, este flujo falla
+# (círculo rojo en GitHub) con días de anticipación, no a las 5 a. m.
+on:
+  push:
+    branches: [main]
+    paths: ["cola/**", "revisar.py"]
+  workflow_dispatch:
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar piezas pendientes
+        run: python3 revisar.py
