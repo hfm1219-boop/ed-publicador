@@ -76,6 +76,24 @@ def esperar_contenedor(cid, limite=600):
         time.sleep(10)
 
 
+def publicar_contenedor(cid, intentos=8):
+    """media_publish con reintentos. Meta a veces responde 9007 / 2207027 ("Media ID is not available",
+    "El contenido multimedia no está listo") aunque el contenedor ya diga FINISHED (le pasó a la historia
+    de la prima el 9 dic 2026). Ese error significa que NO se publicó, así que reintentar no duplica.
+    Cualquier otro error se lanza de inmediato."""
+    espera = 10
+    for n in range(1, intentos + 1):
+        try:
+            return llamar("POST", f"{GRAPH}/{IG_ID}/media_publish", {"creation_id": cid})["id"]
+        except RuntimeError as e:
+            no_listo = "2207027" in str(e) or '"code":9007' in str(e)
+            if not no_listo or n == intentos:
+                raise
+            print(f"   contenedor {cid} aún no listo para publicar (intento {n}/{intentos}); espero {espera} s")
+            time.sleep(espera)
+            espera = min(espera * 2, 60)
+
+
 def complementos(post):
     """Encuesta o invitación a comentar en el caption (API con inicio de sesión de Facebook, desde sep 2026)."""
     enc, inv = post.get("encuesta"), post.get("invitar_comentarios")
@@ -166,7 +184,7 @@ def publicar(pieza):
     else:
         raise RuntimeError(f"Tipo desconocido: {tipo}")
     esperar_contenedor(cid)
-    media_id = llamar("POST", f"{GRAPH}/{IG_ID}/media_publish", {"creation_id": cid})["id"]
+    media_id = publicar_contenedor(cid)
     info = llamar("GET", f"{GRAPH}/{media_id}?fields=permalink,timestamp")
     res = {"media_id": media_id, **info}
     if tipo == "reel" and post.get("portada"):
