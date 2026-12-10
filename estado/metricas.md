@@ -1,24 +1,25 @@
-# Métricas de @economia_democracia · 2026-12-09 00:38 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-10 04:29 (hora de Bogotá)
 
-Seguidores: 2930 · Publicaciones: 132
+Seguidores: 2930 · Publicaciones: 133
 
 ## Mediana de los últimos 90 días (piezas con 2 días o más)
 
 | Formato | Piezas | Vistas | Alcance | Guardados | Compartidos | Me gusta |
 |---|---|---|---|---|---|---|
-| Reel | 2 | 263.5 | 219.0 | 1.0 | 0.5 | 3.0 |
-| Carrusel o imagen | 11 | 354 | 179 | 2 | 1 | 11 |
+| Reel | 3 | 241 | 208 | 1 | 0 | 5 |
+| Carrusel o imagen | 12 | 354.0 | 165.0 | 1.5 | 1.5 | 9.0 |
 
 ## Últimos 14 días
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | carousel_album | [inflacion-ciudades-nov](https://www.instagram.com/p/DgrvZeaIGVL/) | 120 | 57 | 0 | 1 | 0.34 | — |
-| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 243 | 144 | 0 | 2 | 0.69 | — |
-| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 140 | 109 | 0 | 0 | 0.53 | 8.2 s |
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 240 | 207 | 1 | 1 | 0.91 | 5.6 s |
+| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la del año pas](https://www.instagram.com/reel/DgpOBovB_Fa/) | 11 | 8 | 0 | 0 | 0.05 | 10.4 s |
+| 2026-12-08 | carousel_album | [inflacion-ciudades-nov](https://www.instagram.com/p/DgrvZeaIGVL/) | 127 | 63 | 0 | 1 | 0.36 | — |
+| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 259 | 151 | 0 | 2 | 0.73 | — |
+| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 146 | 112 | 1 | 0 | 0.61 | 8.2 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 241 | 208 | 2 | 1 | 1.0 | 5.6 s |
 | 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 136 | 78 | 1 | 0 | 0.38 | — |
-| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 287 | 231 | 1 | 0 | 1.09 | 19.8 s |
+| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 288 | 232 | 1 | 0 | 1.2 | 19.9 s |
 | 2026-11-30 | carousel_album | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.instagram.com/p/DgXaaUxEZNL/) | 107 | 44 | 0 | 0 | 0.3 | — |
 
 ## Lo que más superó su mediana (90 días, piezas con 7 días o más)
@@ -37,7 +38,7 @@ Seguidores: 2930 · Publicaciones: 132
 - 1.0× · carousel_album · 🇨🇴 ¿Podrá Colombia recuperar la estabilidad de sus finanzas públicas? (https://www.instagram.com/p/DfLCiXdjyHy/)
 - 1.0× · carousel_album · 📉 Colombia: más inflación, menos crecimiento y tasas de interés elevad (https://www.instagram.com/p/DfX8RJ8Dy34/)
 
-Ojo: pocas piezas para comparar (reels 2, carruseles o imágenes 11); los múltiplos todavía son una señal débil.
+Ojo: pocas piezas para comparar (reels 3, carruseles o imágenes 12); los múltiplos todavía son una señal débil.
 
 Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones.
 
@@ -45,6 +46,7 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
+| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la d](/reel/1718858342914584/) | DgpOBovB_Fa | — |
 | 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Vall](/reel/1179456105047299/) | DgpN_tAhSti | — |
 | 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | — |
 | 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | — |
