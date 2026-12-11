@@ -44,8 +44,9 @@ def valores(r):
 
 # Métricas de posts (carruseles, imágenes). Meta ha retirado y renombrado varias métricas de páginas,
 # así que se pide cada una por separado y se descartan las que la API rechace, sin frenar el resto.
-POST_INSIGHTS = ["post_media_view", "post_total_media_view_unique", "post_impressions",
-                 "post_impressions_unique", "post_clicks", "post_reactions_by_type_total"]
+# Retiradas por Meta (la API responde #100): post_impressions, post_impressions_unique.
+# post_total_media_view_unique devuelve 0 aunque haya vistas (dic 2026): no se usa.
+POST_INSIGHTS = ["post_media_view", "post_clicks"]
 
 
 def metricas_post(post_id, token, errores, rechazadas):
@@ -86,10 +87,10 @@ def resumen(p):
         for seg in ("5", "10"):
             if seg in ret:
                 partes.append(f"{round(ret[seg] * 100)} % a los {seg} s")
-    for clave, nombre in (("post_media_view", "vistas"), ("post_total_media_view_unique", "personas"),
-                          ("post_impressions", "impresiones"), ("post_impressions_unique", "alcance"),
-                          ("post_clicks", "clics")):
-        if clave in m:
+    for clave, nombre in (("post_media_view", "vistas"), ("post_clicks", "clics")):
+        if clave == "post_media_view" and "fb_reels_total_plays" in m:
+            continue  # en reels repite las reproducciones
+        if m.get(clave) or clave == "post_media_view":
             partes.append(f"{m[clave]} {nombre}")
     for clave in ("reacciones", "comentarios", "compartidos"):
         if m.get(clave):
