@@ -54,6 +54,12 @@
       "tema": "inflacion-ciudades-nov",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí están los resultados del IPC de noviembre del DANE: https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc. En \"Variaciones porcentuales – noviembre 2026\" está la inflación de cada ciudad. ¿Cómo salió la tuya?"
+    },
+    {
+      "codigo": "Dgzkph1xW5z",
+      "tema": "Productividad por hora en la OCDE · publicar vie 11 dic",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el informe de productividad de la OCDE (2026, en inglés): https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-compendium-of-productivity-indicators-2026_04e21c23/734a5e68-en.pdf. En el capítulo de productividad laboral está el PIB por hora trabajada de cada país. ¿Qué regla cambiarías primero?"
     }
   ]
 }
