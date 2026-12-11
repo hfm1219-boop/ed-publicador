@@ -42,6 +42,61 @@ def valores(r):
     return out
 
 
+# Métricas de posts (carruseles, imágenes). Meta ha retirado y renombrado varias métricas de páginas,
+# así que se pide cada una por separado y se descartan las que la API rechace, sin frenar el resto.
+POST_INSIGHTS = ["post_media_view", "post_total_media_view_unique", "post_impressions",
+                 "post_impressions_unique", "post_clicks", "post_reactions_by_type_total"]
+
+
+def metricas_post(post_id, token, errores, rechazadas):
+    met = {}
+    try:  # interacción visible: siempre disponible con pages_read_engagement
+        r = get_page(post_id, token, {"fields": "reactions.summary(true).limit(0),comments.summary(true).limit(0),shares"})
+        met["reacciones"] = r.get("reactions", {}).get("summary", {}).get("total_count", 0)
+        met["comentarios"] = r.get("comments", {}).get("summary", {}).get("total_count", 0)
+        met["compartidos"] = r.get("shares", {}).get("count", 0)
+    except Exception as e:
+        errores.append(f"post {post_id} (interacción): {str(e)[:160]}")
+    for m in POST_INSIGHTS:
+        if m in rechazadas:
+            continue
+        try:
+            v = valores(get_page(f"{post_id}/insights", token, {"metric": m})).get(m)
+            if isinstance(v, dict):
+                v = sum(x for x in v.values() if isinstance(x, (int, float)))
+            if v is not None:
+                met[m] = v
+        except Exception as e:
+            rechazadas.add(m)
+            errores.append(f"métrica de post {m} no disponible: {str(e)[:120]}")
+    return met
+
+
+def resumen(p):
+    """Texto corto y legible de las estadísticas de una pieza."""
+    m = p["metricas"]
+    if not m:
+        return "—"
+    partes = []
+    if "fb_reels_total_plays" in m:
+        partes.append(f"{m['fb_reels_total_plays']} reproducciones")
+        if m.get("post_video_avg_time_watched"):
+            partes.append(f"{m['post_video_avg_time_watched'] / 1000:.1f} s promedio")
+        ret = m.get("post_video_retention_graph") or {}
+        for seg in ("5", "10"):
+            if seg in ret:
+                partes.append(f"{round(ret[seg] * 100)} % a los {seg} s")
+    for clave, nombre in (("post_media_view", "vistas"), ("post_total_media_view_unique", "personas"),
+                          ("post_impressions", "impresiones"), ("post_impressions_unique", "alcance"),
+                          ("post_clicks", "clics")):
+        if clave in m:
+            partes.append(f"{m[clave]} {nombre}")
+    for clave in ("reacciones", "comentarios", "compartidos"):
+        if m.get(clave):
+            partes.append(f"{m[clave]} {clave}")
+    return ", ".join(partes) or "0"
+
+
 def leer(filas_ig):
     errores, piezas = [], []
     try:
@@ -53,6 +108,7 @@ def leer(filas_ig):
     fuentes = [("reel", f"{PAGE_ID}/video_reels", "id,description,created_time,permalink_url"),
                ("post", f"{PAGE_ID}/posts", "id,message,created_time,permalink_url")]
     sin_permiso = False
+    rechazadas = set()  # métricas de post que la API no acepta: se piden una sola vez por corrida
     for clase, ruta, campos in fuentes:
         try:
             r = get_page(ruta, token, {"fields": campos, "limit": 50})
@@ -74,6 +130,8 @@ def leer(filas_ig):
                         errores.append("Falta el permiso read_insights en el token: sin estadísticas de Facebook. Se listan las piezas, pero sin números.")
                     else:
                         errores.append(f"{clase} {x['id']}: {str(e)[:200]}")
+            elif clase == "post":
+                met = metricas_post(x["id"], token, errores, rechazadas)
             piezas.append({"clase": clase, "id": x["id"], "fecha": fecha.strftime("%Y-%m-%d %H:%M"),
                            "permalink": x.get("permalink_url"), "primera_linea": texto.strip().split("\n")[0][:110],
                            "metricas": met, "_texto": texto, "_fecha": fecha})
@@ -115,7 +173,7 @@ def escribir(filas_ig):
     if res["piezas"]:
         L += ["| Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |", "|---|---|---|---|---|"]
         for p in res["piezas"][:20]:
-            m = ", ".join(f"{k}: {v}" for k, v in p["metricas"].items() if isinstance(v, (int, float)))[:160] or "—"
+            m = resumen(p)
             L.append(f"| {p['fecha'][:10]} | {p['clase']} | [{p['primera_linea'][:50]}]({p['permalink']}) | {p.get('instagram', '—')} | {m} |")
     else:
         L.append("Sin publicaciones leídas en la página.")
