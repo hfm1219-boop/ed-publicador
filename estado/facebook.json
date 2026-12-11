@@ -1,8 +1,5 @@
 {
- "errores": [
-  "métrica de post post_impressions no disponible: GET 256784880861401_122247018944305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights m",
-  "métrica de post post_impressions_unique no disponible: GET 256784880861401_122247018944305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights m"
- ],
+ "errores": [],
  "piezas": [
   {
    "clase": "reel",
@@ -15,18 +12,16 @@
     "post_video_avg_time_watched": 0,
     "post_video_social_actions": {},
     "post_video_view_time": 0,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
-    "fb_reels_replay_count": 0,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 3,
+    "fb_reels_replay_count": 1,
     "post_video_retention_graph": {},
     "post_video_followers": 0,
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 0,
-    "post_media_view": 1,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 0,
-    "post_reactions_by_type_total": 0
+    "post_media_view": 3,
+    "post_clicks": 0
    },
    "instagram": "Dgjc5BVxNkf"
   },
@@ -90,9 +85,7 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 250,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 1,
-    "post_reactions_by_type_total": 1
+    "post_clicks": 1
    },
    "instagram": "DgpOBovB_Fa"
   },
@@ -158,9 +151,7 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 246,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 0,
-    "post_reactions_by_type_total": 0
+    "post_clicks": 0
    },
    "instagram": "DgpN_tAhSti"
   },
@@ -222,9 +213,7 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 228,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 0,
-    "post_reactions_by_type_total": 0
+    "post_clicks": 0
    },
    "instagram": "Dgn7lT1B5p8"
   },
@@ -239,9 +228,7 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 3,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 0,
-    "post_reactions_by_type_total": 0
+    "post_clicks": 0
    },
    "instagram": "DgXaaUxEZNL"
   },
@@ -256,9 +243,7 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 9,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 1,
-    "post_reactions_by_type_total": 0
+    "post_clicks": 1
    },
    "instagram": "DfybxfBEdub"
   },
@@ -273,13 +258,11 @@
     "comentarios": 0,
     "compartidos": 0,
     "post_media_view": 4,
-    "post_total_media_view_unique": 0,
-    "post_clicks": 0,
-    "post_reactions_by_type_total": 0
+    "post_clicks": 0
    },
    "instagram": "DfqqLV2kRje"
   }
  ],
- "actualizado": "2026-12-10 19:01",
+ "actualizado": "2026-12-10 19:02",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }

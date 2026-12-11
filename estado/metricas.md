@@ -1,4 +1,4 @@
-# Métricas de @economia_democracia · 2026-12-10 19:01 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-10 19:02 (hora de Bogotá)
 
 Seguidores: 2929 · Publicaciones: 134
 
@@ -47,12 +47,10 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
-| 2026-12-10 | reel | [Si ganas más de dos salarios mínimos, tu aporte a ](/reel/2560579761132274/) | Dgjc5BVxNkf | 1 reproducciones, 1 vistas, 0 personas, 0 clics |
-| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la d](/reel/1718858342914584/) | DgpOBovB_Fa | 250 reproducciones, 5.1 s promedio, 72 % a los 5 s, 30 % a los 10 s, 250 vistas, 0 personas, 1 clics, 1 reacciones |
-| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Vall](/reel/1179456105047299/) | DgpN_tAhSti | 246 reproducciones, 3.2 s promedio, 75 % a los 5 s, 28 % a los 10 s, 246 vistas, 0 personas, 0 clics |
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | 228 reproducciones, 2.5 s promedio, 51 % a los 5 s, 23 % a los 10 s, 228 vistas, 0 personas, 0 clics |
-| 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | 3 vistas, 0 personas, 0 clics |
-| 2026-11-15 | post | [📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN](https://www.facebook.com/122246611388305699/posts/122244237116305699) | DfybxfBEdub | 9 vistas, 0 personas, 1 clics |
-| 2026-11-12 | post | [📉 Colombia en 2027: más inflación, menos crecimien](https://www.facebook.com/122246611388305699/posts/122243902496305699) | DfqqLV2kRje | 4 vistas, 0 personas, 0 clics |
-
-Errores al leer Facebook (2): métrica de post post_impressions no disponible: GET 256784880861401_122247018944305699/insights -> 400: {"error":{"message":"(#100) The value must be a valid insights m · métrica de post post_impressions_unique no disponible: GET 256784880861401_122247018944305699/insights -> 400: {"error":{"message":"(#100) The value must be a valid insights m
+| 2026-12-10 | reel | [Si ganas más de dos salarios mínimos, tu aporte a ](/reel/2560579761132274/) | Dgjc5BVxNkf | 3 reproducciones |
+| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la d](/reel/1718858342914584/) | DgpOBovB_Fa | 250 reproducciones, 5.1 s promedio, 72 % a los 5 s, 30 % a los 10 s, 1 clics, 1 reacciones |
+| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Vall](/reel/1179456105047299/) | DgpN_tAhSti | 246 reproducciones, 3.2 s promedio, 75 % a los 5 s, 28 % a los 10 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | 228 reproducciones, 2.5 s promedio, 51 % a los 5 s, 23 % a los 10 s |
+| 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | 3 vistas |
+| 2026-11-15 | post | [📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN](https://www.facebook.com/122246611388305699/posts/122244237116305699) | DfybxfBEdub | 9 vistas, 1 clics |
+| 2026-11-12 | post | [📉 Colombia en 2027: más inflación, menos crecimien](https://www.facebook.com/122246611388305699/posts/122243902496305699) | DfqqLV2kRje | 4 vistas |
