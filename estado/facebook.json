@@ -1,5 +1,8 @@
 {
- "errores": [],
+ "errores": [
+  "métrica de post post_impressions no disponible: GET 256784880861401_122247018944305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights m",
+  "métrica de post post_impressions_unique no disponible: GET 256784880861401_122247018944305699/insights -> 400: {\"error\":{\"message\":\"(#100) The value must be a valid insights m"
+ ],
  "piezas": [
   {
    "clase": "reel",
@@ -12,11 +15,18 @@
     "post_video_avg_time_watched": 0,
     "post_video_social_actions": {},
     "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_retention_graph": {},
-    "post_video_followers": 0
+    "post_video_followers": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 1,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 0,
+    "post_reactions_by_type_total": 0
    },
    "instagram": "Dgjc5BVxNkf"
   },
@@ -75,7 +85,14 @@
      "35": 0.1111,
      "36": 0.0988
     },
-    "post_video_followers": 0
+    "post_video_followers": 0,
+    "reacciones": 1,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 250,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 1,
+    "post_reactions_by_type_total": 1
    },
    "instagram": "DgpOBovB_Fa"
   },
@@ -136,7 +153,14 @@
      "39": 0.0377,
      "40": 0.0189
     },
-    "post_video_followers": 0
+    "post_video_followers": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 246,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 0,
+    "post_reactions_by_type_total": 0
    },
    "instagram": "DgpN_tAhSti"
   },
@@ -193,7 +217,14 @@
      "35": 0.0233,
      "36": 0.0233
     },
-    "post_video_followers": 0
+    "post_video_followers": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 228,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 0,
+    "post_reactions_by_type_total": 0
    },
    "instagram": "Dgn7lT1B5p8"
   },
@@ -203,7 +234,15 @@
    "fecha": "2026-11-30 07:32",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122245895186305699",
    "primera_linea": "🇪🇸 Cuando el rechazo pesa más que las propuestas.",
-   "metricas": {},
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 3,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 0,
+    "post_reactions_by_type_total": 0
+   },
    "instagram": "DgXaaUxEZNL"
   },
   {
@@ -212,7 +251,15 @@
    "fecha": "2026-11-15 22:52",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122244237116305699",
    "primera_linea": "📊 INFLACIÓN EN COLOMBIA: UNA REALIDAD DIFERENTE EN CADA CIUDAD",
-   "metricas": {},
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 9,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 1,
+    "post_reactions_by_type_total": 0
+   },
    "instagram": "DfybxfBEdub"
   },
   {
@@ -221,10 +268,18 @@
    "fecha": "2026-11-12 22:24",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122243902496305699",
    "primera_linea": "📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interés todavía elevadas.",
-   "metricas": {},
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 4,
+    "post_total_media_view_unique": 0,
+    "post_clicks": 0,
+    "post_reactions_by_type_total": 0
+   },
    "instagram": "DfqqLV2kRje"
   }
  ],
- "actualizado": "2026-12-10 18:56",
+ "actualizado": "2026-12-10 19:01",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
