@@ -1,6 +1,6 @@
 {
   "tipo": "carrusel",
-  "caption": "¿Si gastas menos luz, te pagan? Es verdad, pero no está garantizado.\n\nDesde el 1 de septiembre de 2026, la CREG le puso a cada hogar regulado una meta de consumo calculada con su propio historial. Si te pasas más de 10 %, pagas un cobro adicional sobre el excedente; si consumes menos del 90 %, puedes recibir un incentivo al cierre del programa, financiado con esos cobros. Es una señal de escasez útil, pero mide a cada uno contra sí mismo: el que ya ahorraba tiene menos margen.\n\nFuente: CREG, Resolución 101 120 de 2026 y modificaciones. Comenta FUENTE y te envío la resolución.\n\n#energia #recibodeluz #CREG #economiacolombiana",
+  "caption": "Tu recibo de luz ahora tiene una meta. Si la pasas en más de 10 %, cada kilovatio extra te cuesta hasta 50 % más.\n\nDesde el 1 de septiembre, la CREG aplica un programa de ahorro de energía para todos los usuarios regulados del país. Tu meta es la mediana de tu consumo de los últimos 12 meses. Hasta el 110 % de esa meta no pagas nada extra. Por encima, estratos 1 a 3 pagan 30 % más por cada kilovatio de más y estratos 4 a 6, hasta 50 %. Si consumes menos del 90 % de tu meta, recibes un saldo a favor que se paga solo con lo que aportan quienes se pasan.\n\nCobrar más por la energía cuando escasea es una señal útil. Medir a cada hogar contra su propio pasado no lo es tanto: castiga a quien ya ahorraba y a quien sumó personas en casa.\n\nComenta FUENTE y te envío la resolución de la CREG (link oficial).\n\nFuente: Resolución CREG 101 120 de 2026 (arts. 6, 10 a 13 y 26), modificada por las resoluciones 101 126 y 101 142 de 2026.\n\n#recibodeluz #energia #economiacolombiana",
   "archivos": [
     "1.jpg",
     "2.jpg",
@@ -10,10 +10,9 @@
     "6.jpg",
     "7.jpg",
     "8.jpg",
-    "9.jpg",
-    "10.jpg"
+    "9.jpg"
   ],
   "publicar_en": "2026-12-12T18:30:00-05:00",
   "tema": "luz-meta-creg",
-  "dm_fuente": "Hola {nombre}, aquí está la resolución de la CREG que creó el programa de ahorro de energía: https://gestornormativo.creg.gov.co/gestor/entorno/docs/originales/Resoluci%C3%B3n_CREG_101_120_2026/ . El artículo 6 explica cómo se calcula tu meta. ¿Tu recibo ya trae la tuya?"
+  "dm_fuente": "Hola {nombre}, aquí está la Resolución CREG 101 120 de 2026, que creó el programa de metas de consumo de energía: https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_101-120_2026.htm Los artículos 10 a 13 explican el cobro extra y el saldo a favor. ¿Ya lo viste en tu recibo?"
 }
