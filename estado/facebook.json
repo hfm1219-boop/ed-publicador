@@ -3,6 +3,51 @@
  "piezas": [
   {
    "clase": "post",
+   "id": "256784880861401_122247289928305699",
+   "fecha": "2026-12-13 09:13",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247289928305699",
+   "primera_linea": "Prometer es gratis. Cumplir, no siempre.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 13,
+    "post_clicks": 0
+   },
+   "instagram": "Dg5D-5FoP_D"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122247286412305699",
+   "fecha": "2026-12-13 08:40",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247286412305699",
+   "primera_linea": "Tu recibo de luz ahora tiene una meta. Si la pasas en más de 10 %, cada kilovatio extra te cuesta hasta 50 % m",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 1,
+    "post_clicks": 0
+   },
+   "instagram": "Dg3fSAfl70p"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122247285728305699",
+   "fecha": "2026-12-13 08:39",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247285728305699",
+   "primera_linea": "De cada $100 del presupuesto de 2027, cerca de $23 se van en pagar deuda. Y en el Congreso el ajuste se encogi",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 1,
+    "post_media_view": 6,
+    "post_clicks": 2
+   },
+   "instagram": "Dg4uQfIDLA6"
+  },
+  {
+   "clase": "post",
    "id": "256784880861401_122247173474305699",
    "fecha": "2026-12-12 06:16",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122247173474305699",
@@ -104,8 +149,8 @@
     "post_video_avg_time_watched": 3883,
     "post_video_social_actions": {},
     "post_video_view_time": 850409,
-    "blue_reels_play_count": 219,
-    "fb_reels_total_plays": 238,
+    "blue_reels_play_count": 220,
+    "fb_reels_total_plays": 239,
     "fb_reels_replay_count": 19,
     "post_video_retention_graph": {
      "0": 1,
@@ -154,7 +199,7 @@
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 0,
-    "post_media_view": 238,
+    "post_media_view": 239,
     "post_clicks": 0
    },
    "instagram": "Dgjc5BVxNkf"
@@ -382,6 +427,6 @@
    "instagram": "DfybxfBEdub"
   }
  ],
- "actualizado": "2026-12-13 04:04",
+ "actualizado": "2026-12-13 17:36",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
