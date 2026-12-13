@@ -1,0 +1,84 @@
+{
+ "titulo": "Diésel: aunque no tengas carro, lo pagas · publicar dom 20 dic",
+ "estilo": "Faceless con acento Split-Screen: comparación bomba frente a precio sin subsidio (escena compare)",
+ "tema": "clasico",
+ "texto": "Aunque no tengas carro, el diésel barato también lo pagas. En diciembre, el galón de ACPM cuesta en promedio once mil trescientos veinte pesos. Los cálculos que se discuten en el Congreso ponen su precio sin subsidio entre diecisiete mil y casi veintiún mil. La diferencia la cubre un fondo del Estado, con plata del mismo presupuesto que paga colegios, hospitales y deuda. El Gobierno pidió sacar el desmonte de la ley y lo pasó a una mesa con transportadores, que tiene noventa días para definir cómo subirá el galón. Un camión con diésel barato mueve más barata tu comida, sí. Pero un subsidio sin fecha se vuelve deuda, y la deuda vuelve como impuesto. Mejor ayudar directo a la carga y a los buses que congelar el precio para todos. ¿Tú qué harías? Te leo en los comentarios.",
+ "fuente": "MinEnergía y CREG (precios de dic 2026); Portafolio y Valora Analitik (dic 2026)",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Aunque no tengas carro",
+   "text": "$11.320 el galón. También lo pagas tú",
+   "highlight": "lo pagas tú",
+   "source": "MinEnergía y CREG, precios de referencia de diciembre de 2026"
+  },
+  {
+   "type": "stat",
+   "cue": "En diciembre",
+   "kicker": "ACPM · diciembre 2026",
+   "value": 11320,
+   "dec": 0,
+   "prefix": "$",
+   "suffix": "",
+   "label": "precio promedio del galón",
+   "sub": "13 principales ciudades",
+   "source": "MinEnergía y CREG, precios de referencia de diciembre de 2026"
+  },
+  {
+   "type": "compare",
+   "cue": "Los cálculos",
+   "kicker": "En la bomba vs. sin subsidio",
+   "rows": [
+    {
+     "label": "Galón de ACPM ($)",
+     "from": 11320,
+     "to": 20929,
+     "dec": 0,
+     "suffix": "",
+     "tag": "Sin subsidio: entre $17.320 y $20.929 (estimado)"
+    }
+   ],
+   "sub": "Cálculos citados en el debate del Congreso",
+   "source": "Valora Analitik, diciembre de 2026"
+  },
+  {
+   "type": "statement",
+   "cue": "La diferencia",
+   "kicker": "Fondo de estabilización",
+   "text": "La diferencia sale del presupuesto",
+   "highlight": "presupuesto"
+  },
+  {
+   "type": "statement",
+   "cue": "El Gobierno pidió",
+   "kicker": "Ley de Rescate",
+   "text": "Fuera de la ley: lo decide una mesa en 90 días",
+   "highlight": "90 días",
+   "source": "Portafolio, 9 de diciembre de 2026"
+  },
+  {
+   "type": "statement",
+   "cue": "Pero un subsidio",
+   "kicker": "Nuestra lectura",
+   "text": "Un subsidio sin fecha vuelve como impuesto",
+   "highlight": "impuesto"
+  },
+  {
+   "type": "cta",
+   "cue": "Tú qué harías",
+   "kicker": "Tú decides",
+   "text": "¿Qué harías?",
+   "keyword": "COMENTA",
+   "sub": "Te leo en los comentarios"
+  }
+ ],
+ "caption": "¿Qué harías con el subsidio al diésel? El galón de ACPM cuesta en promedio $11.320 en 13 ciudades; los cálculos del debate ponen su precio sin subsidio entre $17.320 y $20.929. La diferencia la cubre un fondo del Estado. El Gobierno pidió sacar el desmonte de la Ley de Rescate y lo pasó a una mesa de 90 días. Fuentes: MinEnergía, Portafolio. #diesel #ACPM #economiacolombiana",
+ "publicar_en": "2026-12-20T06:00:00-05:00",
+ "invitar_comentarios": true,
+ "portada": {
+  "kicker": "Diésel",
+  "titulo": "Aunque no tengas carro, lo pagas",
+  "destacado": "lo pagas",
+  "bajada": "Galón a $11.320; sin subsidio, hasta $20.929 (estimado)"
+ }
+}
