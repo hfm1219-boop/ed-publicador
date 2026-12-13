@@ -2,6 +2,98 @@
  "errores": [],
  "piezas": [
   {
+   "clase": "post",
+   "id": "256784880861401_122247173474305699",
+   "fecha": "2026-12-12 06:16",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247173474305699",
+   "primera_linea": "El impuesto al cigarrillo se triplicó desde 2016. El contrabando pasó de 13 % a 38 % del mercado.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 2,
+    "post_clicks": 0
+   },
+   "instagram": "Dg2JbRADFEe"
+  },
+  {
+   "clase": "reel",
+   "id": "1894324318258901",
+   "fecha": "2026-12-11 20:39",
+   "permalink": "/reel/1894324318258901/",
+   "primera_linea": "En Colombia, una hora de trabajo produce US$18,7: la cifra más baja de la OCDE. En México son US$33,6 y en Est",
+   "metricas": {
+    "post_video_likes_by_reaction_type": {},
+    "post_video_avg_time_watched": 3290,
+    "post_video_social_actions": {},
+    "post_video_view_time": 746859,
+    "blue_reels_play_count": 227,
+    "fb_reels_total_plays": 245,
+    "fb_reels_replay_count": 18,
+    "post_video_retention_graph": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "4": 0.913,
+     "5": 0.6739,
+     "6": 0.4783,
+     "7": 0.413,
+     "8": 0.3261,
+     "9": 0.2391,
+     "10": 0.2391,
+     "11": 0.2391,
+     "12": 0.2391,
+     "13": 0.2391,
+     "14": 0.2391,
+     "15": 0.2174,
+     "16": 0.2174,
+     "17": 0.2174,
+     "18": 0.2174,
+     "19": 0.2174,
+     "20": 0.2174,
+     "21": 0.2174,
+     "22": 0.1957,
+     "23": 0.1739,
+     "24": 0.1739,
+     "25": 0.1739,
+     "26": 0.1739,
+     "27": 0.1739,
+     "28": 0.1739,
+     "29": 0.1739,
+     "30": 0.1739,
+     "31": 0.1739,
+     "32": 0.1739,
+     "33": 0.1304,
+     "34": 0.087,
+     "35": 0.0652,
+     "36": 0.0652
+    },
+    "post_video_followers": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 245,
+    "post_clicks": 0
+   },
+   "instagram": "Dgzkph1xW5z"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122247127790305699",
+   "fecha": "2026-12-11 20:39",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247127790305699",
+   "primera_linea": "Si el Estado tiene que cuadrar caja, ¿por dónde debería empezar?",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 1,
+    "post_clicks": 0
+   },
+   "instagram": "Dgw_0BkjhWy"
+  },
+  {
    "clase": "reel",
    "id": "2560579761132274",
    "fecha": "2026-12-10 18:42",
@@ -9,11 +101,11 @@
    "primera_linea": "Si ganas más de dos salarios mínimos, tu aporte a salud podría subir con la Ley de Rescate. La ponencia del Se",
    "metricas": {
     "post_video_likes_by_reaction_type": {},
-    "post_video_avg_time_watched": 3898,
+    "post_video_avg_time_watched": 3883,
     "post_video_social_actions": {},
-    "post_video_view_time": 849791,
-    "blue_reels_play_count": 218,
-    "fb_reels_total_plays": 237,
+    "post_video_view_time": 850409,
+    "blue_reels_play_count": 219,
+    "fb_reels_total_plays": 238,
     "fb_reels_replay_count": 19,
     "post_video_retention_graph": {
      "0": 1,
@@ -62,7 +154,7 @@
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 0,
-    "post_media_view": 237,
+    "post_media_view": 238,
     "post_clicks": 0
    },
    "instagram": "Dgjc5BVxNkf"
@@ -288,23 +380,8 @@
     "post_clicks": 1
    },
    "instagram": "DfybxfBEdub"
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122243902496305699",
-   "fecha": "2026-11-12 22:24",
-   "permalink": "https://www.facebook.com/122246611388305699/posts/122243902496305699",
-   "primera_linea": "📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interés todavía elevadas.",
-   "metricas": {
-    "reacciones": 0,
-    "comentarios": 0,
-    "compartidos": 0,
-    "post_media_view": 4,
-    "post_clicks": 0
-   },
-   "instagram": "DfqqLV2kRje"
   }
  ],
- "actualizado": "2026-12-11 05:53",
+ "actualizado": "2026-12-13 04:04",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
