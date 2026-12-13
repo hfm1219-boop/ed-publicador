@@ -1,0 +1,70 @@
+{
+ "titulo": "Informalidad por tamaño de empresa · publicar sáb 2 ene",
+ "estilo": "Faceless con acentos de Documental (portada de periódico)",
+ "tema": "periodico",
+ "texto": "Si trabajas en un negocio de menos de diez personas, lo más probable es que estés en la informalidad. Según el DANE, ochenta y cuatro de cada cien ocupados en microempresas son informales. En las empresas grandes, apenas dos. Y el lugar pesa igual: en el campo, ochenta y dos de cada cien; en las trece principales ciudades, cuarenta. En total, trece millones de personas trabajan sin la protección de un empleo formal. La informalidad bajó un poco este año, pero sigue siendo más de la mitad del país. Formalizar un negocio pequeño cuesta: trámites, impuestos y costos laborales. Si queremos más empleo formal, formalizarse tiene que salir más barato. Comenta fuente y te mando el boletín del DANE.",
+ "fuente": "DANE, boletín técnico Ocupación informal, trimestre móvil agosto–octubre 2026 (11 dic 2026)",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Si trabajas en un negocio de menos de 10 personas",
+   "text": "84,5 % es informal",
+   "highlight": "84,5 %",
+   "source": "DANE, GEIH, ocupación informal ago–oct 2026"
+  },
+  {
+   "type": "stat",
+   "cue": "Según el DANE",
+   "kicker": "Microempresas (hasta 10 trabajadores)",
+   "value": 84.5,
+   "dec": 1,
+   "suffix": " %",
+   "label": "de los ocupados son informales",
+   "sub": "En empresas grandes: 2,4 %"
+  },
+  {
+   "type": "stat",
+   "cue": "Y el lugar",
+   "kicker": "Campo (centros poblados y rural disperso)",
+   "value": 82.4,
+   "dec": 1,
+   "suffix": " %",
+   "label": "de informalidad",
+   "sub": "En las 13 principales ciudades: 40,6 %"
+  },
+  {
+   "type": "stat",
+   "cue": "En total",
+   "kicker": "Total nacional",
+   "value": 13.06,
+   "dec": 2,
+   "suffix": " millones",
+   "label": "de personas en la informalidad",
+   "sub": "54,5 % de los ocupados (55,4 % hace un año)"
+  },
+  {
+   "type": "statement",
+   "cue": "Formalizar un",
+   "kicker": "Nuestra lectura",
+   "text": "Formalizarse tiene que salir más barato",
+   "highlight": "más barato"
+  },
+  {
+   "type": "cta",
+   "cue": "Comenta",
+   "kicker": "pedido",
+   "text": "Comenta",
+   "keyword": "FUENTE",
+   "sub": "Te mando el boletín del DANE por DM"
+  }
+ ],
+ "caption": "Si trabajas en un negocio de menos de 10 personas, lo más probable es que estés en la informalidad: 84,5 % en microempresas, 2,4 % en empresas grandes. En el campo, 82,4 %; en las 13 principales ciudades, 40,6 %. Fuente: DANE, ocupación informal ago–oct 2026. Comenta FUENTE y te envío el boletín. #informalidad #empleo #economiacolombiana",
+ "publicar_en": "2027-01-02T18:30:00-05:00",
+ "dm_fuente": "Hola {nombre}, aquí está el boletín del DANE sobre ocupación informal (agosto–octubre 2026): https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-ago-oct2026.pdf . En la página 4 está la informalidad por zona y más adelante la de tamaño de empresa. ¿Dónde trabajas tú?",
+ "portada": {
+  "kicker": "Informalidad",
+  "titulo": "84,5 % en microempresas",
+  "destacado": "84,5 %",
+  "bajada": "En empresas grandes, 2,4 %. DANE, ago–oct 2026"
+ }
+}
