@@ -51,9 +51,9 @@
   {
    "type": "statement",
    "cue": "El Gobierno pidió",
-   "kicker": "Ley de Rescate",
-   "text": "Fuera de la ley: lo decide una mesa en 90 días",
-   "highlight": "90 días",
+   "kicker": "Ley de Rescate · mesa de 90 días",
+   "text": "El Gobierno pidió sacarlo de la ley",
+   "highlight": "pidió sacarlo",
    "source": "Portafolio, 9 de diciembre de 2026"
   },
   {
