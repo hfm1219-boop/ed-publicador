@@ -3,6 +3,83 @@
  "piezas": [
   {
    "clase": "post",
+   "id": "256784880861401_122247511046305699",
+   "fecha": "2026-12-15 08:15",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247511046305699",
+   "primera_linea": "El Estado no tiene plata. Tiene la tuya.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "Dg-Gw2vlWv6"
+  },
+  {
+   "clase": "reel",
+   "id": "1669795651543653",
+   "fecha": "2026-12-14 18:33",
+   "permalink": "/reel/1669795651543653/",
+   "primera_linea": "Registrar una empresa en Colombia puede tomar un día. Dejarla lista para operar toma 2.744 horas de trámites, ",
+   "metricas": {
+    "post_video_likes_by_reaction_type": {},
+    "post_video_avg_time_watched": 3028,
+    "post_video_social_actions": {},
+    "post_video_view_time": 696572,
+    "blue_reels_play_count": 230,
+    "fb_reels_total_plays": 244,
+    "fb_reels_replay_count": 14,
+    "post_video_retention_graph": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "4": 0.7879,
+     "5": 0.697,
+     "6": 0.6667,
+     "7": 0.6667,
+     "8": 0.6667,
+     "9": 0.6061,
+     "10": 0.5758,
+     "11": 0.5152,
+     "12": 0.4545,
+     "13": 0.4545,
+     "14": 0.4242,
+     "15": 0.3939,
+     "16": 0.2727,
+     "17": 0.2727,
+     "18": 0.2727,
+     "19": 0.2727,
+     "20": 0.2727,
+     "21": 0.2727,
+     "22": 0.2727,
+     "23": 0.2727,
+     "24": 0.2727,
+     "25": 0.2727,
+     "26": 0.2727,
+     "27": 0.2424,
+     "28": 0.2121,
+     "29": 0.2121,
+     "30": 0.1818,
+     "31": 0.1818,
+     "32": 0.1818,
+     "33": 0.1818,
+     "34": 0.1818,
+     "35": 0.1212,
+     "36": 0.1212
+    },
+    "post_video_followers": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 244,
+    "post_clicks": 0
+   },
+   "instagram": "Dg8o2zQzY5L"
+  },
+  {
+   "clase": "post",
    "id": "256784880861401_122247289928305699",
    "fecha": "2026-12-13 09:13",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122247289928305699",
@@ -11,7 +88,7 @@
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 0,
-    "post_media_view": 20,
+    "post_media_view": 21,
     "post_clicks": 0
    },
    "instagram": "Dg5D-5FoP_D"
@@ -26,7 +103,7 @@
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 0,
-    "post_media_view": 2,
+    "post_media_view": 3,
     "post_clicks": 0
    },
    "instagram": "Dg3fSAfl70p"
@@ -41,7 +118,7 @@
     "reacciones": 0,
     "comentarios": 0,
     "compartidos": 1,
-    "post_media_view": 14,
+    "post_media_view": 17,
     "post_clicks": 2
    },
    "instagram": "Dg4uQfIDLA6"
@@ -427,6 +504,6 @@
    "instagram": "DfybxfBEdub"
   }
  ],
- "actualizado": "2026-12-14 04:29",
+ "actualizado": "2026-12-15 10:23",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
