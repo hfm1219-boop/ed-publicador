@@ -66,6 +66,12 @@
       "tema": "luz-meta-creg",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está la Resolución CREG 101 120 de 2026, que creó el programa de metas de consumo de energía: https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_101-120_2026.htm Los artículos 10 a 13 explican el cobro extra y el saldo a favor. ¿Ya lo viste en tu recibo?"
+    },
+    {
+      "codigo": "Dg_NpbCl6mM",
+      "tema": "card-minimo",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el estudio de Card y Krueger sobre el salario mínimo en Nueva Jersey (NBER, 1993): https://www.nber.org/papers/w4509 El resumen de la primera página cuenta el resultado. ¿Aplica en Colombia?"
     }
   ]
 }
