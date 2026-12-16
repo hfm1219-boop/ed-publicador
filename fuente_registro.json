@@ -28,9 +28,9 @@
     "usuario": "d.tamayo.castano",
     "comentario": "Fuente",
     "fecha_comentario": "2026-12-16T04:11:00+0000",
-    "revisado": "2026-12-16T04:38:51.320244+00:00",
+    "revisado": "2026-12-16T04:42:58.692570+00:00",
     "estado": "error",
-    "intentos": 7,
-    "error": "POST https://graph.facebook.com/v25.0/256784880861401/messages -> 403: {\"error\":{\"message\":\"(#200) El propietario de la cuenta desactiv\\u00f3 el acceso a los mensajes directos de Instagram.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":2534041,\"fbtrace_id\":\"ApfNgErRYIzaZGkdxumkKVK\"}}"
+    "intentos": 8,
+    "error": "POST https://graph.facebook.com/v25.0/256784880861401/messages -> 403: {\"error\":{\"message\":\"(#200) El propietario de la cuenta desactiv\\u00f3 el acceso a los mensajes directos de Instagram.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":2534041,\"fbtrace_id\":\"Ard9UBhItmQir43xe1yOCCq\"}}"
   }
 }
