@@ -1,0 +1,64 @@
+{
+ "titulo": "Por qué las reglas casi nunca se van · publicar mar 19 ene",
+ "estilo": "Faceless + Split-Screen (pocos que ganan mucho frente a muchos que pierden poco)",
+ "tema": "tarjetas",
+ "texto": "Una regla que le deja mucho a pocos casi nunca desaparece. Imagina un requisito que obliga a cada negocio a comprar un certificado de mil pesos a un único proveedor autorizado. Tú pagas mil pesos al año. Ni lo notas, ni vas a protestar. Pero el proveedor le cobra a miles de negocios. Para él, esa regla vale una fortuna, y la va a defender con abogados y gremios. El economista Mancur Olson lo explicó: beneficios concentrados, costos repartidos. Por eso las reglas se acumulan. Compártelo.",
+ "fuente": "Mancur Olson, La lógica de la acción colectiva (1965). Ejemplo ilustrativo",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Economía de barrio",
+   "text": "Las reglas que le dejan mucho a pocos casi nunca se van",
+   "highlight": "casi nunca se van"
+  },
+  {
+   "type": "statement",
+   "cue": "Imagina un",
+   "kicker": "Un ejemplo",
+   "text": "Un certificado obligatorio de $1.000. Un solo proveedor autorizado.",
+   "highlight": "Un solo proveedor"
+  },
+  {
+   "type": "statement",
+   "cue": "Tú pagas",
+   "kicker": "Para ti",
+   "text": "$1.000 al año. Ni lo notas.",
+   "highlight": "Ni lo notas"
+  },
+  {
+   "type": "statement",
+   "cue": "Pero el",
+   "kicker": "Para el proveedor",
+   "text": "Miles de negocios pagando. Una fortuna.",
+   "highlight": "Una fortuna"
+  },
+  {
+   "type": "statement",
+   "cue": "El economista",
+   "kicker": "Mancur Olson",
+   "text": "Beneficios concentrados, costos repartidos",
+   "highlight": "concentrados"
+  },
+  {
+   "type": "statement",
+   "cue": "Por eso las",
+   "text": "Por eso las reglas se acumulan",
+   "highlight": "se acumulan"
+  },
+  {
+   "type": "cta",
+   "cue": "Compártelo",
+   "text": "¿Conoces una así?",
+   "keyword": "PÁSALO",
+   "sub": "Pásalo a quien crea que las reglas se van solas"
+  }
+ ],
+ "portada": {
+  "kicker": "Economía de barrio",
+  "titulo": "Las reglas que casi nunca mueren",
+  "destacado": "casi nunca mueren",
+  "bajada": "Beneficios concentrados, costos repartidos"
+ },
+ "caption": "Una regla que le cuesta poco a muchos y le deja mucho a pocos casi nunca desaparece. Tú no vas a protestar por mil pesos al año. Quien gana con ella sí va a defenderla.\n\nMancur Olson lo explicó en La lógica de la acción colectiva (1965): beneficios concentrados, costos repartidos. Por eso las reglas se acumulan.\n\nEl certificado del video es un ejemplo ilustrativo.\n\nCompártelo.\n\n#regulacion #economia #economiacolombiana",
+ "publicar_en": "2027-01-19T18:30:00-05:00"
+}

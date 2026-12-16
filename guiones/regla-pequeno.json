@@ -1,0 +1,63 @@
+{
+ "titulo": "La regla que frena al pequeño · publicar lun 11 ene",
+ "estilo": "Faceless + Motion Graphics",
+ "tema": "clasico",
+ "texto": "Te enseñaron que las reglas nivelan la cancha. Muchas veces la inclinan. Piensa en una panadería. El horno cuesta lo mismo si hornea cien panes o mil. Por eso la que más vende hace cada pan más barato. Los economistas lo llaman rendimientos crecientes: crecer hace que cada peso rinda más. Ahora súmale un permiso. En la panadería grande, ese costo se reparte entre miles de panes. En la del barrio, entre unos pocos. La misma regla pesa más sobre el pequeño y le quita el impulso para crecer. Compártelo con alguien que tenga un negocio.",
+ "fuente": "Concepto económico: rendimientos crecientes y costos fijos",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Te enseñaron",
+   "text": "Las reglas no siempre nivelan la cancha",
+   "highlight": "no siempre"
+  },
+  {
+   "type": "statement",
+   "cue": "Piensa en una",
+   "kicker": "Una panadería",
+   "text": "El horno cuesta lo mismo con 100 panes o con 1.000",
+   "highlight": "lo mismo"
+  },
+  {
+   "type": "statement",
+   "cue": "Por eso la",
+   "text": "La que más vende hace cada pan más barato",
+   "highlight": "más barato"
+  },
+  {
+   "type": "statement",
+   "cue": "Los economistas",
+   "kicker": "Rendimientos crecientes",
+   "text": "Crecer hace que cada peso rinda más",
+   "highlight": "cada peso"
+  },
+  {
+   "type": "statement",
+   "cue": "Ahora súmale",
+   "kicker": "Ahora, un permiso",
+   "text": "Grande: se reparte entre miles de panes. Barrio: entre unos pocos.",
+   "highlight": "unos pocos"
+  },
+  {
+   "type": "statement",
+   "cue": "La misma regla",
+   "text": "La misma regla pesa más sobre el pequeño",
+   "highlight": "el pequeño"
+  },
+  {
+   "type": "cta",
+   "cue": "Compártelo",
+   "kicker": "pedido",
+   "text": "Compártelo con un",
+   "keyword": "NEGOCIO",
+   "sub": "Alguien que tenga uno lo va a entender"
+  }
+ ],
+ "portada": {
+  "kicker": "Economía de barrio",
+  "titulo": "La regla que frena al pequeño",
+  "destacado": "frena al pequeño"
+ },
+ "caption": "El horno cuesta lo mismo si hace cien panes o mil. Un permiso también. Por eso la misma regla pesa más sobre la panadería del barrio que sobre la grande.\n\nLos economistas lo llaman rendimientos crecientes: crecer hace que cada peso rinda más. Cada regla nueva suma peso sobre el que menos puede cargarlo.\n\nCompártelo con alguien que tenga un negocio.\n\n#emprendimiento #regulacion #economiacolombiana",
+ "publicar_en": "2027-01-11T18:30:00-05:00"
+}
