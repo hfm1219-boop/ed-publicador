@@ -1,50 +1,52 @@
-# Métricas de @economia_democracia · 2026-12-16 04:29 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-16 20:45 (hora de Bogotá)
 
-Seguidores: 2930 · Publicaciones: 142
+Seguidores: 2929 · Publicaciones: 144
 
 ## Mediana de los últimos 90 días (piezas con 2 días o más)
 
 | Formato | Piezas | Vistas | Alcance | Guardados | Compartidos | Me gusta |
 |---|---|---|---|---|---|---|
-| Reel | 5 | 149 | 114 | 1 | 0 | 2 |
-| Carrusel o imagen | 18 | 281.5 | 149.0 | 1.0 | 1.0 | 4.0 |
+| Reel | 6 | 106.0 | 79.5 | 1.0 | 0.0 | 1.5 |
+| Carrusel o imagen | 18 | 288.5 | 149.0 | 1.0 | 1.0 | 4.5 |
 
 ## Últimos 14 días
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | carousel_album | [card-minimo](https://www.instagram.com/p/Dg_NpbCl6mM/) | 173 | 98 | 2 | 0 | 0.61 | — |
-| 2026-12-15 | image | [frase-estado-plata](https://www.instagram.com/p/Dg-Gw2vlWv6/) | 71 | 40 | 0 | 0 | 0.25 | — |
-| 2026-12-14 | reel | [Trámites para abrir empresa · publicar lun 14 dic](https://www.instagram.com/reel/Dg8o2zQzY5L/) | 41 | 31 | 0 | 0 | 0.28 | 8.8 s |
-| 2026-12-13 | image | [frase-coherencia](https://www.instagram.com/p/Dg5D-5FoP_D/) | 292 | 193 | 1 | 1 | 1.04 | — |
-| 2026-12-13 | carousel_album | [deficit-deuda](https://www.instagram.com/p/Dg4uQfIDLA6/) | 123 | 54 | 0 | 0 | 0.44 | — |
-| 2026-12-12 | carousel_album | [luz-meta-creg](https://www.instagram.com/p/Dg3fSAfl70p/) | 67 | 23 | 0 | 0 | 0.24 | — |
-| 2026-12-12 | carousel_album | [cigarrillo-contrabando](https://www.instagram.com/p/Dg2JbRADFEe/) | 131 | 55 | 1 | 2 | 0.47 | — |
-| 2026-12-11 | reel | [Productividad por hora en la OCDE · publicar vie 11 dic](https://www.instagram.com/reel/Dgzkph1xW5z/) | 61 | 45 | 1 | 0 | 0.41 | 8.7 s |
-| 2026-12-10 | image | [encuesta-cuadrar-caja](https://www.instagram.com/p/Dgw_0BkjhWy/) | 50 | 33 | 0 | 0 | 0.18 | — |
-| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la del año pas](https://www.instagram.com/reel/DgpOBovB_Fa/) | 17 | 10 | 0 | 0 | 0.11 | 10.2 s |
-| 2026-12-08 | carousel_album | [inflacion-ciudades-nov](https://www.instagram.com/p/DgrvZeaIGVL/) | 144 | 70 | 0 | 1 | 0.51 | — |
-| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 271 | 159 | 1 | 2 | 0.96 | — |
-| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 149 | 114 | 1 | 0 | 1.0 | 7.9 s |
-| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 246 | 211 | 2 | 1 | 1.65 | 5.6 s |
-| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 137 | 78 | 1 | 0 | 0.49 | — |
-| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 293 | 233 | 2 | 0 | 1.97 | 19.7 s |
+| 2026-12-16 | carousel_album | [minimo-2027-real](https://www.instagram.com/p/DhByc3tDUYD/) | 31 | 12 | 1 | 0 | 0.11 | — |
+| 2026-12-16 | carousel_album | [4x1000-temporal](https://www.instagram.com/p/DhActUgl2GH/) | 47 | 23 | 0 | 0 | 0.16 | — |
+| 2026-12-15 | carousel_album | [card-minimo](https://www.instagram.com/p/Dg_NpbCl6mM/) | 323 | 167 | 2 | 2 | 1.12 | — |
+| 2026-12-15 | image | [frase-estado-plata](https://www.instagram.com/p/Dg-Gw2vlWv6/) | 73 | 41 | 0 | 0 | 0.25 | — |
+| 2026-12-14 | reel | [Trámites para abrir empresa · publicar lun 14 dic](https://www.instagram.com/reel/Dg8o2zQzY5L/) | 44 | 32 | 0 | 0 | 0.42 | 8.7 s |
+| 2026-12-13 | image | [frase-coherencia](https://www.instagram.com/p/Dg5D-5FoP_D/) | 303 | 197 | 1 | 1 | 1.05 | — |
+| 2026-12-13 | carousel_album | [deficit-deuda](https://www.instagram.com/p/Dg4uQfIDLA6/) | 130 | 57 | 0 | 0 | 0.45 | — |
+| 2026-12-12 | carousel_album | [luz-meta-creg](https://www.instagram.com/p/Dg3fSAfl70p/) | 72 | 23 | 0 | 0 | 0.25 | — |
+| 2026-12-12 | carousel_album | [cigarrillo-contrabando](https://www.instagram.com/p/Dg2JbRADFEe/) | 133 | 55 | 1 | 2 | 0.46 | — |
+| 2026-12-11 | reel | [Productividad por hora en la OCDE · publicar vie 11 dic](https://www.instagram.com/reel/Dgzkph1xW5z/) | 62 | 45 | 1 | 0 | 0.58 | 8.7 s |
+| 2026-12-10 | image | [encuesta-cuadrar-caja](https://www.instagram.com/p/Dgw_0BkjhWy/) | 55 | 35 | 0 | 0 | 0.19 | — |
+| 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la del año pas](https://www.instagram.com/reel/DgpOBovB_Fa/) | 18 | 10 | 0 | 0 | 0.17 | 10.2 s |
+| 2026-12-08 | carousel_album | [inflacion-ciudades-nov](https://www.instagram.com/p/DgrvZeaIGVL/) | 145 | 70 | 0 | 1 | 0.5 | — |
+| 2026-12-07 | carousel_album | [buchanan-deficit](https://www.instagram.com/p/DgqnYGrjsce/) | 274 | 160 | 1 | 2 | 0.95 | — |
+| 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Valledupar, 40](https://www.instagram.com/reel/DgpN_tAhSti/) | 150 | 114 | 1 | 0 | 1.42 | 7.9 s |
+| 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas. Cuando s](https://www.instagram.com/reel/Dgn7lT1B5p8/) | 246 | 211 | 2 | 1 | 2.32 | 5.6 s |
+| 2026-12-05 | carousel_album | [votar-no-basta](https://www.instagram.com/p/Dgkbj0XjXlS/) | 137 | 78 | 1 | 0 | 0.47 | — |
+| 2026-12-04 | reel | [2026-12-04_salud](https://www.instagram.com/reel/Dgjc5BVxNkf/) | 293 | 233 | 2 | 0 | 2.76 | 19.7 s |
 
 ## Lo que más superó su mediana (90 días, piezas con 7 días o más)
 
-- 3.3× · carousel_album · 🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar  (https://www.instagram.com/p/DfUPtwpEUVd/)
-- 1.99× · carousel_album · 🏅 Nobel de Economía 2026 | Robert Hall (https://www.instagram.com/p/DefVKSDD5II/)
-- 1.97× · reel · 2026-12-04_salud (https://www.instagram.com/reel/Dgjc5BVxNkf/)
-- 1.9× · carousel_album · 🇨🇴 Colombia ocupa el puesto 37 de 38 países de la OCDE en competitivid (https://www.instagram.com/p/DfW0kuxEa5Z/)
-- 1.79× · carousel_album · 🇨🇴 Colombia 2027: crecer no es suficiente. (https://www.instagram.com/p/Deo9KCXEVMl/)
+- 3.22× · carousel_album · 🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar  (https://www.instagram.com/p/DfUPtwpEUVd/)
+- 2.76× · reel · 2026-12-04_salud (https://www.instagram.com/reel/Dgjc5BVxNkf/)
+- 2.32× · reel · El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 (https://www.instagram.com/reel/Dgn7lT1B5p8/)
+- 1.94× · carousel_album · 🏅 Nobel de Economía 2026 | Robert Hall (https://www.instagram.com/p/DefVKSDD5II/)
+- 1.85× · carousel_album · 🇨🇴 Colombia ocupa el puesto 37 de 38 países de la OCDE en competitivid (https://www.instagram.com/p/DfW0kuxEa5Z/)
 
 ## Lo que quedó más abajo
 
-- 0.38× · carousel_album · 🇪🇸 Cuando el rechazo pesa más que las propuestas. (https://www.instagram.com/p/DgXaaUxEZNL/)
-- 0.49× · carousel_album · votar-no-basta (https://www.instagram.com/p/Dgkbj0XjXlS/)
-- 0.51× · carousel_album · inflacion-ciudades-nov (https://www.instagram.com/p/DgrvZeaIGVL/)
-- 0.89× · carousel_album · 📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interé (https://www.instagram.com/p/DfqqLV2kRje/)
-- 0.96× · carousel_album · buchanan-deficit (https://www.instagram.com/p/DgqnYGrjsce/)
+- 0.17× · reel · Tu prima de diciembre puede comprar menos que la del año pasado, aunqu (https://www.instagram.com/reel/DgpOBovB_Fa/)
+- 0.37× · carousel_album · 🇪🇸 Cuando el rechazo pesa más que las propuestas. (https://www.instagram.com/p/DgXaaUxEZNL/)
+- 0.47× · carousel_album · votar-no-basta (https://www.instagram.com/p/Dgkbj0XjXlS/)
+- 0.5× · carousel_album · inflacion-ciudades-nov (https://www.instagram.com/p/DgrvZeaIGVL/)
+- 0.87× · carousel_album · 📉 Colombia en 2027: más inflación, menos crecimiento y tasas de interé (https://www.instagram.com/p/DfqqLV2kRje/)
 
 Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones.
 
@@ -52,6 +54,8 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
+| 2026-12-16 | post | [Un Nobel de Economía midió qué pasa cuando sube el](https://www.facebook.com/122246611388305699/posts/122247639380305699) | Dg_NpbCl6mM | 0 vistas |
+| 2026-12-16 | post | [El 4x1000 iba a durar hasta 1999. Lleva 28 años.](https://www.facebook.com/122246611388305699/posts/122247639074305699) | DhActUgl2GH | 0 vistas |
 | 2026-12-15 | post | [El Estado no tiene plata. Tiene la tuya.](https://www.facebook.com/122246611388305699/posts/122247511046305699) | Dg-Gw2vlWv6 | 0 vistas |
 | 2026-12-14 | reel | [Registrar una empresa en Colombia puede tomar un d](/reel/1669795651543653/) | Dg8o2zQzY5L | 244 reproducciones, 3.0 s promedio, 70 % a los 5 s, 58 % a los 10 s |
 | 2026-12-13 | post | [Prometer es gratis. Cumplir, no siempre.](https://www.facebook.com/122246611388305699/posts/122247289928305699) | Dg5D-5FoP_D | 22 vistas |

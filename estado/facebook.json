@@ -3,6 +3,36 @@
  "piezas": [
   {
    "clase": "post",
+   "id": "256784880861401_122247639380305699",
+   "fecha": "2026-12-16 14:19",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247639380305699",
+   "primera_linea": "Un Nobel de Economía midió qué pasa cuando sube el salario mínimo. El empleo no cayó. ¿Sirve eso para Colombia",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "Dg_NpbCl6mM"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122247639074305699",
+   "fecha": "2026-12-16 14:19",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122247639074305699",
+   "primera_linea": "El 4x1000 iba a durar hasta 1999. Lleva 28 años.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "DhActUgl2GH"
+  },
+  {
+   "clase": "post",
    "id": "256784880861401_122247511046305699",
    "fecha": "2026-12-15 08:15",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122247511046305699",
@@ -489,6 +519,6 @@
    "instagram": "DgXaaUxEZNL"
   }
  ],
- "actualizado": "2026-12-16 04:29",
+ "actualizado": "2026-12-16 20:46",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
