@@ -72,6 +72,12 @@
       "tema": "card-minimo",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está el estudio de Card y Krueger sobre el salario mínimo en Nueva Jersey (NBER, 1993): https://www.nber.org/papers/w4509 El resumen de la primera página cuenta el resultado. ¿Aplica en Colombia?"
+    },
+    {
+      "codigo": "DhFmK_xhgpS",
+      "tema": "Tu crédito y el Banco de la República · publicar vie 18 dic",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el comunicado del Banco de la República de octubre, donde dice que las finanzas públicas son un factor de primer orden: https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026. La tasa de usura de diciembre (29,27 %) está en la Resolución 1908 de 2026 de la Superfinanciera. ¿Cuánto pagas hoy por tu tarjeta?"
     }
   ]
 }
