@@ -78,6 +78,12 @@
       "tema": "Tu crédito y el Banco de la República · publicar vie 18 dic",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está el comunicado del Banco de la República de octubre, donde dice que las finanzas públicas son un factor de primer orden: https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026. La tasa de usura de diciembre (29,27 %) está en la Resolución 1908 de 2026 de la Superfinanciera. ¿Cuánto pagas hoy por tu tarjeta?"
+    },
+    {
+      "codigo": "DhG8B6RpHrC",
+      "tema": "tasas-junta-diciembre",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí están los comunicados de la Junta del Banco de la República: https://www.banrep.gov.co/es/comunicados-junta Busca el del 18 de diciembre de 2026 y mira la parte de inflación y salario mínimo. ¿Tu crédito es fijo o variable?"
     }
   ]
 }
