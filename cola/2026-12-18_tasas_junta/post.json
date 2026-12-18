@@ -1,0 +1,15 @@
+{
+  "tipo": "carrusel",
+  "caption": "El Banco de la República subió hoy su tasa de 12,25 % a 12,50 %. La votación fue 4 a favor, 2 por mantenerla y 1 por bajarla. Las razones: la inflación pasó de 6,30 % a 6,62 % entre octubre y noviembre, y el mínimo de 2027 sube más que la inflación esperada.\n\nSi tu crédito es a tasa fija, tu cuota no cambia. Si es variable, puede subir. Un CDT nuevo tiende a pagar un poco más.\n\n📚 Fuentes: Banco de la República y DANE. Comenta FUENTE y te envío el comunicado.\n#tasasdeinteres #bancodelarepublica #economiacolombiana",
+  "archivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+  ],
+  "publicar_en": "2026-12-18T18:30:00-05:00",
+  "tema": "tasas-junta-diciembre",
+  "dm_fuente": "Hola {nombre}, aquí están los comunicados de la Junta del Banco de la República: https://www.banrep.gov.co/es/comunicados-junta Busca el del 18 de diciembre de 2026 y mira la parte de inflación y salario mínimo. ¿Tu crédito es fijo o variable?"
+}
