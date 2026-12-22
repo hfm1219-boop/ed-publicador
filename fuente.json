@@ -84,6 +84,12 @@
       "tema": "tasas-junta-diciembre",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí están los comunicados de la Junta del Banco de la República: https://www.banrep.gov.co/es/comunicados-junta Busca el del 18 de diciembre de 2026 y mira la parte de inflación y salario mínimo. ¿Tu crédito es fijo o variable?"
+    },
+    {
+      "codigo": "DhRPKnQO1an",
+      "tema": "Supervivencia empresarial · publicar mar 22 dic",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está el resumen de BID Invest sobre el estudio con Confecámaras: https://idbinvest.org/es/blog/impacto-en-el-desarrollo/seis-factores-que-impulsan-el-crecimiento-empresarial-en-colombia. Ahí están las 306.607 empresas de 2019 y los seis factores de las que crecen. ¿Cuál crees que pesa más?"
     }
   ]
 }
