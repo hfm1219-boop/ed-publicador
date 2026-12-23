@@ -1,0 +1,7 @@
+{
+  "media_id": "18078511481496306",
+  "id": "18078511481496306",
+  "permalink": "https://www.instagram.com/p/DhTz-1hjZzn/",
+  "timestamp": "2026-12-23T23:30:44+0000",
+  "complemento": "sin confirmar: GET https://graph.facebook.com/v25.0/18078511481496306 -> 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (caption_add_on_attachment_status)\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbHih2lDspgnoFCtfiN-K_E\"}}"
+}
