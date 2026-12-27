@@ -1,0 +1,23 @@
+{
+  "tipo": "carrusel",
+  "caption": "En 1932, Keynes y Hayek firmaron cartas opuestas en el mismo diario. Una de las cosas que discutían: hacer o no una piscina.\n\nKeynes y cinco colegas decían que, sin confianza, el ahorro se queda quieto y la crisis empeora. Si un pueblo quiere una piscina, que la construya. Dos días después, Hayek y tres colegas respondieron que la deuda pública también pesa y que el Gobierno debía quitar trabas al comercio y al capital, no gastar más.\n\nLa otra cara: Lionel Robbins, que firmó con Hayek, consideró después que esa postura fue el mayor error de su carrera.\n\nEn Colombia, 1.029 obras inconclusas, críticas o elefantes blancos seguían sin resolverse en julio de 2026, según la Contraloría. Gastar no es lo mismo que construir.\n\nFuentes: The Times (17 y 19 de octubre de 1932); Cato Journal (1986); Contraloría, vía El Colombiano (julio de 2026).\n\nEn una crisis, ¿qué harías primero? Vota en la encuesta.\n\n#keynes #hayek #economiacolombiana",
+  "archivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "publicar_en": "2027-03-04T18:30:00-05:00",
+  "tema": "ideas-keynes-hayek",
+  "encuesta": {
+    "opciones": [
+      "Gastar más (Keynes)",
+      "Quitar trabas (Hayek)",
+      "Depende de la crisis"
+    ],
+    "extendida": false
+  }
+}
