@@ -23,12 +23,16 @@ import datetime as dt
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from revisar import revisar, limpiar
+from facebook_publicar import cruzar
+
+FIRMA = "Sigue a @economia_democracia: la economía de Colombia explicada con datos."
 
 API = os.environ.get("GRAPH_VERSION", "v25.0")
 GRAPH = f"https://graph.facebook.com/{API}"
@@ -140,6 +144,17 @@ def contenedor_imagen(img, caption=None, en_carrusel=False, extra=None, historia
     return llamar("POST", f"{GRAPH}/{IG_ID}/media", datos)["id"]
 
 
+def con_firma(caption, post):
+    """Firma para seguir la cuenta (decisión de Humberto, 27 dic 2026). No cuenta como el pedido del post.
+    Va antes de los hashtags. "firma": false en post.json la quita."""
+    if post.get("tipo") == "historia" or post.get("firma") is False or "@economia_democracia" in caption:
+        return caption
+    m = re.search(r"(?:\s*#\w+)+\s*$", caption)
+    cuerpo = caption[:m.start()].rstrip() if m else caption.rstrip()
+    tags = m.group(0).strip() if m else ""
+    return cuerpo + "\n\n" + FIRMA + ("\n\n" + tags if tags else "")
+
+
 def publicar(pieza):
     post = json.loads((pieza / "post.json").read_text(encoding="utf-8"))
     tipo, caption = post["tipo"], post.get("caption", "")
@@ -150,7 +165,7 @@ def publicar(pieza):
     bloqueos, _ = revisar(post)
     if bloqueos:
         raise RuntimeError("Control del caption: " + " | ".join(bloqueos))
-    caption = limpiar(caption)
+    caption = con_firma(limpiar(caption), post)
     extra = complementos(post)
     if tipo == "historia":
         if extra:
@@ -189,6 +204,8 @@ def publicar(pieza):
     res = {"media_id": media_id, **info}
     if tipo == "reel" and post.get("portada"):
         res["portada"] = aviso_portada or "ok"
+    res["facebook"] = cruzar(post, archivos, url_publica, caption)
+    print(f"   Facebook: {res['facebook'].get('estado')}")
     if extra:
         try:
             est = llamar("GET", f"{GRAPH}/{media_id}?fields=caption_add_on_attachment_status")

@@ -1,0 +1,19 @@
+name: Prueba de publicación en Facebook (no publica nada visible)
+
+# Sube una foto sin publicar y un reel en borrador a la página, y los borra.
+on:
+  workflow_dispatch:
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      FB_PAGE_ID: "256784880861401"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar
+        run: |
+          IMG=$(ls cola/2026-12-27_cabana/*.jpg 2>/dev/null | head -1)
+          VID=$(ls cola/2027-01-02_informalidad/*.mp4 2>/dev/null | head -1)
+          python3 facebook_publicar.py prueba "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/${IMG}" "$VID"
