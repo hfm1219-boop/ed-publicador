@@ -28,11 +28,11 @@
    "cue": "Un pedido",
    "kicker": "pedido --80usd",
    "prefix": "US$",
-   "value": 15.2,
-   "dec": 2,
+   "value": 15,
+   "dec": 0,
    "suffix": "",
    "label": "de impuesto en un pedido de US$80",
-   "sub": "80 × 19 %, sin contar envío",
+   "sub": "80 × 19 % = 15,20. Sin contar el envío",
    "source": "Cálculo ED con la tarifa general del IVA"
   },
   {
