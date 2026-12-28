@@ -1,0 +1,62 @@
+{
+ "titulo": "IVA a tus paquetes del exterior · publicar mar 29 dic",
+ "tema": "terminal",
+ "ticker": "LEY 2646 DE 2026 · IVA 19 % · ENVÍOS DE HASTA US$200 · TU PRÓXIMO PEDIDO · ",
+ "texto": "Si compras en plataformas del exterior, revisa tu próximo pedido. Desde el primero de enero, los paquetes de hasta doscientos dólares que entraban sin iva pagan diecinueve por ciento. Lo dice la Ley de Rescate, firmada el veinticuatro de diciembre. Un pedido de ochenta dólares suma unos quince en impuesto. Así se iguala con el comercio de aquí. Pero se iguala hacia arriba. Yo creo que era mejor bajarle al de adentro que subirle al de afuera. ¿Tú qué vas a hacer? Vota en la encuesta del post.",
+ "fuente": "Ley 2646 de 2026",
+ "escenas": [
+  {
+   "type": "hook",
+   "kicker": "Si compras afuera",
+   "text": "Revisa tu próximo pedido",
+   "highlight": "próximo pedido",
+   "source": "Ley 2646 de 2026"
+  },
+  {
+   "type": "stat",
+   "cue": "Desde el",
+   "kicker": "iva --envios-hasta-200usd",
+   "value": 19,
+   "dec": 0,
+   "suffix": " %",
+   "label": "IVA a los paquetes de hasta US$200 que entraban sin él",
+   "sub": "Desde el 1 de enero de 2027",
+   "source": "Ley 2646 de 2026 (Ley de Rescate)"
+  },
+  {
+   "type": "stat",
+   "cue": "Un pedido",
+   "kicker": "pedido --80usd",
+   "prefix": "US$",
+   "value": 15.2,
+   "dec": 2,
+   "suffix": "",
+   "label": "de impuesto en un pedido de US$80",
+   "sub": "80 × 19 %, sin contar envío",
+   "source": "Cálculo ED con la tarifa general del IVA"
+  },
+  {
+   "type": "statement",
+   "cue": "Así se",
+   "kicker": "tesis",
+   "text": "Se iguala, pero hacia arriba.",
+   "highlight": "hacia arriba"
+  },
+  {
+   "type": "cta",
+   "cue": "¿Tú qué",
+   "kicker": "pedido",
+   "text": "¿Tú qué vas a hacer?",
+   "keyword": "VOTA",
+   "sub": "Encuesta en el post"
+  }
+ ],
+ "portada": {
+  "kicker": "Compras en el exterior",
+  "titulo": "Tu paquete paga IVA",
+  "destacado": "IVA",
+  "bajada": "Envíos de hasta US$200: 19 % desde el 1 de enero"
+ },
+ "caption": "Si compras en plataformas del exterior: desde el 1 de enero, los paquetes de hasta US$200 que entraban sin IVA pagan 19 %. Un pedido de US$80 suma unos US$15 de impuesto, sin contar el envío. Se iguala con el comercio de aquí, pero hacia arriba. Fuente: Ley 2646 de 2026 (Ley de Rescate). ¿Qué vas a hacer? Vota en la encuesta. #iva #comprasinternacionales #leyderescate",
+ "publicar_en": "2026-12-29T06:00:00-05:00"
+}
