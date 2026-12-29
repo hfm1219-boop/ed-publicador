@@ -1,0 +1,12 @@
+{
+  "media_id": "18150509533582657",
+  "id": "18150509533582657",
+  "permalink": "https://www.instagram.com/reel/Dhh7BgVOecu/",
+  "timestamp": "2026-12-29T11:01:46+0000",
+  "portada": "sin portada: POST https://rupload.facebook.com/ig-api-upload/v25.0/17977679376205958 -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "facebook": {
+    "estado": "ok",
+    "video_id": "4768811760006842"
+  },
+  "complemento": "sin confirmar: GET https://graph.facebook.com/v25.0/18150509533582657 -> 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (caption_add_on_attachment_status)\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaG_hgjjF6dmvSA1vzW7I96\"}}"
+}
