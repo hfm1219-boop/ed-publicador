@@ -96,6 +96,12 @@
       "tema": "presupuesto-100-77",
       "palabra": "FUENTE",
       "mensaje": "Hola {nombre}, aquí está el Informe del CARF al Congreso (abril de 2026): https://www.carf.gov.co/documents/d/guest/informe-al-congreso-abril-2026?download=true Mira la página 23: compara cuánto creció el gasto y cuánto los ingresos desde 2019. ¿Qué recortarías primero?"
+    },
+    {
+      "codigo": "DhlI-kPGN46",
+      "tema": "turismo-dolares-empleo",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí están los boletines del DANE. Hoteles: https://www.dane.gov.co/files/operaciones/EMA/bol-EMA-oct2026.pdf (página 3). Restaurantes: https://www.dane.gov.co/files/operaciones/EMS/bol-EMS-oct2026.pdf (páginas 3 a 5). ¿Cómo va tu ciudad?"
     }
   ]
 }
