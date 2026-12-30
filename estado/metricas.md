@@ -1,54 +1,55 @@
-# Métricas de @economia_democracia · 2026-12-28 22:37 (hora de Bogotá)
+# Métricas de @economia_democracia · 2026-12-29 20:51 (hora de Bogotá)
 
-Seguidores: 2928 · Publicaciones: 159
+Seguidores: 2929 · Publicaciones: 161
 
 ## Mediana de los últimos 90 días (piezas con 2 días o más)
 
 | Formato | Piezas | Vistas | Alcance | Guardados | Compartidos | Me gusta |
 |---|---|---|---|---|---|---|
 | Reel | 10 | 64.5 | 47.0 | 0.0 | 0.0 | 1.5 |
-| Carrusel o imagen | 30 | 188.5 | 96.0 | 0.0 | 1.0 | 3.0 |
+| Carrusel o imagen | 31 | 154 | 78 | 0 | 1 | 3 |
 
 ## Últimos 14 días
 
 | Fecha | Formato | Tema o primera línea | Vistas | Alcance | Guardados | Compartidos | × mediana (vistas) | Tiempo medio visto (reel) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | carousel_album | [ideas-escohotado](https://www.instagram.com/p/DhgsBmDDQht/) | 65 | 29 | 0 | 0 | 0.34 | — |
-| 2026-12-28 | image | [frase-institucionalidad](https://www.instagram.com/p/DhfWGs7jRD1/) | 73 | 43 | 0 | 0 | 0.39 | — |
-| 2026-12-27 | carousel_album | [cabana-schumpeter](https://www.instagram.com/p/DheHMfICc5s/) | 79 | 31 | 0 | 0 | 0.42 | — |
-| 2026-12-26 | carousel_album | [movilidad-social-ocde](https://www.instagram.com/p/DhbiclLCR9h/) | 244 | 114 | 5 | 0 | 1.29 | — |
-| 2026-12-25 | image | [pregunta-2027](https://www.instagram.com/p/DhY9iOdDJ-P/) | 47 | 28 | 0 | 0 | 0.25 | — |
-| 2026-12-24 | image | [navidad](https://www.instagram.com/p/DhVC-Q7iTzA/) | 52 | 31 | 0 | 0 | 0.28 | — |
-| 2026-12-23 | image | [frase-eficiencia](https://www.instagram.com/p/DhTz-1hjZzn/) | 224 | 133 | 0 | 0 | 1.19 | — |
-| 2026-12-22 | reel | [Supervivencia empresarial · publicar mar 22 dic](https://www.instagram.com/reel/DhRPKnQO1an/) | 57 | 41 | 0 | 0 | 0.88 | 8.2 s |
-| 2026-12-21 | carousel_album | [ideas-piketty-benegas](https://www.instagram.com/p/DhOqghfmvUR/) | 153 | 62 | 0 | 0 | 0.81 | — |
-| 2026-12-21 | image | [frase-ley-confusa](https://www.instagram.com/p/DhNUkfxD__7/) | 109 | 64 | 0 | 0 | 0.58 | — |
-| 2026-12-20 | reel | [Diésel: aunque no tengas carro, lo pagas · publicar dom 20 dic](https://www.instagram.com/reel/DhKvvusu_oC/) | 322 | 257 | 0 | 1 | 4.99 | 8.9 s |
-| 2026-12-19 | image | [frase-negociar](https://www.instagram.com/p/DhJgzlyjeb0/) | 252 | 178 | 0 | 1 | 1.34 | — |
-| 2026-12-18 | carousel_album | [tasas-junta-diciembre](https://www.instagram.com/p/DhG8B6RpHrC/) | 94 | 38 | 0 | 1 | 0.5 | — |
+| 2026-12-29 | carousel_album | [minimo-precios-atados](https://www.instagram.com/p/DhjQw-bj5rS/) | 49 | 24 | 0 | 0 | 0.32 | — |
+| 2026-12-29 | reel | [IVA a tus paquetes del exterior · publicar mar 29 dic](https://www.instagram.com/reel/Dhh7BgVOecu/) | 33 | 22 | 0 | 0 | 0.51 | 20.6 s |
+| 2026-12-28 | carousel_album | [ideas-escohotado](https://www.instagram.com/p/DhgsBmDDQht/) | 123 | 58 | 1 | 0 | 0.8 | — |
+| 2026-12-28 | image | [frase-institucionalidad](https://www.instagram.com/p/DhfWGs7jRD1/) | 93 | 56 | 0 | 0 | 0.6 | — |
+| 2026-12-27 | carousel_album | [cabana-schumpeter](https://www.instagram.com/p/DheHMfICc5s/) | 83 | 34 | 0 | 0 | 0.54 | — |
+| 2026-12-26 | carousel_album | [movilidad-social-ocde](https://www.instagram.com/p/DhbiclLCR9h/) | 290 | 135 | 5 | 0 | 1.88 | — |
+| 2026-12-25 | image | [pregunta-2027](https://www.instagram.com/p/DhY9iOdDJ-P/) | 49 | 29 | 0 | 0 | 0.32 | — |
+| 2026-12-24 | image | [navidad](https://www.instagram.com/p/DhVC-Q7iTzA/) | 53 | 31 | 0 | 0 | 0.34 | — |
+| 2026-12-23 | image | [frase-eficiencia](https://www.instagram.com/p/DhTz-1hjZzn/) | 230 | 135 | 0 | 0 | 1.49 | — |
+| 2026-12-22 | reel | [Supervivencia empresarial · publicar mar 22 dic](https://www.instagram.com/reel/DhRPKnQO1an/) | 60 | 41 | 0 | 0 | 0.93 | 8.4 s |
+| 2026-12-21 | carousel_album | [ideas-piketty-benegas](https://www.instagram.com/p/DhOqghfmvUR/) | 154 | 62 | 0 | 0 | 1.0 | — |
+| 2026-12-21 | image | [frase-ley-confusa](https://www.instagram.com/p/DhNUkfxD__7/) | 111 | 65 | 0 | 0 | 0.72 | — |
+| 2026-12-20 | reel | [Diésel: aunque no tengas carro, lo pagas · publicar dom 20 dic](https://www.instagram.com/reel/DhKvvusu_oC/) | 323 | 257 | 0 | 1 | 5.01 | 8.9 s |
+| 2026-12-19 | image | [frase-negociar](https://www.instagram.com/p/DhJgzlyjeb0/) | 253 | 178 | 0 | 1 | 1.64 | — |
+| 2026-12-18 | carousel_album | [tasas-junta-diciembre](https://www.instagram.com/p/DhG8B6RpHrC/) | 94 | 38 | 0 | 1 | 0.61 | — |
 | 2026-12-18 | reel | [Tu crédito y el Banco de la República · publicar vie 18 dic](https://www.instagram.com/reel/DhFmK_xhgpS/) | 66 | 49 | 0 | 1 | 1.02 | 8.9 s |
-| 2026-12-17 | reel | [La ganancia del primero · publicar mar 5 ene](https://www.instagram.com/reel/DhEXOWYK-ks/) | 17 | 13 | 0 | 0 | 0.26 | 7.1 s |
-| 2026-12-16 | carousel_album | [minimo-2027-real](https://www.instagram.com/p/DhByc3tDUYD/) | 124 | 48 | 1 | 1 | 0.66 | — |
-| 2026-12-16 | carousel_album | [4x1000-temporal](https://www.instagram.com/p/DhActUgl2GH/) | 88 | 35 | 0 | 0 | 0.47 | — |
-| 2026-12-15 | carousel_album | [card-minimo](https://www.instagram.com/p/Dg_NpbCl6mM/) | 401 | 204 | 3 | 2 | 2.13 | — |
-| 2026-12-15 | image | [frase-estado-plata](https://www.instagram.com/p/Dg-Gw2vlWv6/) | 100 | 52 | 0 | 0 | 0.53 | — |
-| 2026-12-14 | reel | [Trámites para abrir empresa · publicar lun 14 dic](https://www.instagram.com/reel/Dg8o2zQzY5L/) | 50 | 34 | 0 | 0 | 0.78 | 8.9 s |
+| 2026-12-17 | reel | [La ganancia del primero · publicar mar 5 ene](https://www.instagram.com/reel/DhEXOWYK-ks/) | 17 | 14 | 0 | 0 | 0.26 | 7.1 s |
+| 2026-12-16 | carousel_album | [minimo-2027-real](https://www.instagram.com/p/DhByc3tDUYD/) | 124 | 48 | 1 | 1 | 0.81 | — |
+| 2026-12-16 | carousel_album | [4x1000-temporal](https://www.instagram.com/p/DhActUgl2GH/) | 88 | 35 | 0 | 0 | 0.57 | — |
+| 2026-12-15 | carousel_album | [card-minimo](https://www.instagram.com/p/Dg_NpbCl6mM/) | 401 | 204 | 3 | 2 | 2.6 | — |
+| 2026-12-15 | image | [frase-estado-plata](https://www.instagram.com/p/Dg-Gw2vlWv6/) | 100 | 52 | 0 | 0 | 0.65 | — |
 
 ## Lo que más superó su mediana (90 días, piezas con 7 días o más)
 
-- 4.99× · reel · Diésel: aunque no tengas carro, lo pagas · publicar dom 20 dic (https://www.instagram.com/reel/DhKvvusu_oC/)
-- 4.93× · carousel_album · 🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar  (https://www.instagram.com/p/DfUPtwpEUVd/)
+- 6.03× · carousel_album · 🇨🇴 ¿El ajuste fiscal vendrá de reducir el gasto público o de recaudar  (https://www.instagram.com/p/DfUPtwpEUVd/)
+- 5.01× · reel · Diésel: aunque no tengas carro, lo pagas · publicar dom 20 dic (https://www.instagram.com/reel/DhKvvusu_oC/)
 - 4.54× · reel · 2026-12-04_salud (https://www.instagram.com/reel/Dgjc5BVxNkf/)
 - 3.84× · reel · El IVA no lo pagan las empresas: lo pagan personas. Cuando subió de 16 (https://www.instagram.com/reel/Dgn7lT1B5p8/)
-- 2.98× · carousel_album · 🏅 Nobel de Economía 2026 | Robert Hall (https://www.instagram.com/p/DefVKSDD5II/)
+- 3.64× · carousel_album · 🏅 Nobel de Economía 2026 | Robert Hall (https://www.instagram.com/p/DefVKSDD5II/)
 
 ## Lo que quedó más abajo
 
 - 0.26× · reel · La ganancia del primero · publicar mar 5 ene (https://www.instagram.com/reel/DhEXOWYK-ks/)
 - 0.29× · reel · Tu prima de diciembre puede comprar menos que la del año pasado, aunqu (https://www.instagram.com/reel/DgpOBovB_Fa/)
-- 0.33× · image · encuesta-cuadrar-caja (https://www.instagram.com/p/Dgw_0BkjhWy/)
-- 0.39× · carousel_album · luz-meta-creg (https://www.instagram.com/p/Dg3fSAfl70p/)
-- 0.47× · carousel_album · 4x1000-temporal (https://www.instagram.com/p/DhActUgl2GH/)
+- 0.41× · image · encuesta-cuadrar-caja (https://www.instagram.com/p/Dgw_0BkjhWy/)
+- 0.48× · carousel_album · luz-meta-creg (https://www.instagram.com/p/Dg3fSAfl70p/)
+- 0.57× · carousel_album · 4x1000-temporal (https://www.instagram.com/p/DhActUgl2GH/)
 
 Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusiones.
 
@@ -56,6 +57,9 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 
 | Fecha | Tipo | Primera línea | Pieza de Instagram | Estadísticas |
 |---|---|---|---|---|
+| 2026-12-29 | post | [¿Qué gasto atado al salario mínimo te subió más es](https://www.facebook.com/122246611388305699/posts/122249021552305699) | DhjQw-bj5rS | 0 vistas |
+| 2026-12-29 | post | [Si compras en plataformas del exterior: desde el 1](https://www.facebook.com/reel/4768811760006842/) | — | 0 vistas |
+| 2026-12-29 | reel | [Si compras en plataformas del exterior: desde el 1](/reel/4768811760006842/) | Dhh7BgVOecu | 0 reproducciones |
 | 2026-12-28 | post | [Colombia tiene petróleo y carbón, y aun así cada h](https://www.facebook.com/122246611388305699/posts/122248927484305699) | DhgsBmDDQht | 0 vistas |
 | 2026-12-28 | post | [Cambiar de gobierno es fácil de contar. Cambiar la](https://www.facebook.com/122246611388305699/posts/122248876580305699) | DhfWGs7jRD1 | 0 vistas |
 | 2026-12-27 | post | [¿Hay que salvar a La Cabaña?](https://www.facebook.com/122246611388305699/posts/122248829384305699) | DheHMfICc5s | 0 vistas |
@@ -73,4 +77,3 @@ Nota: los posts pautados inflan sus números; marcarlos antes de sacar conclusio
 | 2026-12-09 | reel | [Tu prima de diciembre puede comprar menos que la d](/reel/1718858342914584/) | DgpOBovB_Fa | 250 reproducciones, 5.1 s promedio, 72 % a los 5 s, 30 % a los 10 s, 1 clics, 1 reacciones |
 | 2026-12-07 | reel | [Mismo país, mismas leyes, distinta suerte. En Vall](/reel/1179456105047299/) | DgpN_tAhSti | 246 reproducciones, 3.2 s promedio, 75 % a los 5 s, 28 % a los 10 s |
 | 2026-12-06 | reel | [El IVA no lo pagan las empresas: lo pagan personas](/reel/1695187252277810/) | Dgn7lT1B5p8 | 228 reproducciones, 2.5 s promedio, 51 % a los 5 s, 23 % a los 10 s |
-| 2026-11-30 | post | [🇪🇸 Cuando el rechazo pesa más que las propuestas.](https://www.facebook.com/122246611388305699/posts/122245895186305699) | DgXaaUxEZNL | 3 vistas |
