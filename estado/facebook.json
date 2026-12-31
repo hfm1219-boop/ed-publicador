@@ -3,6 +3,51 @@
  "piezas": [
   {
    "clase": "post",
+   "id": "256784880861401_122249119904305699",
+   "fecha": "2026-12-30 18:31",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122249119904305699",
+   "primera_linea": "5 libros de economía para estas vacaciones, de cinco miradas distintas.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "Dhl1kJbDXNZ"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122249094590305699",
+   "fecha": "2026-12-30 12:01",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122249094590305699",
+   "primera_linea": "Al turismo le entran más dólares, pero hoteles y restaurantes trabajan con menos gente que hace un año.",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "DhlI-kPGN46"
+  },
+  {
+   "clase": "post",
+   "id": "256784880861401_122249066366305699",
+   "fecha": "2026-12-30 06:01",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122249066366305699",
+   "primera_linea": "De cada $100 en impuestos que esperaba el presupuesto de 2024, llegaron unos $77. Lo que falta se recorta o se",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "DhkfupzDf2U"
+  },
+  {
+   "clase": "post",
    "id": "256784880861401_122249021552305699",
    "fecha": "2026-12-29 18:31",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122249021552305699",
@@ -595,23 +640,8 @@
     "post_clicks": 0
    },
    "instagram": "Dgn7lT1B5p8"
-  },
-  {
-   "clase": "post",
-   "id": "256784880861401_122245895186305699",
-   "fecha": "2026-11-30 07:32",
-   "permalink": "https://www.facebook.com/122246611388305699/posts/122245895186305699",
-   "primera_linea": "🇪🇸 Cuando el rechazo pesa más que las propuestas.",
-   "metricas": {
-    "reacciones": 0,
-    "comentarios": 0,
-    "compartidos": 0,
-    "post_media_view": 3,
-    "post_clicks": 0
-   },
-   "instagram": "DgXaaUxEZNL"
   }
  ],
- "actualizado": "2026-12-29 20:51",
+ "actualizado": "2026-12-30 20:40",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
