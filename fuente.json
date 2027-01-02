@@ -108,6 +108,12 @@
       "tema": "libros-vacaciones",
       "palabra": "LIBROS",
       "mensaje": "Hola {nombre}, aquí va la lista: 1) Por qué fracasan los países, de Daron Acemoglu y James Robinson. 2) Camino de servidumbre, de Friedrich Hayek. 3) Economía básica, de Thomas Sowell. 4) El Estado emprendedor, de Mariana Mazzucato. 5) El malestar en la globalización, de Joseph Stiglitz. Si nunca has leído economía, empieza por Sowell. ¿Con cuál arrancas?"
+    },
+    {
+      "codigo": "DhsOPBaD7Y6",
+      "tema": "rescate-seis-tareas",
+      "palabra": "FUENTE",
+      "mensaje": "Hola {nombre}, aquí está la Ley 2646 de 2026: https://dapre.presidencia.gov.co/normativa/normativa/LEY%20No.%202646%20DEL%2024%20DICIEMBRE%20DE%202026%201.pdf Mira el artículo 4: pone fechas para revisar el gasto. ¿Qué gasto revisarías primero?"
     }
   ]
 }
