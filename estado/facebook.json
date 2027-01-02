@@ -3,6 +3,21 @@
  "piezas": [
   {
    "clase": "post",
+   "id": "256784880861401_122249317706305699",
+   "fecha": "2027-01-01 18:31",
+   "permalink": "https://www.facebook.com/122246611388305699/posts/122249317706305699",
+   "primera_linea": "2027 empieza con reglas nuevas: el salario mínimo, la Ley de Rescate, el presupuesto. Cada una cambia lo que p",
+   "metricas": {
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   "instagram": "Dhq_Mv6D6vH"
+  },
+  {
+   "clase": "post",
    "id": "256784880861401_122249160470305699",
    "fecha": "2026-12-31 06:00",
    "permalink": "https://www.facebook.com/122246611388305699/posts/122249160470305699",
@@ -657,6 +672,6 @@
    "instagram": "Dgn7lT1B5p8"
   }
  ],
- "actualizado": "2026-12-31 20:53",
+ "actualizado": "2027-01-01 20:56",
  "nota": "Dato aparte: no entra en las medianas ni en los múltiplos, que son solo de Instagram."
 }
